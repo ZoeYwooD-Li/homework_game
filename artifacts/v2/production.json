@@ -1,0 +1,204 @@
+{
+  "errors": [],
+  "qualities": {
+    "high": {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 52,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 6643,
+      "triangles": 20457262,
+      "geometries": 60,
+      "textures": 68,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": []
+    },
+    "low": {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 34,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 25,
+      "instances": 1503,
+      "triangles": 5983254,
+      "geometries": 60,
+      "textures": 67,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": []
+    },
+    "medium": {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 53,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 5303,
+      "triangles": 16896860,
+      "geometries": 60,
+      "textures": 68,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": []
+    }
+  },
+  "life": {
+    "rendered": 230,
+    "mode": "overview",
+    "sourceRecords": 5100,
+    "labels": 144,
+    "visible": true
+  },
+  "ocean": {
+    "id": "ocean",
+    "position": [
+      -100,
+      7.80425,
+      18
+    ],
+    "fps": 60,
+    "distance": 0,
+    "extent": 4096,
+    "chunks": 49,
+    "instances": 339,
+    "triangles": 6500865,
+    "geometries": 29,
+    "textures": 67,
+    "budget": 1,
+    "depth": 19.19575,
+    "microhabitat": "浅水岩礁",
+    "loading": false,
+    "actors": 27,
+    "animatedActors": 9,
+    "warnings": []
+  },
+  "gpu": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5090/PCIe/SSE2, OpenGL 4.5.0)",
+  "cleanup": [
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000177,
+        16
+      ],
+      "fps": 49,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 16896860,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "disposed": true
+    },
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 52,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 20457262,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "disposed": true
+    },
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 34,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 5983254,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "disposed": true
+    },
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 53,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 16896860,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "disposed": true
+    }
+  ],
+  "creditsStatus": 200
+}

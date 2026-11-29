@@ -1,0 +1,3813 @@
+{
+  "version": "2.0.0",
+  "date": "2026-11-29",
+  "assets": [
+    {
+      "name": "fir_tree_01",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "森林树木",
+      "downloadDate": "2026-11-29",
+      "notes": "使用 A 变体；网格简化，近远 LOD；近处 Meshopt 压缩；实例摆放与轻微风动。",
+      "files": [
+        {
+          "path": "models/fir.glb",
+          "bytes": 15093248,
+          "sha256": "8e450de8dab1a248e066a018042d53db477950610b7559930d0dc9f43da63add"
+        },
+        {
+          "path": "models/fir-near-packed.glb",
+          "bytes": 15439364,
+          "sha256": "1cc13c3b3805d038828eea476aa76aea2693996b5e10effe869046e0965a9e06"
+        }
+      ]
+    },
+    {
+      "name": "fern_02",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "森林蕨类",
+      "downloadDate": "2026-11-29",
+      "notes": "",
+      "files": [
+        {
+          "path": "models/fern_02/fern_02.bin",
+          "bytes": 176176,
+          "sha256": "fe1abb762bcbbc7ad9e86925c8080437a62add257d9280e9142fdc85c226e64c"
+        },
+        {
+          "path": "models/fern_02/fern_02.gltf",
+          "bytes": 6899,
+          "sha256": "33974295ee19670af4877705fc7d91f33f42d6302f0d44a625e072271223031f"
+        },
+        {
+          "path": "models/fern_02/textures/fern_02_arm_1k.jpg",
+          "bytes": 280359,
+          "sha256": "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7"
+        },
+        {
+          "path": "models/fern_02/textures/fern_02_diff_1k.jpg",
+          "bytes": 315705,
+          "sha256": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029"
+        },
+        {
+          "path": "models/fern_02/textures/fern_02_nor_gl_1k.jpg",
+          "bytes": 367222,
+          "sha256": "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01",
+      "author": "Kless Gyzen",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "森林和海底岩石",
+      "downloadDate": "2026-11-29",
+      "notes": "水下使用为艺术组织，不宣称是当地岩石扫描。",
+      "files": [
+        {
+          "path": "models/rock_moss_set_01/rock_moss_set_01.bin",
+          "bytes": 1466380,
+          "sha256": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e"
+        },
+        {
+          "path": "models/rock_moss_set_01/rock_moss_set_01.gltf",
+          "bytes": 9987,
+          "sha256": "c36675aca9c6b2be7785c2534cf413b03ec82a5a2a5407a2b1c0cdb0346c9727"
+        },
+        {
+          "path": "models/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg",
+          "bytes": 168099,
+          "sha256": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc"
+        },
+        {
+          "path": "models/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+          "bytes": 209975,
+          "sha256": "eb4aad3f207f1dc5b624d74ae240372171626a66912bd71adf7bd3e518181d6e"
+        },
+        {
+          "path": "models/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+          "bytes": 82624,
+          "sha256": "4d6ec46623abd8e2cdb855f59c7ce31873ad61b36b60e4de579e9e776a497c6b"
+        }
+      ]
+    },
+    {
+      "name": "rock_face_01",
+      "author": "Dario Barresi",
+      "source": "https://polyhaven.com/a/rock_face_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "海底岩石地表",
+      "downloadDate": "2026-11-29",
+      "notes": "旋转、缩放后组成岩石地表，非原址地貌。",
+      "files": [
+        {
+          "path": "models/rock_face_01/rock_face_01.bin",
+          "bytes": 476436,
+          "sha256": "873eac0319333e92bc96ddeedf8ebf69dc3c68ff1dfe32d8c14ddc165cdb20ac"
+        },
+        {
+          "path": "models/rock_face_01/rock_face_01.gltf",
+          "bytes": 2793,
+          "sha256": "96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e"
+        },
+        {
+          "path": "models/rock_face_01/textures/rock_face_01_arm_1k.jpg",
+          "bytes": 693610,
+          "sha256": "59128c79d207a50a69a38002986135ade3b19642d26158cec141eca41578c9ca"
+        },
+        {
+          "path": "models/rock_face_01/textures/rock_face_01_diff_1k.jpg",
+          "bytes": 853749,
+          "sha256": "41bd26ed2db1332b1ebb4b1326fd8af4d21f0f0eb57b8ea385033115c722cfdb"
+        },
+        {
+          "path": "models/rock_face_01/textures/rock_face_01_nor_gl_1k.jpg",
+          "bytes": 1023400,
+          "sha256": "9a9d85b9a01f4e24fc9ceec8baf96c019f552bca69591ff544c7a725e28b1d97"
+        }
+      ]
+    },
+    {
+      "name": "nettle_plant",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/nettle_plant",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "森林林下植物",
+      "downloadDate": "2026-11-29",
+      "notes": "",
+      "files": [
+        {
+          "path": "models/nettle_plant/nettle_plant.bin",
+          "bytes": 956560,
+          "sha256": "24810f9d80b5fafdd71e1599b0cc81afa3eb9b744cfa8bf388c5e9f30271ba46"
+        },
+        {
+          "path": "models/nettle_plant/nettle_plant.gltf",
+          "bytes": 10450,
+          "sha256": "45baafa16feb0017e6a46712e2aa7afe7841fd00905075ead8316a5fc8314b0e"
+        },
+        {
+          "path": "models/nettle_plant/textures/nettle_plant_arm_1k.jpg",
+          "bytes": 467172,
+          "sha256": "8fb33e5e939b4e089f08c867bf449d9e27aa32af94990c3cad1a89dcabd44f14"
+        },
+        {
+          "path": "models/nettle_plant/textures/nettle_plant_diff_1k.jpg",
+          "bytes": 388629,
+          "sha256": "7172a9971818a18a7cb7ebaa144d9d2313b83d2a6180c9582000f7260542ea7b"
+        },
+        {
+          "path": "models/nettle_plant/textures/nettle_plant_nor_gl_1k.jpg",
+          "bytes": 654754,
+          "sha256": "ab5d0cdc9a487a8874b6e9a11bf67ef90319f02bbd74579576198aca90b0fa85"
+        }
+      ]
+    },
+    {
+      "name": "shrub_sorrel_01",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_sorrel_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "森林地表植物",
+      "downloadDate": "2026-11-29",
+      "notes": "",
+      "files": [
+        {
+          "path": "models/shrub_sorrel_01/shrub_sorrel_01.bin",
+          "bytes": 110936,
+          "sha256": "725f46bf6d330486bf22d4b897fa1d8ef01cdc77a72f1400a3939f86740b4e5d"
+        },
+        {
+          "path": "models/shrub_sorrel_01/shrub_sorrel_01.gltf",
+          "bytes": 17428,
+          "sha256": "97e2c9b564610a1077de9e15de07acbf19f2e66619016aeebb7987e191ad3ce1"
+        },
+        {
+          "path": "models/shrub_sorrel_01/textures/shrub_sorrel_01_arm_1k.jpg",
+          "bytes": 201949,
+          "sha256": "a1b49322e2b0ea988336fca959145dbb53b483b8f9ff2ec5f23dda20c486bdb8"
+        },
+        {
+          "path": "models/shrub_sorrel_01/textures/shrub_sorrel_01_diff_1k.jpg",
+          "bytes": 385129,
+          "sha256": "9aa62e57767f5b964b8d52e6406ebadb0205fa469d5a369a946fba13a3bc950f"
+        },
+        {
+          "path": "models/shrub_sorrel_01/textures/shrub_sorrel_01_nor_gl_1k.jpg",
+          "bytes": 470891,
+          "sha256": "0bb2e2aba7831a4e642ad6b1985ad82b0a574930ec6982f9a1a66ad8b41a94b3"
+        }
+      ]
+    },
+    {
+      "name": "forest_ground_04",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/forest_ground_04",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "森林地面 PBR",
+      "downloadDate": "2026-11-29",
+      "notes": "1k 原始 PBR 材质。",
+      "files": [
+        {
+          "path": "environments/ground-color.jpg",
+          "bytes": 1113899,
+          "sha256": "50a4dda30875020c64385261aa7e00e2155b592302fa6794165f58fae73cbd2c"
+        },
+        {
+          "path": "environments/ground-normal.jpg",
+          "bytes": 1326812,
+          "sha256": "9c3a0200e02ce40edffbbf9f5f623ef08ea9b1b7812b556182ec978f88887151"
+        },
+        {
+          "path": "environments/ground-arm.jpg",
+          "bytes": 882694,
+          "sha256": "1dea651a5626530a08544804a616847bfb47b97bb93ecb8c84f13c4f1d498d83"
+        }
+      ]
+    },
+    {
+      "name": "aerial_beach_01",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/aerial_beach_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "海底地面 PBR",
+      "downloadDate": "2026-11-29",
+      "notes": "1k 原始 PBR 材质。",
+      "files": [
+        {
+          "path": "environments/sand-color.jpg",
+          "bytes": 115382,
+          "sha256": "5b849983d08fda1c6d28b95b55851c2227697598721b25ff2b85e57cf8b04fc4"
+        },
+        {
+          "path": "environments/sand-normal.jpg",
+          "bytes": 262878,
+          "sha256": "0133712fbe5de7389948150a6900a687707b93df4e6652b531b6e317b49737b3"
+        },
+        {
+          "path": "environments/sand-arm.jpg",
+          "bytes": 190262,
+          "sha256": "6e4b9f37e825035b375f0b46e4da2fdc91ca40750e05f47eeb22ed9946d56339"
+        }
+      ]
+    },
+    {
+      "name": "Barramundi Fish",
+      "author": "Microsoft",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BarramundiFish/README.md",
+      "usage": "海底鱼群",
+      "downloadDate": "2026-11-29",
+      "notes": "原模型保留；缩放、复制、按轨迹游动，不代表自然种群或实测行为。",
+      "files": [
+        {
+          "path": "models/fish.glb",
+          "bytes": 12488144,
+          "sha256": "ecc3bafb6b00f2c8b810863c388e3768a7b7ea0d0335e8cb8c574c266e571f4a"
+        }
+      ]
+    },
+    {
+      "name": "Madrepora spicifera · USNM 244",
+      "author": "Smithsonian Institution, National Museum of Natural History",
+      "source": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "usage": "海底珊瑚骨骼标本扫描",
+      "downloadDate": "2026-11-29",
+      "notes": "Low-resolution 100k mesh；标本底座下沉、尺度调整及实例摆放。原始 CC0 元数据随 coral-provenance.json 保存。",
+      "files": [
+        {
+          "path": "models/coral.glb",
+          "bytes": 7137952,
+          "sha256": "612347bef6527da3d75b539e19fc33b4aeebbac499642c5ecadffcb8619f1f30"
+        },
+        {
+          "path": "models/coral-provenance.json",
+          "bytes": 19610,
+          "sha256": "d6bed1916a871ff2dc929c9b762eb08cfe8bbbd68f2b016a90a7d065cb532981"
+        }
+      ]
+    },
+    {
+      "name": "Forest birds — ambient seamless loop",
+      "author": "Magnesus",
+      "source": "https://freesound.org/people/Magnesus/sounds/723913/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "森林群落声景",
+      "downloadDate": "2026-11-29",
+      "notes": "波兰森林冬季录音，采用作者公开 HQ MP3；不声称当前季节现场录音，也不逐种识别录音中的鸟。",
+      "files": [
+        {
+          "path": "audio/forest.mp3",
+          "bytes": 637824,
+          "sha256": "9aebcb869cf37040c4588fc05d72bed197951aaa1beacb6874b379c69e379dbb"
+        }
+      ]
+    },
+    {
+      "name": "Underwater crackling sounds_Hydrophone.wav",
+      "author": "KaleidacousticsAudio",
+      "source": "https://freesound.org/people/KaleidacousticsAudio/sounds/630436/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "海底环境声景",
+      "downloadDate": "2026-11-29",
+      "notes": "真实水听器录音，地点克罗地亚 Hvar 海湾。使用作者 HQ MP3 20–110 秒；原速单声道 44.1kHz / 128kbps 转码，两端各 0.8 秒淡化。作者称爆裂声可能来自枪虾，未经独立鉴定，不把它当作确定物种声音。不是昆士兰同期实录。",
+      "files": [
+        {
+          "path": "audio/ocean.mp3",
+          "bytes": 1441167,
+          "sha256": "7797e9ad05c7da0e3e60130e4857cd3783cd22fa2cd998881113db7844742a43"
+        }
+      ]
+    },
+    {
+      "name": "Humpback whale song · Meno_song_NOAA_PAGroup_13",
+      "author": "NOAA Passive Acoustics Group",
+      "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+      "license": "Public Domain (US federal work)",
+      "licenseUrl": "https://www.omao.noaa.gov/image-licensing-usage-info",
+      "usage": "海底个体鲸声",
+      "downloadDate": "2026-11-29",
+      "notes": "官方原始 MP3：https://www.fisheries.noaa.gov/s3/2023-04/Meno-song-NOAA-PAGroup-13-humpback-clip.mp3 。保持原片段，不合成、不变速。原页未指定采录地点，不标为昆士兰当地录音。无 NOAA 背书含义。",
+      "files": [
+        {
+          "path": "audio/humpback.mp3",
+          "bytes": 279981,
+          "sha256": "054cae822fbd96792aecf9cf1f198748c4bad3b7292290ac96b53bfdba5c6693"
+        }
+      ]
+    },
+    {
+      "name": "Blue Marble Next Generation · July 2004",
+      "author": "NASA Earth Observatory / Reto Stöckli et al.",
+      "source": "https://svs.gsfc.nasa.gov/vis/a010000/a012500/a012564/frames/5400x2700_2x1_60p/world.topo.2004-07.png",
+      "license": "Public Domain (NASA)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "usage": "本地全球地球影像",
+      "downloadDate": "2026-11-29",
+      "notes": "原始 NASA 5400×2700 PNG 转 JPEG。不是实时卫星图，也不是全球米级影像。",
+      "files": [
+        {
+          "path": "environments/earth.jpg",
+          "bytes": 1629528,
+          "sha256": "85a24885616097b5e06532b7d8e30fa5d749a782e70ea55971dd8539a0899206"
+        }
+      ]
+    },
+    {
+      "name": "Mapzen Terrarium DEM · forest crop",
+      "author": "Mapzen / source elevation data contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "CC-BY-4.0 (Mapzen terrain tiles; underlying sources vary)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "森林地表高程",
+      "downloadDate": "2026-11-29",
+      "notes": "52.72N,23.86E 附近 180m；保留原始瓦片 URL。重采样仅便于渲染，不增加测量分辨率。",
+      "files": [
+        {
+          "path": "environments/forest-dem.json",
+          "bytes": 55249,
+          "sha256": "c4ce7dc6a11473f7035a2a40d5836f0f27c411391ca530e8e3fca48bc69b5deb"
+        }
+      ]
+    },
+    {
+      "name": "ETOPO1 bathymetry samples",
+      "author": "NOAA National Geophysical Data Center; API hosted by Open Topo Data",
+      "source": "https://www.opentopodata.org/datasets/etopo1/",
+      "license": "Public Domain (NOAA ETOPO1)",
+      "licenseUrl": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:316",
+      "usage": "海底粗分辨率水深",
+      "downloadDate": "2026-11-29",
+      "notes": "ETOPO1 1 arc-minute 数据；81 个采样值均为 −27m；插值不增加细节。原始高程、采样坐标、来源随文件保存。 DOI:10.7289/V5C8276M",
+      "files": [
+        {
+          "path": "environments/ocean-dem.json",
+          "bytes": 60395,
+          "sha256": "52b1ea57e09206f82f900f02cf45547a81ad391374883b281c19f98b1d0d6fa1"
+        }
+      ]
+    },
+    {
+      "name": "GBIF occurrence density tiles · offline snapshot",
+      "author": "GBIF Secretariat and contributing publishers",
+      "source": "https://techdocs.gbif.org/en/openapi/v2/maps",
+      "license": "GBIF maps API / data user agreement",
+      "licenseUrl": "https://www.gbif.org/terms",
+      "usage": "全球观测记录密度图降级",
+      "downloadDate": "2026-11-29",
+      "notes": "2026-11-29 下载的真实瓦片 z0–2，共84张；taxonKey 6,212,359,733。海洋层为鲸豚。记录分布不是实际种群数量／密度。",
+      "files": [
+        {
+          "path": "density/birds/0/0/0.png",
+          "bytes": 8586,
+          "sha256": "8fae1ac40e3ba2675736b6c5816ebed4ab7a2de7d2e949b8217cc0c8362bdbb1"
+        },
+        {
+          "path": "density/birds/1/0/0.png",
+          "bytes": 8827,
+          "sha256": "e5fbd9df58a44d2eaedfd5294cac61e7a4e3f0fbc86a61352b7dafaf086e622f"
+        },
+        {
+          "path": "density/birds/1/0/1.png",
+          "bytes": 7117,
+          "sha256": "5529b44bf7e3aa7c040a735514bddea9433e10abfd4421e741e271e9cc92a2a4"
+        },
+        {
+          "path": "density/birds/1/1/0.png",
+          "bytes": 8911,
+          "sha256": "7c3ba3975d9fd8c2550b335e47d47df8054c3cb2fdf35115e2fd358070c55332"
+        },
+        {
+          "path": "density/birds/1/1/1.png",
+          "bytes": 6155,
+          "sha256": "2f2a66b1a7b2c0227c9b422c90a5b92da38c44abf644a03d05053ea6ab70d7df"
+        },
+        {
+          "path": "density/birds/2/0/0.png",
+          "bytes": 5105,
+          "sha256": "6417658fbdb73b87e6fe763acd3e0b0dbaf7889424549221fd6ccc123fdf62b3"
+        },
+        {
+          "path": "density/birds/2/0/1.png",
+          "bytes": 9006,
+          "sha256": "68a9d3217f76ac1e6b7b9cd615c5cb0a02a985900c5c4a5390a20ef7457b8ef9"
+        },
+        {
+          "path": "density/birds/2/0/2.png",
+          "bytes": 7637,
+          "sha256": "2468293c2bad31fa8542bd380964fec92df7f0f5291179f100711b1bb110c2e8"
+        },
+        {
+          "path": "density/birds/2/0/3.png",
+          "bytes": 3599,
+          "sha256": "f97085926b76ea96c6451ec84e49e42a4dce6d5afc526d485e82b932c9a0eab0"
+        },
+        {
+          "path": "density/birds/2/1/0.png",
+          "bytes": 6772,
+          "sha256": "32cee7b16726279b58891cb342e0184ded0c5e1dc34d9a390edc508acc3881b0"
+        },
+        {
+          "path": "density/birds/2/1/1.png",
+          "bytes": 9702,
+          "sha256": "7757a6fab6c4ec0047e83b4c8337628ab3f4b831b3b103bbd1deecfbb500199c"
+        },
+        {
+          "path": "density/birds/2/1/2.png",
+          "bytes": 9189,
+          "sha256": "4497ae8e78629f1c239b12fe2bc1e24aa0492f23b9f2900a60184ad47d384413"
+        },
+        {
+          "path": "density/birds/2/1/3.png",
+          "bytes": 3570,
+          "sha256": "474c67e1357430f35c065a8981b9915dc962547cfe6bd3cc058690f39e929779"
+        },
+        {
+          "path": "density/birds/2/2/0.png",
+          "bytes": 7284,
+          "sha256": "fb3e5905e64f82951eff4c261fe1a6a07e9d7a34cb49f6b17bfab17aa687ddaa"
+        },
+        {
+          "path": "density/birds/2/2/1.png",
+          "bytes": 9189,
+          "sha256": "4156aefb96e4187739dc2735f92d7404ecbdc595a8c2af9aac96919124e02d66"
+        },
+        {
+          "path": "density/birds/2/2/2.png",
+          "bytes": 8921,
+          "sha256": "70f991c5ffe7f4ff653ca84d528f1a178fec7bb73f774ee3a365c5389644faa6"
+        },
+        {
+          "path": "density/birds/2/2/3.png",
+          "bytes": 2825,
+          "sha256": "c7c85bf5ec9e9120f203d9bd6b1069d70e2b5925754346490c8fed4b1611a926"
+        },
+        {
+          "path": "density/birds/2/3/0.png",
+          "bytes": 4413,
+          "sha256": "9577e904537d3f52598320eb3fb1c537037b3b8e40d97c0e6179eb4bb4c54fcb"
+        },
+        {
+          "path": "density/birds/2/3/1.png",
+          "bytes": 9761,
+          "sha256": "ab4896095b2917bc69f94ce0ffac6bc3f1deb9e63879bc4eb90bd0b1e542b716"
+        },
+        {
+          "path": "density/birds/2/3/2.png",
+          "bytes": 9266,
+          "sha256": "fed85a66446af7583aa4ba4f4a9a4f68efc3372c74770737d3fcbdb4cf485ebe"
+        },
+        {
+          "path": "density/birds/2/3/3.png",
+          "bytes": 2699,
+          "sha256": "82766caae8f5fea18b15a804293e5aac164fd0e901c26aa3c889ccbf068205e9"
+        },
+        {
+          "path": "density/mammals/0/0/0.png",
+          "bytes": 8628,
+          "sha256": "a518c2a8f48bcd76da784c1422516047c610abbfdd4b334087cb0ff2d5468410"
+        },
+        {
+          "path": "density/mammals/1/0/0.png",
+          "bytes": 8786,
+          "sha256": "92b0ae8bb09949fc6ccd83e9fc4e1d5408dcc69a212daa9ed58c4485a93a8798"
+        },
+        {
+          "path": "density/mammals/1/0/1.png",
+          "bytes": 6774,
+          "sha256": "2235f8cafa9b6419839d9ae90a539c7029c9512ea583f63603d536d5b4467cd9"
+        },
+        {
+          "path": "density/mammals/1/1/0.png",
+          "bytes": 8723,
+          "sha256": "f0a54d6e4ae3b2da7a71e97b11eb21cf01fee5fc600c993fdae2d13ce39913a5"
+        },
+        {
+          "path": "density/mammals/1/1/1.png",
+          "bytes": 6629,
+          "sha256": "dfe49cac5fe488a2cc98adafb8bf4cb0f136a19d471e7556525a89038caaf389"
+        },
+        {
+          "path": "density/mammals/2/0/0.png",
+          "bytes": 4911,
+          "sha256": "7c7a0c17f420f9365640be4e0fe367b9232726180ea8847efa5e01c80d170dc7"
+        },
+        {
+          "path": "density/mammals/2/0/1.png",
+          "bytes": 8924,
+          "sha256": "cd0eb38d50203915a87956528dbbd4dba80a1ccbc3723b9953756e9281969ba7"
+        },
+        {
+          "path": "density/mammals/2/0/2.png",
+          "bytes": 7650,
+          "sha256": "8c9e1f9ea135164239d362569155dca542e78a2fc765b919b0b8962f156bc314"
+        },
+        {
+          "path": "density/mammals/2/0/3.png",
+          "bytes": 3861,
+          "sha256": "23e18004f1185741498e5c7fcd627a68d9f9ab2968f8de40d939cdc63c23fca7"
+        },
+        {
+          "path": "density/mammals/2/1/0.png",
+          "bytes": 5413,
+          "sha256": "9e95ce8f5dda8022ac9189ac7f37e722315235b30e3d8e17deafb60236abbc56"
+        },
+        {
+          "path": "density/mammals/2/1/1.png",
+          "bytes": 9918,
+          "sha256": "4cd4278e219b740d7181d7c7cf0e5784a17f70a2c65e6fc16e1cf36ecceccca1"
+        },
+        {
+          "path": "density/mammals/2/1/2.png",
+          "bytes": 10044,
+          "sha256": "4f258db86a5991226dfc6623d6a6c50324c1dedd172eca9c82289ec880f1771a"
+        },
+        {
+          "path": "density/mammals/2/1/3.png",
+          "bytes": 3868,
+          "sha256": "952aa1e067b5fc696080c6a5619b659903b55c11900e12d52499e6d656c5f3a2"
+        },
+        {
+          "path": "density/mammals/2/2/0.png",
+          "bytes": 5416,
+          "sha256": "ec15e4f6b8613eefcff51a81f099d40a2866b5fcffa98bf14dd183997a5aa0e1"
+        },
+        {
+          "path": "density/mammals/2/2/1.png",
+          "bytes": 9842,
+          "sha256": "e08cc8ee3e54a3767e39df4a10c60e793ebee514a8a8f846c181726fb325fa7f"
+        },
+        {
+          "path": "density/mammals/2/2/2.png",
+          "bytes": 8737,
+          "sha256": "a1d7289e405e3b2ad0d16b92e7ca81c71c80ddc42983d70d1af401efc68e2c8e"
+        },
+        {
+          "path": "density/mammals/2/2/3.png",
+          "bytes": 2268,
+          "sha256": "7b4154e097ea18e589b45f390b403cd8f157b601171151bc2349cedb7108859f"
+        },
+        {
+          "path": "density/mammals/2/3/0.png",
+          "bytes": 3281,
+          "sha256": "5a44f9036c08c662c65bc04ec3edd510a987d8c621af1f6515415cf26fc4f805"
+        },
+        {
+          "path": "density/mammals/2/3/1.png",
+          "bytes": 8941,
+          "sha256": "1da7d3880e4a43ac5892378def7000d4af02be56ee0f38d87503cdb18882e45f"
+        },
+        {
+          "path": "density/mammals/2/3/2.png",
+          "bytes": 9892,
+          "sha256": "5d5919dab9d350b31d532a2b37855425bfea3303cac9b9ca171ab1aa266705b4"
+        },
+        {
+          "path": "density/mammals/2/3/3.png",
+          "bytes": 2686,
+          "sha256": "43a4177ce5393b44f04e6c8d3c8196c802bbca90fcd3e2833383f7218f9beb26"
+        },
+        {
+          "path": "density/marine/0/0/0.png",
+          "bytes": 7775,
+          "sha256": "5fd58013ae40c373fd136e7a0a10d8626520d0ff3bc1326fa000bb0164280cab"
+        },
+        {
+          "path": "density/marine/1/0/0.png",
+          "bytes": 7597,
+          "sha256": "a58f127ead5884b28ef3056d693bea2838ea839ee1b6c7344f7f3e45c1061c6a"
+        },
+        {
+          "path": "density/marine/1/0/1.png",
+          "bytes": 5966,
+          "sha256": "39076eef0f16853b4161aa10bb5e75ff46884460647cd758ac87d164cc83a839"
+        },
+        {
+          "path": "density/marine/1/1/0.png",
+          "bytes": 5962,
+          "sha256": "279e459fca98fbdd0f1531913c1479374025b4e0b775a5155cc60d087a3713a2"
+        },
+        {
+          "path": "density/marine/1/1/1.png",
+          "bytes": 5651,
+          "sha256": "543247e8c562616b5cac04ee5bb5f3e7107ca6b804b6a3dc26ab8512b6249a8c"
+        },
+        {
+          "path": "density/marine/2/0/0.png",
+          "bytes": 2690,
+          "sha256": "b556ed863e8ae739501cd76527c8680b4174f1d1c43250b86f3485fa74c06632"
+        },
+        {
+          "path": "density/marine/2/0/1.png",
+          "bytes": 7335,
+          "sha256": "6097a7477879e62d5bfffd3a3787e7545bc1beeda629bc0fd085ddb765360f86"
+        },
+        {
+          "path": "density/marine/2/0/2.png",
+          "bytes": 6602,
+          "sha256": "21d8c78996bc79c7930d07e6939aff0d35e3fb941809084f78dd0b245b5578d6"
+        },
+        {
+          "path": "density/marine/2/0/3.png",
+          "bytes": 3166,
+          "sha256": "5263a9c9d42d9418a7e2b5420ab647bbcb7f1e1e5044c361b63deabb1c98541c"
+        },
+        {
+          "path": "density/marine/2/1/0.png",
+          "bytes": 3546,
+          "sha256": "cd7582fb0c39994c3c23541c5060c23d6db2c68d19e75446867e27dc51c233d8"
+        },
+        {
+          "path": "density/marine/2/1/1.png",
+          "bytes": 9018,
+          "sha256": "f0a79dd13c5277c6babb0808973ac98894d0733f1c943fed00aee88c4c35123e"
+        },
+        {
+          "path": "density/marine/2/1/2.png",
+          "bytes": 8109,
+          "sha256": "25c6de16daccbc090ebabbcba5ecf9661b3792f0c53702318b9b50c950ca542f"
+        },
+        {
+          "path": "density/marine/2/1/3.png",
+          "bytes": 2134,
+          "sha256": "18a9cd131d517ea08e75452ea7512acd5f53592845a9ed2a96d6ecb99ac2e237"
+        },
+        {
+          "path": "density/marine/2/2/0.png",
+          "bytes": 3831,
+          "sha256": "9d92764a4fdecc955354bc53e0ea5d91367be5a03de1961da50e2791804fc6b0"
+        },
+        {
+          "path": "density/marine/2/2/1.png",
+          "bytes": 5418,
+          "sha256": "53516dd2134d209ff561847b6894e66fe4bac1b5d6a9487bd7b6adb246b7be06"
+        },
+        {
+          "path": "density/marine/2/2/2.png",
+          "bytes": 6431,
+          "sha256": "d7c24805bc236f4974fc305a50356f56392aa2883528d3e2098e09a2e8601041"
+        },
+        {
+          "path": "density/marine/2/2/3.png",
+          "bytes": 1646,
+          "sha256": "982b67a229406bb3d61be7b8eeb59d060b59d73a2068f3f02f428889c1d3c774"
+        },
+        {
+          "path": "density/marine/2/3/0.png",
+          "bytes": 1429,
+          "sha256": "dc94af45c431073641875ea789063850463ad602707a0dc79595ce07411c056d"
+        },
+        {
+          "path": "density/marine/2/3/1.png",
+          "bytes": 5637,
+          "sha256": "eb9eb8531599387992e84a36c942bccb547cefbdc7f71024c44ee690d348efcb"
+        },
+        {
+          "path": "density/marine/2/3/2.png",
+          "bytes": 8115,
+          "sha256": "efd4e63330767535bbe016a10b31551b742508ab612736010ebe6a0fcbeb3081"
+        },
+        {
+          "path": "density/marine/2/3/3.png",
+          "bytes": 2045,
+          "sha256": "2caee82515467f214e372bc4f6a69ff81aedc3fcc021b747db8f9124a2286c41"
+        },
+        {
+          "path": "density/plants/0/0/0.png",
+          "bytes": 8864,
+          "sha256": "158c9842dfbbd1875c004ffce30182cd50357a4fc9ac968583baf6ff3162807c"
+        },
+        {
+          "path": "density/plants/1/0/0.png",
+          "bytes": 9344,
+          "sha256": "3c3816edfb77d1f645a2bfc05ca23308329c43690ce8bb518a8f44e21dbafbc8"
+        },
+        {
+          "path": "density/plants/1/0/1.png",
+          "bytes": 5891,
+          "sha256": "98fa1701a5d7caf177acb91bbc611c56ea0cd0b89fb40ed358fdead80ebc656e"
+        },
+        {
+          "path": "density/plants/1/1/0.png",
+          "bytes": 8693,
+          "sha256": "31db647a967403254b036df1fc7b07f17d67d623a2063e0c49ba4aa400b47772"
+        },
+        {
+          "path": "density/plants/1/1/1.png",
+          "bytes": 6046,
+          "sha256": "5203d81388dfad502e7ed35c1c2fcd85c00599ecb6ed596275c3a7037cf32183"
+        },
+        {
+          "path": "density/plants/2/0/0.png",
+          "bytes": 5094,
+          "sha256": "4b00e5bba4a0ef70078811c929b593f3213882af6e45ed84e0dc1b4cf69587af"
+        },
+        {
+          "path": "density/plants/2/0/1.png",
+          "bytes": 8089,
+          "sha256": "592f3d2755d0b4e01237f313e5d9cc68dccbd1de6aabc25e6ce0c60e4e867751"
+        },
+        {
+          "path": "density/plants/2/0/2.png",
+          "bytes": 4949,
+          "sha256": "3f0e333af183519d69014425134f958f628cab28e967f0521ff961eb3e4799d1"
+        },
+        {
+          "path": "density/plants/2/0/3.png",
+          "bytes": 2010,
+          "sha256": "42a120384ca0dbc6dfe7c9ea9a85344dd08239446a78e0a86542e1fc075969af"
+        },
+        {
+          "path": "density/plants/2/1/0.png",
+          "bytes": 6546,
+          "sha256": "a45c667cd6309b0b5415d06804b9241517207db6e08bc9bf172ba28bf713cdff"
+        },
+        {
+          "path": "density/plants/2/1/1.png",
+          "bytes": 9957,
+          "sha256": "47c1d096b936849cae30374cb5cd11928c989d0f0187b9c8832dbcf85c92b262"
+        },
+        {
+          "path": "density/plants/2/1/2.png",
+          "bytes": 7885,
+          "sha256": "3c877439d353d8807f37143dab2d80b07b25a15794be6c4a30911356509eb3a0"
+        },
+        {
+          "path": "density/plants/2/1/3.png",
+          "bytes": 2486,
+          "sha256": "bb5a876da59e1b918d0d2048bca77760965fa4c470609860be6b9f9d142f12ad"
+        },
+        {
+          "path": "density/plants/2/2/0.png",
+          "bytes": 6365,
+          "sha256": "be9a1287b0449f8784420a42a7c02a0f0aa0461498496358aa18a88243c7f7a0"
+        },
+        {
+          "path": "density/plants/2/2/1.png",
+          "bytes": 9313,
+          "sha256": "1e05aa17f2b5df0eaf873c27d3f697027a98d3baf72da1370d8de1d76ea13b8b"
+        },
+        {
+          "path": "density/plants/2/2/2.png",
+          "bytes": 6105,
+          "sha256": "ffe40350462b8e54aa803ba63b7ab1089336a05fa6c3144fcd147e343c0696c1"
+        },
+        {
+          "path": "density/plants/2/2/3.png",
+          "bytes": 2270,
+          "sha256": "46507fd0a82f5be06620f3552d06d45fb1d3ff01db7ff074979999532d5f68ba"
+        },
+        {
+          "path": "density/plants/2/3/0.png",
+          "bytes": 5209,
+          "sha256": "bd1e0e515f8b42dd953915cb9a2a5b32d7d7a25e350034f0d782e6707e7a7a09"
+        },
+        {
+          "path": "density/plants/2/3/1.png",
+          "bytes": 9345,
+          "sha256": "4d9e449c08a0bb0eeafbebe9475833c11321cfe6d872b6ae8a0c2869f5adc492"
+        },
+        {
+          "path": "density/plants/2/3/2.png",
+          "bytes": 7499,
+          "sha256": "274a913502e9a68c2ec00a67c0e51f000d46b8646030cef755afad280d1fae7e"
+        },
+        {
+          "path": "density/plants/2/3/3.png",
+          "bytes": 2508,
+          "sha256": "844d037e6701409473a23c614fd0c199c8689fcf04235b441c4edc32e75e49c4"
+        },
+        {
+          "path": "density/provenance.json",
+          "bytes": 341,
+          "sha256": "a45fb9769b1c6e4bdd53a7155aa6e33bf369659a32af322353b9c1aded5f743c"
+        }
+      ]
+    },
+    {
+      "name": "GBIF occurrence records · local snapshot",
+      "author": "Original record publishers and observers, via GBIF",
+      "source": "https://www.gbif.org/",
+      "license": "Per record: CC0-1.0 or CC-BY-4.0",
+      "licenseUrl": "https://www.gbif.org/terms",
+      "usage": "断网时物种观察",
+      "downloadDate": "2026-11-29",
+      "notes": "343 个分类单元快照。每条保留 key、datasetKey、datasetName、recordedBy、license、原始观测与媒体信息；需按各原记录许可使用。",
+      "files": [
+        {
+          "path": "species/observations.json",
+          "bytes": 577757,
+          "sha256": "4097faac15165d70359f25ab1eb32f72bb982febb9ee631b4d03309643a90a3f"
+        }
+      ]
+    },
+    {
+      "name": "Capreolus capreolus · GBIF 6129939952",
+      "author": "Biray Pinar",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608694556/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129939952 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129939952.jpg",
+          "bytes": 117147,
+          "sha256": "ec93cbb87540f20f1d4145dab9afcebd12d778af325aa9db25f7bcff3ac807a9"
+        }
+      ]
+    },
+    {
+      "name": "Picea abies · GBIF 6130104261",
+      "author": "Biray Pinar",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608322674/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6130104261 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6130104261.jpg",
+          "bytes": 275588,
+          "sha256": "c36877f863e3c7a1447860f06985a9b1ec837fc974aa3db81aadfeddfb5b4a16"
+        }
+      ]
+    },
+    {
+      "name": "Bison bonasus · GBIF 6130883704",
+      "author": "Biray Pinar",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608693731/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6130883704 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6130883704.jpg",
+          "bytes": 193022,
+          "sha256": "66fb31664e5d2b9716f018ba2e98cc86daf6650087630db7221cedf5c1a2d2cf"
+        }
+      ]
+    },
+    {
+      "name": "Dendrocoptes medius · GBIF 6130892032",
+      "author": "Chris Kirby-Lambert",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608790265/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6130892032 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6130892032.jpg",
+          "bytes": 149843,
+          "sha256": "f58b481de0e06e44749d62fe57cb7515545b937b14b5d9c19591e41f19088982"
+        }
+      ]
+    },
+    {
+      "name": "Evernia prunastri · GBIF 6159139177",
+      "author": "Radosław Puchałka",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/614967210/original.jpg",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6159139177 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6159139177.jpg",
+          "bytes": 262191,
+          "sha256": "7ac109e5419d7f9e4f32e820c627a4758f352ff630029a784d58c37921aece4d"
+        }
+      ]
+    },
+    {
+      "name": "Hypogymnia physodes · GBIF 6159506804",
+      "author": "Radosław Puchałka",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/614967202/original.jpg",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6159506804 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6159506804.jpg",
+          "bytes": 174133,
+          "sha256": "372ec9e6c5370b9cb6690f44770b38ef6b4792128baf517f0748b6e9f8f720ab"
+        }
+      ]
+    },
+    {
+      "name": "Torilis japonica · GBIF 6159570333",
+      "author": "Radosław Puchałka",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/614967201/original.jpg",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6159570333 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6159570333.jpg",
+          "bytes": 80643,
+          "sha256": "70b7e58aade1855fc355379e8c4fcff1369c06caa0dfbf724b13dee15287fc1e"
+        }
+      ]
+    },
+    {
+      "name": "Xanthoria parietina · GBIF 6159632067",
+      "author": "Radosław Puchałka",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/614967220/original.jpg",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6159632067 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6159632067.jpg",
+          "bytes": 58192,
+          "sha256": "98d3ecfb0c193ed7be35f3b4a4c0a016a2f960ed33156a1bac4d6e9edd875c60"
+        }
+      ]
+    },
+    {
+      "name": "Caltha palustris · GBIF 6273162858",
+      "author": "Donald Davesne",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/655880764/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6273162858 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6273162858.jpg",
+          "bytes": 201951,
+          "sha256": "0fe7d03bee90e0425776298d220d91c9bf73551d5698b2b3d417bd621f74699a"
+        }
+      ]
+    },
+    {
+      "name": "Vulpes vulpes · GBIF 6273169983",
+      "author": "Donald Davesne",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/657472766/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6273169983 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6273169983.jpg",
+          "bytes": 317015,
+          "sha256": "cd2c8d33c4f51a0704a2acc51e5497672123481864c770a5aeae9f2f31d08501"
+        }
+      ]
+    },
+    {
+      "name": "Tamasa doddi · GBIF 6129822371",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608628555/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129822371 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129822371.jpg",
+          "bytes": 126310,
+          "sha256": "896bdf4802e4246978a0c94241fafe53d3c7404a1ae49e49c7f13eb0c8d6f4ea"
+        }
+      ]
+    },
+    {
+      "name": "Sipyloidea rentzi · GBIF 6129844007",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608626692/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129844007 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129844007.jpg",
+          "bytes": 141618,
+          "sha256": "772ed0d671f7b273661a0f00b238fac87adc2cdcb3f9e413585726002b0e5f1a"
+        }
+      ]
+    },
+    {
+      "name": "Simalia kinghorni · GBIF 6129860239",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/607902556/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129860239 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129860239.jpg",
+          "bytes": 234370,
+          "sha256": "341fb0603c764fad3199dd5b65f3cacc0d2dff8f2e2501cac999a1a278b3b7c1"
+        }
+      ]
+    },
+    {
+      "name": "Phricta spinosa · GBIF 6129861107",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/606606685/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129861107 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129861107.jpg",
+          "bytes": 135911,
+          "sha256": "2329047ffeb2f1907cd24dc1b5c71259a37427e2c655bfee1c3bc66bd055202b"
+        }
+      ]
+    },
+    {
+      "name": "Anoplognathus daemeli · GBIF 6129886320",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608883583/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129886320 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129886320.jpg",
+          "bytes": 182037,
+          "sha256": "9ad3463ea90252d257715789cb67d5aa9bae49431238631acbb4caee7626d1fe"
+        }
+      ]
+    },
+    {
+      "name": "Bracca rotundata · GBIF 6129891315",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608907152/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129891315 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129891315.jpg",
+          "bytes": 225033,
+          "sha256": "6135f8c08ee2a06699ba60170d7aa1c705f83ebed02a5dce400dd59349204304"
+        }
+      ]
+    },
+    {
+      "name": "Atractomorpha similis · GBIF 6129925245",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608838859/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129925245 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129925245.jpg",
+          "bytes": 55062,
+          "sha256": "07ae77dccf3b11116e171063dbca8a12269152de6e5d60708f10febd39ad1daa"
+        }
+      ]
+    },
+    {
+      "name": "Gymnotympana varicolor · GBIF 6129947843",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/606380564/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129947843 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129947843.jpg",
+          "bytes": 215827,
+          "sha256": "801cdd82edf4a91982ff524c3b80c8a26c38ff52649a686f8deaa01e7415d95b"
+        }
+      ]
+    },
+    {
+      "name": "Lophoptera vittigera · GBIF 6129948796",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/610155662/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129948796 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129948796.jpg",
+          "bytes": 246080,
+          "sha256": "2253d244033c6a58e4b25bbb7dccab7bda6de981e2fb237d5ff9c508c2d4ad1d"
+        }
+      ]
+    },
+    {
+      "name": "Bavia aericeps · GBIF 6129955365",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/607652684/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129955365 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129955365.jpg",
+          "bytes": 82978,
+          "sha256": "eba068d5ee80ab782b07ea8608e28f459b473f417b274e78a6cef573ba3303f7"
+        }
+      ]
+    },
+    {
+      "name": "Choristhemis flavoterminata · GBIF 6129960335",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608626609/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129960335 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129960335.jpg",
+          "bytes": 106921,
+          "sha256": "76097a81ce798ce7e91e6117ea013053e438cfc58381ad70b6a75cee13caa912"
+        }
+      ]
+    },
+    {
+      "name": "Syzygium jambos · GBIF 6129972843",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/607673044/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129972843 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129972843.jpg",
+          "bytes": 158145,
+          "sha256": "2732b4c48951f23569559e79b2c88a61bf538f80cae58a08ffdb4ecdeaa24b4d"
+        }
+      ]
+    },
+    {
+      "name": "Mastighaphoides tuberculatus · GBIF 6129974544",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/606633149/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129974544 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129974544.jpg",
+          "bytes": 76765,
+          "sha256": "f6cef8484b68b84033c8609a936ca66dfecb05ebc5b1cabcbd962269dc406346"
+        }
+      ]
+    },
+    {
+      "name": "Chloracantha lampra · GBIF 6129985247",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608623594/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6129985247 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6129985247.jpg",
+          "bytes": 109507,
+          "sha256": "9db0592ff9ef5fd28dadbd2f48124523126d0349114913923370b84c84373f94"
+        }
+      ]
+    },
+    {
+      "name": "Toxorhynchites speciosus · GBIF 6130017089",
+      "author": "Matt B",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608838693/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6130017089 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6130017089.jpg",
+          "bytes": 96936,
+          "sha256": "53e9bff052db51127287e48bbed4ffad0bb7ad59fc5bd6d28bb1b1f2dbbcf361"
+        }
+      ]
+    },
+    {
+      "name": "Thalassoma nigrofasciatum · GBIF 6195230241",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637584222/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195230241 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195230241.jpg",
+          "bytes": 193728,
+          "sha256": "03abf92843f27675d48bdfd281607bdda17c90c7dd90c252736b4e45bb8e9b29"
+        }
+      ]
+    },
+    {
+      "name": "Scarus oviceps · GBIF 6195232501",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637586813/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195232501 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195232501.jpg",
+          "bytes": 255141,
+          "sha256": "d34a63a18666def8a6cf5c8b94920f97d8b88beb27abe6616d0fbfb6c0160d9f"
+        }
+      ]
+    },
+    {
+      "name": "Plectorhinchus chaetodonoides · GBIF 6195238372",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637588186/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195238372 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195238372.jpg",
+          "bytes": 120589,
+          "sha256": "330b617769872111e8eb76cb5bdc09a3c933a2bb722bce066dbf47dcadb2cb5e"
+        }
+      ]
+    },
+    {
+      "name": "Scarus spinus · GBIF 6195286141",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637588984/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195286141 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195286141.jpg",
+          "bytes": 254797,
+          "sha256": "99c8f18d51bd6736757cea544e56619db7459ee01927a228e8acfe629e6a5153"
+        }
+      ]
+    },
+    {
+      "name": "Scarus quoyi · GBIF 6195296481",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637588232/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195296481 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195296481.jpg",
+          "bytes": 170723,
+          "sha256": "4e560177fef0c6a7e01f1cc2b2865fe259928d84298342a9a94f5417c84bae7c"
+        }
+      ]
+    },
+    {
+      "name": "Chaetodon lineolatus · GBIF 6195323056",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637588179/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195323056 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195323056.jpg",
+          "bytes": 119348,
+          "sha256": "1203f4a5b4dac7d15be63e85e369d031e393f8c1eeb3e0e754d20477e678f227"
+        }
+      ]
+    },
+    {
+      "name": "Halichoeres hortulanus · GBIF 6195323290",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637586982/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195323290 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195323290.jpg",
+          "bytes": 136390,
+          "sha256": "b90303c4a9017d4bfb7edacba0321b838513a72208fb1f5d0120f55a098cb4ea"
+        }
+      ]
+    },
+    {
+      "name": "Scarus frenatus · GBIF 6195357170",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637578988/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195357170 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195357170.jpg",
+          "bytes": 211554,
+          "sha256": "0b1c0b9cef8a40ec04937abd0ce6917ee51066dc4a84edd1fe21b245e5033c11"
+        }
+      ]
+    },
+    {
+      "name": "Amphiprion akindynos · GBIF 6195364901",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637583880/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195364901 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195364901.jpg",
+          "bytes": 244391,
+          "sha256": "e22c8eb6881db7335d5c04076cf9e2f83d4ba1717dff3258013a3ab33dd23fc7"
+        }
+      ]
+    },
+    {
+      "name": "Chaetodon auriga · GBIF 6195380514",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637582842/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195380514 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195380514.jpg",
+          "bytes": 152025,
+          "sha256": "62cb9f1b7b1a1bebf971ae5e5e3caf6aff5666a605dbc351951478057306735d"
+        }
+      ]
+    },
+    {
+      "name": "Naso unicornis · GBIF 6195389268",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637584133/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195389268 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195389268.jpg",
+          "bytes": 230607,
+          "sha256": "80c1914b95411b3546f1af30be5edde9c15ea97c1d8dc683b862f18ccf6f6796"
+        }
+      ]
+    },
+    {
+      "name": "Pomacanthus sexstriatus · GBIF 6195393175",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637584219/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195393175 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195393175.jpg",
+          "bytes": 87654,
+          "sha256": "266db012816d97479c5af194f1f7f8f8e51f543663ed73148f697e8b5f5336c3"
+        }
+      ]
+    },
+    {
+      "name": "Chlorurus spilurus · GBIF 6195413932",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637579014/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195413932 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195413932.jpg",
+          "bytes": 208158,
+          "sha256": "ee615a893f1c2aa84c55fd49e2e7c08c4a6a108b5c0831baf0e75295729b4d4c"
+        }
+      ]
+    },
+    {
+      "name": "Naso lituratus · GBIF 6195415806",
+      "author": "PampaSorro",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/637586954/original.jpg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "usage": "物种观察照片",
+      "downloadDate": "2026-11-29",
+      "notes": "观测与原始署名：https://www.gbif.org/occurrence/6195415806 。仅尺寸压缩至1280×960以内，无生成、内容替换。",
+      "files": [
+        {
+          "path": "species/6195415806.jpg",
+          "bytes": 160154,
+          "sha256": "92929e7fc138d53b23a0377a4d542ba745df896ac502761480ed3024ecd79d34"
+        }
+      ]
+    },
+    {
+      "name": "jacaranda_tree",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant jacaranda_tree_LOD0, geometry simplification ratio 0.12, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/jacaranda_tree.glb",
+          "bytes": 14473148,
+          "sha256": "23a2a0e5da13bce63baaf5bc11bc40e5afee3c93dd8e7f728014754d7710fe61"
+        }
+      ]
+    },
+    {
+      "name": "grass_bermuda_01",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected publisher mature variant grass_bermuda_01_medium_a; original geometry retained, meshopt compression, 1k PBR; original opacity restored separately.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/grass_bermuda_01.glb",
+          "bytes": 438164,
+          "sha256": "de8973140858a17f1de11e505db3ff7d3b032c695b1e8070cade9ee942232a26"
+        }
+      ]
+    },
+    {
+      "name": "shrub_02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant shrub_02_a, geometry simplification ratio 0.65, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/shrub_02.glb",
+          "bytes": 376560,
+          "sha256": "56aa44ade8267ba7d04133a0799d047a8b5de4281aca63c07d19adb10720708d"
+        }
+      ]
+    },
+    {
+      "name": "calathea_orbifolia_01",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant calathea_orbifolia_01_a, geometry simplification ratio 1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/calathea_orbifolia_01.glb",
+          "bytes": 411240,
+          "sha256": "f44bb031467e26ac47b2cc870e44ce8d0a778b53469d63d48ecfbbf0248d66c8"
+        }
+      ]
+    },
+    {
+      "name": "dead_tree_trunk",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/dead_tree_trunk",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant dead_tree_trunk, geometry simplification ratio 0.6, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/dead_tree_trunk.glb",
+          "bytes": 1064516,
+          "sha256": "9de9e596c75c01f22f09180307cc8c9f3e2a0c639ac4824dede788e56e487b9a"
+        }
+      ]
+    },
+    {
+      "name": "rock_face_02",
+      "author": "Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/rock_face_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant rock_face_02, geometry simplification ratio 1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/rock_face_02.glb",
+          "bytes": 1035360,
+          "sha256": "fca906485b1eb9ca0e5b9abda21ec20f9ab74e62b97a8ba0d734307e1366da80"
+        }
+      ]
+    },
+    {
+      "name": "quiver_tree_01",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant quiver_tree_01, geometry simplification ratio 0.45, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/quiver_tree_01.glb",
+          "bytes": 1665748,
+          "sha256": "14f95e8154e493d0965456dd6629b4965264430c1bbcffd2bc8fbf1f168744ab"
+        }
+      ]
+    },
+    {
+      "name": "crystalline_iceplant",
+      "author": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/crystalline_iceplant",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant crystalline_iceplant_a_LOD0, geometry simplification ratio 1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/crystalline_iceplant.glb",
+          "bytes": 703788,
+          "sha256": "601ac3d37df6403a72a5fc974816635d0cb38df48bdc009783f403c22ffdcfb3"
+        }
+      ]
+    },
+    {
+      "name": "namaqualand_rocks_01",
+      "author": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_rocks_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant namaqualand_rocks_02_a, geometry simplification ratio 0.7, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/namaqualand_rocks_01.glb",
+          "bytes": 943728,
+          "sha256": "9c5d8c7a6d7c0c519108e2178e6fe647089d66237d47775279a886148b6a59ac"
+        }
+      ]
+    },
+    {
+      "name": "wild_rooibos_bush",
+      "author": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant wild_rooibos_bush_a, geometry simplification ratio 0.7, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/wild_rooibos_bush.glb",
+          "bytes": 497488,
+          "sha256": "4254c2940cdade533d1ea6c66a16e8a27f99ec1395b5ba9705ea0cfae193b015"
+        }
+      ]
+    },
+    {
+      "name": "island_tree_02",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant island_tree_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/island_tree_02.glb",
+          "bytes": 3833888,
+          "sha256": "6e9298d5e36c31b808d793fa06fdbe5f7d3726d276b6ec950ff89b23d8cfb906"
+        }
+      ]
+    },
+    {
+      "name": "tree_small_02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant tree_small_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/tree_small_02.glb",
+          "bytes": 6281052,
+          "sha256": "c7e6338849fc5ed5867d43c8e6ffa56144fbfeadd7ae43dd372a86243e2d4ca0"
+        }
+      ]
+    },
+    {
+      "name": "grass_medium_02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant grass_medium_02_e, geometry simplification ratio 0.1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/grass_medium_02.glb",
+          "bytes": 190696,
+          "sha256": "64bab119f588c26a9f852f57bfa5e16b4d10970ac9e4f8e2cbd9deff34f2a1ae"
+        }
+      ]
+    },
+    {
+      "name": "grass_ground",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/grass_ground-color.jpg",
+          "bytes": 876584,
+          "sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b"
+        },
+        {
+          "path": "v2/textures/grass_ground-normal.jpg",
+          "bytes": 1310516,
+          "sha256": "7000e2ccd479bb7b66dcdf4faef7b47554324566886314ca620cbf03e274e826"
+        },
+        {
+          "path": "v2/textures/grass_ground-arm.jpg",
+          "bytes": 896135,
+          "sha256": "b8c13e5972827dda6465fc98bbb8b3a0e67215bf8e864c729072fc9c1cc502ef"
+        }
+      ]
+    },
+    {
+      "name": "brown_mud_03",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/brown_mud_03",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/brown_mud_03-color.jpg",
+          "bytes": 526262,
+          "sha256": "6da4fbd6fc5d21044dcbdbd96e098fb464ed544b42c982e72ce8ccd1d53686c5"
+        },
+        {
+          "path": "v2/textures/brown_mud_03-normal.jpg",
+          "bytes": 1229474,
+          "sha256": "b53758dbc93f1ab3ad2884ca07a217dd90450e6a70d055f34573573668812a2a"
+        },
+        {
+          "path": "v2/textures/brown_mud_03-arm.jpg",
+          "bytes": 277655,
+          "sha256": "5ccf63481d1e10893d389a55280c764034e218de173dd6a40610f1b111e06249"
+        }
+      ]
+    },
+    {
+      "name": "coast_sand_03",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/coast_sand_03",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/coast_sand_03-color.jpg",
+          "bytes": 1164522,
+          "sha256": "83f048d3d2931f193e498e7e9e687fba116c227fba827998614003707cd27c38"
+        },
+        {
+          "path": "v2/textures/coast_sand_03-normal.jpg",
+          "bytes": 1522963,
+          "sha256": "9fbc52583f761577df65556f8cca80b33fb54094cda8b5deae3025ab56bedfb2"
+        },
+        {
+          "path": "v2/textures/coast_sand_03-arm.jpg",
+          "bytes": 1126675,
+          "sha256": "8fe9615ece10cce49642ff7daed6188c7db463438d8529d4a1a24a408293b2ad"
+        }
+      ]
+    },
+    {
+      "name": "rocky_terrain_02",
+      "author": "Amal Kumar",
+      "source": "https://polyhaven.com/a/rocky_terrain_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/rocky_terrain_02-color.jpg",
+          "bytes": 843188,
+          "sha256": "d570c10b1d5302f4fde9e0e94f4cbab0d5e112fc3fe2b3b91c38a98bd3ddaf4b"
+        },
+        {
+          "path": "v2/textures/rocky_terrain_02-normal.jpg",
+          "bytes": 993692,
+          "sha256": "f4f9d9671c660f4e509e96d5da3091887dfd557e1353e313fa2d1dc789499ffd"
+        },
+        {
+          "path": "v2/textures/rocky_terrain_02-arm.jpg",
+          "bytes": 524868,
+          "sha256": "1894a2b068c006b27087703b8b8ffb9ac67af469481897d395f54735d699a8a1"
+        }
+      ]
+    },
+    {
+      "name": "snow_03",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/snow_03",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/snow_03-color.jpg",
+          "bytes": 574004,
+          "sha256": "1210d17f1395c030c33c1a2c6dc3f5e0e9edac4c4365d163fc9ebb52416cddc3"
+        },
+        {
+          "path": "v2/textures/snow_03-normal.jpg",
+          "bytes": 1434358,
+          "sha256": "f26e3f11af257e6b46920e470299f69e24949e628a4b23059305a87842e9e8be"
+        },
+        {
+          "path": "v2/textures/snow_03-arm.jpg",
+          "bytes": 248443,
+          "sha256": "e92ab535532a2c9f46b948b29db0676bba39d89b4e15fa16d7deab94369b4203"
+        }
+      ]
+    },
+    {
+      "name": "withered_grass",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/withered_grass",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/withered_grass-color.jpg",
+          "bytes": 1138384,
+          "sha256": "8bebfb639ef74f651bc445526c46c845beee52a86d831848b82eb2bbbf2d98ee"
+        },
+        {
+          "path": "v2/textures/withered_grass-normal.jpg",
+          "bytes": 1472149,
+          "sha256": "5afc122862b4c91fa5fc4d4290e1b61d5abfdfa36a2ae05b754b5a8e32e9a110"
+        },
+        {
+          "path": "v2/textures/withered_grass-arm.jpg",
+          "bytes": 1109845,
+          "sha256": "94107e39002fd6de0c9993107b50e5a4379db15144a90009e3d4da2d11ab94d3"
+        }
+      ]
+    },
+    {
+      "name": "Tinamu Tao singing in the Amazonian Rainforest",
+      "author": "felix.blume",
+      "source": "https://freesound.org/people/felix.blume/sounds/408650/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 0s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Tefé, Amazonas, Brazil; 3°39′10″S 64°57′31″W",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/rainforest.mp3",
+          "bytes": 1441167,
+          "sha256": "3d27289a5a8e646a216fd4cae8aea02416c37ac1162c6bfecede55f47729d139"
+        }
+      ]
+    },
+    {
+      "name": "Rain Sound and Rainforest.mp3",
+      "author": "INNORECORDS",
+      "source": "https://freesound.org/people/INNORECORDS/sounds/457447/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 10s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Original page does not specify exact location",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/rain.mp3",
+          "bytes": 1441167,
+          "sha256": "3f4044dc1f5fb9eb32807f77d23afaca25f03f2972603935f1c017727509b60a"
+        }
+      ]
+    },
+    {
+      "name": "Dry Grasses in Wind",
+      "author": "flumpytripod",
+      "source": "https://freesound.org/people/flumpytripod/sounds/845415/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 0s, up to 35s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Southern Ohio, United States",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/savanna.mp3",
+          "bytes": 560945,
+          "sha256": "1112db3cd3c29a847c473ebbc29632235414801a002bcdd0e363792b105bad2d"
+        }
+      ]
+    },
+    {
+      "name": "mountain wind heavy strong gusts Swiss Alps.flac",
+      "author": "kyles",
+      "source": "https://freesound.org/people/kyles/sounds/454092/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 10s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Swiss Alps, Switzerland",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/alpine.mp3",
+          "bytes": 1441167,
+          "sha256": "2197966f7bcc09d44a3796a242c2d3bc4f1fcefb08c1603fa18c354b7b87e633"
+        }
+      ]
+    },
+    {
+      "name": "Many Frogs at Night in Marsh.wav",
+      "author": "bmacphail",
+      "source": "https://freesound.org/people/bmacphail/sounds/569543/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 0s, up to 60s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Vancouver, Canada",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/wetland.mp3",
+          "bytes": 960932,
+          "sha256": "108a208e2f22140cb7f6d9ff3a4e3ad8a58cea4c2828cb3396ea4d4180f555f7"
+        }
+      ]
+    },
+    {
+      "name": "Desert binaural Wind.WAV",
+      "author": "Benbojangles",
+      "source": "https://freesound.org/people/Benbojangles/sounds/457159/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 30s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: La Oliva, Fuerteventura, Canary Islands, Spain",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/desert.mp3",
+          "bytes": 1441167,
+          "sha256": "7783927d67ba06646e14f4e899d6304a74fc4f940bddd400a8063cfb33ccc9ce"
+        }
+      ]
+    },
+    {
+      "name": "Sea waves on the beach, some seagulls in background",
+      "author": "felix.blume",
+      "source": "https://freesound.org/people/felix.blume/sounds/500171/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 10s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Caleta Portales, Valparaíso, Chile",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/coast.mp3",
+          "bytes": 1441167,
+          "sha256": "b2209cc2f537347ea8ae5c20e491f2252bbfdce024543e2ef24b33326f79e94c"
+        }
+      ]
+    },
+    {
+      "name": "water flows creek",
+      "author": "caquet",
+      "source": "https://freesound.org/people/caquet/sounds/486299/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 5s, up to 80s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Rigi Klösterli, Schwyz, Switzerland",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/stream.mp3",
+          "bytes": 1281088,
+          "sha256": "62e465a2344329f046d36290b7684ced2052ed5e667c385063b8c8cc19034b47"
+        }
+      ]
+    },
+    {
+      "name": "Costa Rica cloud forest at night.wav",
+      "author": "sethlind",
+      "source": "https://freesound.org/people/sethlind/sounds/332722/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 0s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Monteverde, Costa Rica; December 2015",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/rainforest-night.mp3",
+          "bytes": 1441167,
+          "sha256": "a68f41e301a3116e88d31ac9c93e8b1612b4d345a0263c4d92f7265912f03868"
+        }
+      ]
+    },
+    {
+      "name": "African savanna 2.wav",
+      "author": "AugustSandberg",
+      "source": "https://freesound.org/people/AugustSandberg/sounds/202876/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Excerpt of author public HQ MP3, start 0s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio. Recording location: Masai Mara National Park, Siana, Narok, Kenya",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/audio/savanna-night.mp3",
+          "bytes": 1441167,
+          "sha256": "bddab7ffb4d7ebdb8855b80775b3ac319ef631df2a70a405aabb219a44a0fc4f"
+        }
+      ]
+    },
+    {
+      "name": "forest_slope",
+      "author": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/forest_slope",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k HDR photographic environment; no generated image.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/environments/nature.hdr",
+          "bytes": 1911073,
+          "sha256": "926a6bb81897919b2924f42407162b8d54be91eab2da3fe7fe19daf308cfa09a"
+        }
+      ]
+    },
+    {
+      "name": "jacaranda_tree MID LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant jacaranda_tree_LOD0, geometry simplification ratio 0.12, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 24000 triangles for distance LOD (ratio 0.027767525647359365).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/jacaranda_tree-mid.glb",
+          "bytes": 1477048,
+          "sha256": "de7b47b720aa36af8d253b78ac67662d4eaf6577ebeb55e651ca2f9b96fd4b55"
+        }
+      ]
+    },
+    {
+      "name": "jacaranda_tree LOD LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant jacaranda_tree_LOD0, geometry simplification ratio 0.12, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.0034709407059199207).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/jacaranda_tree-lod.glb",
+          "bytes": 1086672,
+          "sha256": "db245950069639d4e0f5f296844dd7d7a2a15d56ea2d3c532bf246f7d07ecf9f"
+        }
+      ]
+    },
+    {
+      "name": "tree_small_02 MID LOD",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant tree_small_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 24000 triangles for distance LOD (ratio 0.0660856635413655).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/tree_small_02-mid.glb",
+          "bytes": 2085376,
+          "sha256": "fefda76ea72533940356de5643d3fec27c9b0c48dbf4f44f037f8fb14db67c5e"
+        }
+      ]
+    },
+    {
+      "name": "tree_small_02 LOD LOD",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant tree_small_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.008260707942670687).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/tree_small_02-lod.glb",
+          "bytes": 1774284,
+          "sha256": "73edfa8c04de631fd3639f926bb4cfb03ff4e340b20461c84efd5bd11d154d1f"
+        }
+      ]
+    },
+    {
+      "name": "island_tree_02 MID LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant island_tree_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 24000 triangles for distance LOD (ratio 0.168321831341525).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/island_tree_02-mid.glb",
+          "bytes": 2285316,
+          "sha256": "2988681c7205ac609bd3087267c9466d2bedc1a25980e96d7f601e15777b7be6"
+        }
+      ]
+    },
+    {
+      "name": "island_tree_02 LOD LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant island_tree_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.021040228917690626).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/island_tree_02-lod.glb",
+          "bytes": 1789484,
+          "sha256": "1ed386d6e69205cd8bff9943ec1deb1e76967e52b8f29639a094af53e1bb15f5"
+        }
+      ]
+    },
+    {
+      "name": "quiver_tree_01 MID LOD",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant quiver_tree_01, geometry simplification ratio 0.45, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 16000 triangles for distance LOD (ratio 0.23687911762528685).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/quiver_tree_01-mid.glb",
+          "bytes": 1321112,
+          "sha256": "04f10df68f6bea88db2f0098f1271642ed42c63020d7a387b87aed6838849a0a"
+        }
+      ]
+    },
+    {
+      "name": "quiver_tree_01 LOD LOD",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Selected existing source variant quiver_tree_01, geometry simplification ratio 0.45, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.04441483455474128).",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/quiver_tree_01-lod.glb",
+          "bytes": 1219756,
+          "sha256": "c299b0853703583beb3244eed5aeeeececd9eada95c6d7dfbf0ccb73fc29832f"
+        }
+      ]
+    },
+    {
+      "name": "Blue Whale - Textured",
+      "author": "Bohdan Lvov",
+      "source": "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing licensed model; original skeleton and animation preserved, normalized to scene scale. Motion/instances are illustrative, not observed individuals.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/blue-whale.glb",
+          "bytes": 3784260,
+          "sha256": "9e1f6eb4d8ace554d8cc324925ae7141c2505419587a2062d218c66208b5f8d0"
+        },
+        {
+          "path": "v2/provenance/whale-license.json",
+          "bytes": 5476,
+          "sha256": "aa0e1e0eeafd428e8d60e4e31b7d5db1c4e9048695de13e18b69962947e89454"
+        }
+      ]
+    },
+    {
+      "name": "Animated Swimming Tropical Fish School Loop",
+      "author": "LasquetiSpice",
+      "source": "https://sketchfab.com/3d-models/animated-swimming-tropical-fish-school-loop-62ccf83b35c744d7b5ffb7be80d4ea99",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing licensed model; original skeleton and animation preserved, normalized to scene scale. Motion/instances are illustrative, not observed individuals.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/fish-school.glb",
+          "bytes": 10120776,
+          "sha256": "27b39a88aedcff15b31e8e827b9f4ade35c3faac8304749928dca6de9c0f253e"
+        },
+        {
+          "path": "v2/provenance/fish-school-license.json",
+          "bytes": 4873,
+          "sha256": "4c8073517f8e1e1deb12fe4b03379cdc79fdd0671cee32453c1885cfebf34975"
+        }
+      ]
+    },
+    {
+      "name": "Scarlet Macaw",
+      "author": "Mateus Schwaab",
+      "source": "https://sketchfab.com/3d-models/scarlet-macaw-0bb61160866b4811bd79b6d11e3d8907",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing licensed model; original skeleton and animation preserved, normalized to scene scale. Motion/instances are illustrative, not observed individuals.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/scarlet-macaw.glb",
+          "bytes": 654268,
+          "sha256": "3ac9a7921b7a3677d5692db84dba514447355878216b3d60420e3b023fdd6070"
+        },
+        {
+          "path": "v2/provenance/macaw-license.json",
+          "bytes": 4941,
+          "sha256": "0ae3fc80e338598a04182372630cedb76fe70484e400d72eb180ab52fe5f30a1"
+        }
+      ]
+    },
+    {
+      "name": "Acropora cervicornis · Smithsonian specimen scan",
+      "author": "Smithsonian Institution / National Museum of Natural History",
+      "source": "https://3d-api.si.edu/voyager/3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing skeletal specimen scan, scaled and partially buried for display; not a claim of living Caribbean species in Queensland. Scene assets express visual habitat, not measured taxonomy.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/branching-coral.glb",
+          "bytes": 5667744,
+          "sha256": "c8e1189cbd23cfab84a8fdd6b2f410b4569df4b371fb8542c09d07cd1b5fb249"
+        },
+        {
+          "path": "v2/provenance/branching-coral.json",
+          "bytes": 18572,
+          "sha256": "cf48743a9fded32e785e25fa6b0cf6941efc8c4314fe9f025d57f3666ac4d069"
+        }
+      ]
+    },
+    {
+      "name": "Fir tree distance LOD · fir-mid",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing tree geometry simplified/quantized with glTF Transform and Meshopt; no replacement/generated plant geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/fir-mid.glb",
+          "bytes": 2985720,
+          "sha256": "08f6cf046cad9b8eb6e14918df373a800a761ef77b128fdb2a72bf44871a0092"
+        }
+      ]
+    },
+    {
+      "name": "Fir tree distance LOD · fir-distant",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing tree geometry simplified/quantized with glTF Transform and Meshopt; no replacement/generated plant geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/fir-distant.glb",
+          "bytes": 806172,
+          "sha256": "55313fd5afb8ce46796d94aebdb38843f1c669dc1282241fd4b36386d079f7fe"
+        }
+      ]
+    },
+    {
+      "name": "Fir tree distance LOD · fir-silhouette",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing tree geometry simplified/quantized with glTF Transform and Meshopt; no replacement/generated plant geometry.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/fir-silhouette.glb",
+          "bytes": 211892,
+          "sha256": "66d598031b5240ebab7c5f2854e2bf2dae9cf06453dafcfcb3b8bfd3631f3727"
+        }
+      ]
+    },
+    {
+      "name": "Madrepora spicifera distance LOD · coral-mid",
+      "author": "Smithsonian Institution / NMNH",
+      "source": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Simplification of the original credited scan.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/coral-mid.glb",
+          "bytes": 1416664,
+          "sha256": "a193aa735f61f51ed915848ed03af98948d0ed886e3a600d155a57b696684a2f"
+        }
+      ]
+    },
+    {
+      "name": "Madrepora spicifera distance LOD · coral-lod",
+      "author": "Smithsonian Institution / NMNH",
+      "source": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Simplification of the original credited scan.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/coral-lod.glb",
+          "bytes": 586520,
+          "sha256": "d680faa3355d10263a7bc003c61083d5f912aaf164eab1d9d0204fd2daaf1c3e"
+        }
+      ]
+    },
+    {
+      "name": "Coverage-preserving fir LOD · fir-canopy",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Whole disconnected original needle components sampled spatially; thin axes widened for distance pixel coverage. This is a derived LOD of existing geometry, not generated tree geometry. Original photographic PBR retained.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/fir-canopy.glb",
+          "bytes": 10660252,
+          "sha256": "a15d6456201061637d55d94a0535dd9a75d6a5e5098da4df7eda3cd27bc2d767"
+        }
+      ]
+    },
+    {
+      "name": "Coverage-preserving fir LOD · fir-canopy-far",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Whole disconnected original needle components sampled spatially; thin axes widened for distance pixel coverage. This is a derived LOD of existing geometry, not generated tree geometry. Original photographic PBR retained.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/fir-canopy-far.glb",
+          "bytes": 6788920,
+          "sha256": "8a8b97cef753c62313a0c84b6b80c7d4cfa03fe44845b6a8e245744cf55abaeb"
+        }
+      ]
+    },
+    {
+      "name": "Coverage-preserving broadleaf LOD · tree_small_02-canopy",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Whole original leaf clusters sampled rather than deleting foliage through global simplification. Leaf cluster size adjusted for distance pixel coverage; original trunk and photographic textures retained. Scene height is an artistic canopy scale, not site botanical measurement.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/tree_small_02-canopy.glb",
+          "bytes": 7011052,
+          "sha256": "4dcaa5fb79a96e66fddadffdd085cfaeeae71c4e5a259573ffc9cc687057cddf"
+        }
+      ]
+    },
+    {
+      "name": "Coverage-preserving broadleaf LOD · tree_small_02-canopy-far",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Whole original leaf clusters sampled rather than deleting foliage through global simplification. Leaf cluster size adjusted for distance pixel coverage; original trunk and photographic textures retained. Scene height is an artistic canopy scale, not site botanical measurement.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/tree_small_02-canopy-far.glb",
+          "bytes": 6105636,
+          "sha256": "aa43c854f876e8b6ca3d0c3175433bf7f808dc09868a05e7ecb9a49b19e287cf"
+        }
+      ]
+    },
+    {
+      "name": "Madrepora scanned reef LOD · coral-reef",
+      "author": "Smithsonian Institution / NMNH",
+      "source": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing scanned specimen simplified for near/far reef patches; source textures retained. Skeletal specimen, not a living colony survey.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/coral-reef.glb",
+          "bytes": 1317088,
+          "sha256": "18b2f7a6d2a027ed16c159362a7f836f189107da39f5c88f9504951b4887ad6a"
+        }
+      ]
+    },
+    {
+      "name": "Madrepora scanned reef LOD · coral-reef-far",
+      "author": "Smithsonian Institution / NMNH",
+      "source": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing scanned specimen simplified for near/far reef patches; source textures retained. Skeletal specimen, not a living colony survey.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "models/coral-reef-far.glb",
+          "bytes": 586616,
+          "sha256": "1e03dfd88db28efba19adbafe2e332d0f8ce696e48b766c23a6e4b42451dcf82"
+        }
+      ]
+    },
+    {
+      "name": "Acropora scanned reef LOD · branching-coral-mid",
+      "author": "Smithsonian Institution / NMNH",
+      "source": "https://3d-api.si.edu/voyager/3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Original skeletal scan simplified for LOD; no generated geometry or colour.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/branching-coral-mid.glb",
+          "bytes": 1237680,
+          "sha256": "629e73cfbbedb5faa629b2211c563fcacc79a97896639c62b15d030c5fd0edb3"
+        }
+      ]
+    },
+    {
+      "name": "Acropora scanned reef LOD · branching-coral-far",
+      "author": "Smithsonian Institution / NMNH",
+      "source": "https://3d-api.si.edu/voyager/3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.si.edu/openaccess/faq",
+      "downloadDate": "2026-11-29",
+      "notes": "Original skeletal scan simplified for LOD; no generated geometry or colour.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/branching-coral-far.glb",
+          "bytes": 374796,
+          "sha256": "deaf85078c2d832264b6135a98aafe0d6355c9661ceea6e90a7789efd087153c"
+        }
+      ]
+    },
+    {
+      "name": "Dinacon 2025 underwater scan · Acropora Cytherea",
+      "author": "Anten; repository copyright Kyle Chisholm",
+      "source": "https://scan3d.dinacon.org/assets/models/acropora_cytherea_anten.glb",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original underwater photogrammetry from Les Village, Bali, Dinacon 2025. Names follow scanner catalogue, not a new taxonomic identification or Queensland survey. Source substrate retained and partly embedded in scene ground. Geometry simplified to near/far LOD; source photographic colours retained, no generated texture. Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: b2cb9e60e94d4bdbefa425f2a329df183eb45cc8dfb2c7dc4589686acbb93ea5",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/acropora_cytherea_anten-reef.glb",
+          "bytes": 2102628,
+          "sha256": "e9b155da054e38b8234ae101ccd36c49c75506991ac12544296acbaf337c7fca"
+        },
+        {
+          "path": "v2/models/acropora_cytherea_anten-reef-far.glb",
+          "bytes": 183196,
+          "sha256": "ae406422880c621accc661cfde914210dc946a6f7f9cca2d1ca4aa26e2036d8c"
+        }
+      ]
+    },
+    {
+      "name": "Dinacon 2025 underwater scan · Porites Lutea",
+      "author": "Anten; repository copyright Kyle Chisholm",
+      "source": "https://scan3d.dinacon.org/assets/models/porites_lutea_anten.glb",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original underwater photogrammetry from Les Village, Bali, Dinacon 2025. Names follow scanner catalogue, not a new taxonomic identification or Queensland survey. Source substrate retained and partly embedded in scene ground. Geometry simplified to near/far LOD; source photographic colours retained, no generated texture. Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: 5166f84efc97bd47b7b4d0d8021633fa479fdb1acb80e26ff877130b3ed0117b",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/porites_lutea_anten-reef.glb",
+          "bytes": 2124676,
+          "sha256": "b71598955540272678ff4b342d5d6208d884009f25a467cd8ed1179af03b6bcc"
+        },
+        {
+          "path": "v2/models/porites_lutea_anten-reef-far.glb",
+          "bytes": 184724,
+          "sha256": "ebaedd2b27e62bdfaa574c55ccdc15bc415edd9dc8063cf589482c91540a7355"
+        }
+      ]
+    },
+    {
+      "name": "Dinacon 2025 underwater scan · Favia",
+      "author": "Komang; repository copyright Kyle Chisholm",
+      "source": "https://scan3d.dinacon.org/assets/models/favia_komang.glb",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original underwater photogrammetry from Les Village, Bali, Dinacon 2025. Names follow scanner catalogue, not a new taxonomic identification or Queensland survey. Source substrate retained and partly embedded in scene ground. Geometry simplified to near/far LOD; source photographic colours retained, no generated texture. Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: dd1f7d8afdbb15a0c5a1ee678a183d1c9a95f579f139d38662d9a88e1bd493a1",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/favia_komang-reef.glb",
+          "bytes": 2818764,
+          "sha256": "726bf997e68662befdae40ed39f02ed4c7912bd0080e4980af2541775f5e3856"
+        },
+        {
+          "path": "v2/models/favia_komang-reef-far.glb",
+          "bytes": 236876,
+          "sha256": "fc704e678c8ff2ade9f2c8147ebe4f7924ec8592ac88106bcf81ffba3ee72e5d"
+        }
+      ]
+    },
+    {
+      "name": "Dinacon 2025 underwater scan · Sponge 4",
+      "author": "Anten; repository copyright Kyle Chisholm",
+      "source": "https://scan3d.dinacon.org/assets/models/sponge_4_anten.glb",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original underwater photogrammetry from Les Village, Bali, Dinacon 2025. Names follow scanner catalogue, not a new taxonomic identification or Queensland survey. Source substrate retained and partly embedded in scene ground. Geometry simplified to near/far LOD; source photographic colours retained, no generated texture. Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: 436d6d4a39af1b44fc0b6fb335a1ba42fe0525c0125465f8d3381b8f7b0ba5fc",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/sponge_4_anten-reef.glb",
+          "bytes": 2310324,
+          "sha256": "671de86fe52e997d1789a139ed39e8c397d70a0fa46a9d46fda6c6e2cd0b6a33"
+        },
+        {
+          "path": "v2/models/sponge_4_anten-reef-far.glb",
+          "bytes": 204924,
+          "sha256": "69bbb93a6cdd09201e493d065c69e3bd66bbb4e96cb81484c14def37b10193f2"
+        }
+      ]
+    },
+    {
+      "name": "Dinacon 2025 underwater scan · Pincushion Starfish",
+      "author": "Komang; repository copyright Kyle Chisholm",
+      "source": "https://scan3d.dinacon.org/assets/models/pincushion_starfish_komang.glb",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original underwater photogrammetry from Les Village, Bali, Dinacon 2025. Names follow scanner catalogue, not a new taxonomic identification or Queensland survey. Source substrate retained and partly embedded in scene ground. Geometry simplified to near/far LOD; source photographic colours retained, no generated texture. Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: a12f887c667606e1a6df213f1ab34386cf7d9dabbc6964b5e2fe2d4f9e2614c0",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/pincushion_starfish_komang-reef.glb",
+          "bytes": 2663460,
+          "sha256": "81f3b5326a2d55018d7b02b59d15c44837aa65654e96a0b5e9e2f7e238c5a13f"
+        },
+        {
+          "path": "v2/models/pincushion_starfish_komang-reef-far.glb",
+          "bytes": 217788,
+          "sha256": "6fa11e2ebcba922f1cdde1c7a4d205f588fccf72d70584d9ed05e8150417be82"
+        }
+      ]
+    },
+    {
+      "name": "Dinacon 2025 underwater scan · Lobophytum",
+      "author": "Komang; repository copyright Kyle Chisholm",
+      "source": "https://scan3d.dinacon.org/assets/models/lobophytum_komang.glb",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original underwater photogrammetry from Les Village, Bali, Dinacon 2025. Names follow scanner catalogue, not a new taxonomic identification or Queensland survey. Source substrate retained and partly embedded in scene ground. Geometry simplified to near/far LOD; source photographic colours retained, no generated texture. Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: 5c0816337ead7df34083d1e37371ab03118d0119ffc8536d9bf8067efaad1036",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/lobophytum_komang-reef.glb",
+          "bytes": 2676136,
+          "sha256": "d10c7c8d0c7a58b47ed0281f023f63deeb176a23085c95e50a683a2da535f26f"
+        },
+        {
+          "path": "v2/models/lobophytum_komang-reef-far.glb",
+          "bytes": 234368,
+          "sha256": "cd2a53f9f924d8c29e91e9afa24577c20921d0d02bc58a0673190993ccfa47a5"
+        }
+      ]
+    },
+    {
+      "name": "Dina3D repository license and scan catalogue",
+      "author": "Kyle Chisholm / named Dinacon 2025 scanners",
+      "source": "https://github.com/Reobos/Dina3D",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Reobos/Dina3D/blob/main/LICENSE",
+      "downloadDate": "2026-11-29",
+      "notes": "Original MIT notice preserved verbatim; per-scan source and named author in provenance.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/provenance/dinacon-LICENSE.txt",
+          "bytes": 1070,
+          "sha256": "14b682dd187d1685b269bca6f50cd9683d7298580a7bc4a1c97c7ec32c05d8f8"
+        },
+        {
+          "path": "v2/provenance/dinacon-scans.json",
+          "bytes": 6718,
+          "sha256": "d47bd9c55cd9ab91b6d00598d5af01cdd34e449a51ee0c3163f6c8e689f2da38"
+        }
+      ]
+    },
+    {
+      "name": "fir_tree_01 original opacity mask",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fir_tree_01/fir_tree_01_twig_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/fir_tree_01-alpha.png",
+          "bytes": 371026,
+          "sha256": "3f399629337e7ac3af27a01b08ffb9c0d60224a9dd374a1427761a5c2eea9d6e"
+        }
+      ]
+    },
+    {
+      "name": "fern_02 original opacity mask",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fern_02/fern_02_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/fern_02-alpha.png",
+          "bytes": 114589,
+          "sha256": "ea3c64284c7ebdeedf484d2d816eae92825ec526140c3bb83859ddc7a64001f9"
+        }
+      ]
+    },
+    {
+      "name": "grass_bermuda_01 original opacity mask",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_bermuda_01/grass_bermuda_01_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/grass_bermuda_01-alpha.png",
+          "bytes": 59564,
+          "sha256": "e58b3052aad2f107cdd763e437f80ed8fb5a31bcc43b44023f7f767cb3d9888e"
+        }
+      ]
+    },
+    {
+      "name": "grass_medium_02 original opacity mask",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_medium_02/grass_medium_02_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/grass_medium_02-alpha.png",
+          "bytes": 110617,
+          "sha256": "15976877b3dbd22cd496a9549f1eb7d86710846a3631fb87eedbf046519e339f"
+        }
+      ]
+    },
+    {
+      "name": "jacaranda_tree original opacity mask",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/jacaranda_tree-alpha.png",
+          "bytes": 506043,
+          "sha256": "c708a7e928a2e4d26981b021a22deeefc0ebb0e467f60b53cfa636a7e24d68f7"
+        }
+      ]
+    },
+    {
+      "name": "tree_small_02 original opacity mask",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/tree_small_02-alpha.png",
+          "bytes": 264711,
+          "sha256": "4f143e2dda8a6a572f427ac378b92255d21761e4611de0d26e21816c01aa533b"
+        }
+      ]
+    },
+    {
+      "name": "island_tree_02 original opacity mask",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/island_tree_02-alpha.png",
+          "bytes": 57438,
+          "sha256": "f4341f147988dbe6b58d9ca841a8f0e4bcff25bc40d05f9877da82006d489c39"
+        }
+      ]
+    },
+    {
+      "name": "nettle_plant original opacity mask",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/nettle_plant",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/nettle_plant/nettle_plant_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/nettle_plant-alpha.png",
+          "bytes": 189288,
+          "sha256": "61d98e886a20e401f7eb6e2d64e8513b2409e54feb41e83ecbf3b10aaa035810"
+        }
+      ]
+    },
+    {
+      "name": "shrub_sorrel_01 original opacity mask",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_sorrel_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_sorrel_01/shrub_sorrel_01_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/shrub_sorrel_01-alpha.png",
+          "bytes": 64408,
+          "sha256": "4788b2a1e8a53cf6f706b1e75bc4007afec3fc823fd3ccaf9b48a52dc1eb04da"
+        }
+      ]
+    },
+    {
+      "name": "shrub_02 original opacity mask",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_02/shrub_02_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/shrub_02-alpha.png",
+          "bytes": 91741,
+          "sha256": "5c2c31bac311051db77443e1780078403c2df0a832c40fe6ed7bcd982695cdf0"
+        }
+      ]
+    },
+    {
+      "name": "wild_rooibos_bush original opacity mask",
+      "author": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original 1k publisher opacity texture, unmodified. Restores alpha missing in JPEG diffuse exports. Original download: https://dl.polyhaven.org/file/ph-assets/Models/png/1k/wild_rooibos_bush/wild_rooibos_bush_alpha_1k.png",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/textures/wild_rooibos_bush-alpha.png",
+          "bytes": 90888,
+          "sha256": "6a9fcd7a62aab1366b0ae50273c4a638591e932049a647ccadce6687ce657b72"
+        }
+      ]
+    },
+    {
+      "name": "Kloppenheim 06 PureSky · 2k HDRI",
+      "author": "Greg Zaal, Jarod Guest",
+      "source": "https://polyhaven.com/a/kloppenheim_06_puresky",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "downloadDate": "2026-11-29",
+      "notes": "Original real photographic HDRI. PMREM lighting, photographic sky and slow atmospheric rotation; brightness changes with visual day/night.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/environments/sky.hdr",
+          "bytes": 4434394,
+          "sha256": "99451201586489ef3288c97bfac2a2ac232a5491c51a1faf0ec8ea39f3ccd533"
+        },
+        {
+          "path": "v2/environments/sky-provenance.json",
+          "bytes": 1767,
+          "sha256": "9d9d32bceee545791645563900ed9a8e88b6393d51367e512570044910c8bf6a"
+        }
+      ]
+    },
+    {
+      "name": "forest real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/forest.json",
+          "bytes": 523153,
+          "sha256": "24b69e7921571832c94e811411d32d0d60905804f2e2beccdab2b07adba00f77"
+        }
+      ]
+    },
+    {
+      "name": "forest-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/forest-horizon.json",
+          "bytes": 132505,
+          "sha256": "94bb356007223d2285a70a392a60890a579395fd5ae9ed4a7f371baad2b9a161"
+        }
+      ]
+    },
+    {
+      "name": "ocean real DEM",
+      "author": "NOAA National Geophysical Data Center; Open Topo Data API hosting",
+      "source": "https://api.opentopodata.org/v1/etopo1",
+      "license": "Public Domain (NOAA ETOPO1 US federal work)",
+      "licenseUrl": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:316",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/ocean.json",
+          "bytes": 120918,
+          "sha256": "4df21a4cc875b8eaa897fa115d75ee9dcf85606348c33a7255469639e502f317"
+        }
+      ]
+    },
+    {
+      "name": "ocean-horizon real DEM",
+      "author": "NOAA National Geophysical Data Center; Open Topo Data API hosting",
+      "source": "https://api.opentopodata.org/v1/etopo1",
+      "license": "Public Domain (NOAA ETOPO1 US federal work)",
+      "licenseUrl": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:316",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/ocean-horizon.json",
+          "bytes": 134415,
+          "sha256": "cc84835ac5fed3a55cbd2a36deba4fa171d4bdd815c886c0c4f8d25f71ad4a64"
+        }
+      ]
+    },
+    {
+      "name": "rainforest real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/rainforest.json",
+          "bytes": 450333,
+          "sha256": "cbfe3babf9076f6c8435d60090908e72d97a625ee34b1a32d1ba026b904635d7"
+        }
+      ]
+    },
+    {
+      "name": "rainforest-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/rainforest-horizon.json",
+          "bytes": 123873,
+          "sha256": "0ce2ad5f7b9da82033aed53c1ba84fef7ede549322139739e93c36b8307c13c8"
+        }
+      ]
+    },
+    {
+      "name": "savanna real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/savanna.json",
+          "bytes": 569885,
+          "sha256": "46b72fafa2ddda17489e845f814b7ca5bcbf5aa9ed148014955236a720a68d33"
+        }
+      ]
+    },
+    {
+      "name": "savanna-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/savanna-horizon.json",
+          "bytes": 149554,
+          "sha256": "e5beeb98d5147a90f4a497050929cb7ca44c8c104bab9ad9f551ba0ecfb6fd6f"
+        }
+      ]
+    },
+    {
+      "name": "alpine real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/alpine.json",
+          "bytes": 589289,
+          "sha256": "5a42db2e7d3bbb47a4bd9c0913f01cb0283fe26e5bbfe9af775f2dedec28aeae"
+        }
+      ]
+    },
+    {
+      "name": "alpine-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/alpine-horizon.json",
+          "bytes": 147300,
+          "sha256": "00bd3d974e8378b36f27e3be282919615b5c40f338ca23dd163947e0f2dae858"
+        }
+      ]
+    },
+    {
+      "name": "wetland real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/wetland.json",
+          "bytes": 523502,
+          "sha256": "b2c380cc439718b01bcf127b4da76ebaf8275082bc902917a708ebb285cd49ec"
+        }
+      ]
+    },
+    {
+      "name": "wetland-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/wetland-horizon.json",
+          "bytes": 132969,
+          "sha256": "f433ae3e42fa205cf8c8beee3dc6e4a9e849b9da9cd7a0bc41af03aefc8b9a9b"
+        }
+      ]
+    },
+    {
+      "name": "desert real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/desert.json",
+          "bytes": 522071,
+          "sha256": "7dcaf749c1b79fbb21be63f43b3e617194b00707953aa6c085570b28e513c43b"
+        }
+      ]
+    },
+    {
+      "name": "desert-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/desert-horizon.json",
+          "bytes": 133083,
+          "sha256": "22f74a7c3b9c27f2b41afa88d909f5a0805b43f74d9443ae7c376b84970fa5c8"
+        }
+      ]
+    },
+    {
+      "name": "coast real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision. Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey. Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey. Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/coast.json",
+          "bytes": 495119,
+          "sha256": "b82e815e344b0237c2561250a23d7c0a23484e09465af28fab6a8250260d20aa"
+        }
+      ]
+    },
+    {
+      "name": "coast-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "downloadDate": "2026-11-29",
+      "notes": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/terrain/coast-horizon.json",
+          "bytes": 140580,
+          "sha256": "f488e5d08e9e286efa6e95b33c10693dbb6355236881077a6823774db311d207"
+        }
+      ]
+    },
+    {
+      "name": "GBIF Life View stratified observation snapshot",
+      "author": "Original observers and dataset publishers via GBIF",
+      "source": "https://www.gbif.org/",
+      "license": "Per record: CC0-1.0 / CC-BY-4.0",
+      "licenseUrl": "https://www.gbif.org/terms",
+      "downloadDate": "2026-11-29",
+      "notes": "5100 actual coordinate records, 2204 unique species keys. Stratified exhibition sample, not global totals, abundance or population density. All queries, taxonomy and marine-survey provenance preserved.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/observations.json",
+          "bytes": 6912827,
+          "sha256": "10bd2e6412a51b4cb21425c6fa8734efc109a32b6a4c75ae2cfbe1c5a3957947"
+        },
+        {
+          "path": "life/provenance.json",
+          "bytes": 52220,
+          "sha256": "78c1a28e7065e4d2e04e5f2ea6c9eb8dc3a8eb3d054589b48e120a4eb9a8805a"
+        }
+      ]
+    },
+    {
+      "name": "Euphorbia hypericifolia · GBIF 5938044634",
+      "author": "Raja Sekhar Chimirala",
+      "source": "https://www.gbif.org/occurrence/5938044634",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604989081/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938044634.jpg",
+          "bytes": 77125,
+          "sha256": "6cface7ef22c425d011f0bb1a47e3d819494c792e82b2066f9e1b07f0d57a7c9"
+        }
+      ]
+    },
+    {
+      "name": "Leonurus quinquelobatus · GBIF 5938053095",
+      "author": "Евгений Маринкин",
+      "source": "https://www.gbif.org/occurrence/5938053095",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604428703/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938053095.jpg",
+          "bytes": 109866,
+          "sha256": "04a52a8a571ca6ab19b02b281f7ada935776a5937fdcc5df7b1bc3b22c91eec9"
+        }
+      ]
+    },
+    {
+      "name": "Arenga engleri · GBIF 5938060300",
+      "author": "銀杏",
+      "source": "https://www.gbif.org/occurrence/5938060300",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604412822/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938060300.jpg",
+          "bytes": 177564,
+          "sha256": "3b95bf4b0562d73f3321e3d6c37bd33ad8dc94c3cfb63306a970467527b93fe4"
+        }
+      ]
+    },
+    {
+      "name": "Lappula squarrosa · GBIF 5938065353",
+      "author": "Евгений Маринкин",
+      "source": "https://www.gbif.org/occurrence/5938065353",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604427606/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938065353.jpg",
+          "bytes": 20911,
+          "sha256": "982b790a36f29a0207bb72d3cb8d3cbf98d5641389e8ae53f787d6300f1a8557"
+        }
+      ]
+    },
+    {
+      "name": "Passer montanus · GBIF 5938027458",
+      "author": "FUKUDA Kazuhito 福田一人",
+      "source": "https://www.gbif.org/occurrence/5938027458",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604959732/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938027458.jpg",
+          "bytes": 304812,
+          "sha256": "9e7a081420f5066921a3c6af89cbe1287cc3cecd356f491b4f839f5ce7b9cfe3"
+        }
+      ]
+    },
+    {
+      "name": "Corvus cornix · GBIF 5938027515",
+      "author": "Дарья Орлова",
+      "source": "https://www.gbif.org/occurrence/5938027515",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605076137/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938027515.jpg",
+          "bytes": 45684,
+          "sha256": "a8e6d9820e39413e8f1086d0866a872c1177e82d788f1a4a4b0ad1b5147a75f8"
+        }
+      ]
+    },
+    {
+      "name": "Bombycilla garrulus · GBIF 5938028039",
+      "author": "Marina Potapova",
+      "source": "https://www.gbif.org/occurrence/5938028039",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605316502/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938028039.jpg",
+          "bytes": 197186,
+          "sha256": "917f5220a5563a9bcafcca26f097ad7775409ee29596f426dc66f5bd4cc7f2e1"
+        }
+      ]
+    },
+    {
+      "name": "Ardea cinerea · GBIF 5938028054",
+      "author": "胡正恆(Jackson Hu)",
+      "source": "https://www.gbif.org/occurrence/5938028054",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605330572/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938028054.jpg",
+          "bytes": 226725,
+          "sha256": "52c582ada0fc2dbf671fc4c037d63536a7fc5c7c70cb4b8f624ec353392447cc"
+        }
+      ]
+    },
+    {
+      "name": "Muntiacus reevesi · GBIF 5938030164",
+      "author": "Yi-fan翊凡",
+      "source": "https://www.gbif.org/occurrence/5938030164",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604989127/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938030164.jpg",
+          "bytes": 189183,
+          "sha256": "7980beca3ea5fdfbd24832f8c7053e765d660fcb17f6ef26e9821cbd377c4aed"
+        }
+      ]
+    },
+    {
+      "name": "Callosciurus erythraeus · GBIF 5938031706",
+      "author": "MIMI",
+      "source": "https://www.gbif.org/occurrence/5938031706",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605098032/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938031706.jpg",
+          "bytes": 217505,
+          "sha256": "bff5c03bd23c851501e007f9284af98c93424d6970ea3f272dcf484cea131167"
+        }
+      ]
+    },
+    {
+      "name": "Macaca cyclopis · GBIF 5938050972",
+      "author": "Yi-fan翊凡",
+      "source": "https://www.gbif.org/occurrence/5938050972",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604989187/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938050972.jpg",
+          "bytes": 316745,
+          "sha256": "b97e63134c5d913733f2bb88ce658ffea4e2ba750c362b1506f80a150ebcef0c"
+        }
+      ]
+    },
+    {
+      "name": "Sus scrofa · GBIF 5938104700",
+      "author": "Stephen Matthews",
+      "source": "https://www.gbif.org/occurrence/5938104700",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604445137/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938104700.jpg",
+          "bytes": 249301,
+          "sha256": "08f33b784ebc275b8525279f8691520858e52f65429cdcd4b1560d5aced64038"
+        }
+      ]
+    },
+    {
+      "name": "Tursiops truncatus · GBIF 5938267333",
+      "author": "ignacio_diaz05",
+      "source": "https://www.gbif.org/occurrence/5938267333",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605487927/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938267333.jpg",
+          "bytes": 56036,
+          "sha256": "83ce2d72df83015bceef4cd996e9ead75a6751f0b38c1aa0acc12317b19d87cf"
+        }
+      ]
+    },
+    {
+      "name": "Megaptera novaeangliae · GBIF 6129844010",
+      "author": "Tomás Tamagno",
+      "source": "https://www.gbif.org/occurrence/6129844010",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/608627038/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6129844010.jpg",
+          "bytes": 169345,
+          "sha256": "665980427c0435c7716a3ce523909a01c3a8f34eea2c515a1aa5b6515ca9f76e"
+        }
+      ]
+    },
+    {
+      "name": "Polypedates occidentalis · GBIF 5938604523",
+      "author": "ABHINAV JEEVAN K",
+      "source": "https://www.gbif.org/occurrence/5938604523",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605593463/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938604523.jpg",
+          "bytes": 190137,
+          "sha256": "7c76ea3a3f34d54115529659d2a8eb5b4c10789a0be339b44006917dc994d0e9"
+        }
+      ]
+    },
+    {
+      "name": "Micrixalus herrei · GBIF 5938711518",
+      "author": "Ronith Urs",
+      "source": "https://www.gbif.org/occurrence/5938711518",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605341748/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938711518.jpg",
+          "bytes": 170040,
+          "sha256": "161f1d4d23e938001080aeae95aa5cc387f34dd9a26daed019be081bf3d6445d"
+        }
+      ]
+    },
+    {
+      "name": "Limnonectes hascheanus · GBIF 6129846227",
+      "author": "Oscar Hopgood",
+      "source": "https://www.gbif.org/occurrence/6129846227",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/609483989/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6129846227.jpg",
+          "bytes": 196009,
+          "sha256": "ac2558f0d6cc4be9ae3c64041ebfb008017ae13a5e1b93e31976d3987df35aa1"
+        }
+      ]
+    },
+    {
+      "name": "Polypedates megacephalus · GBIF 6129893947",
+      "author": "PampaSorro",
+      "source": "https://www.gbif.org/occurrence/6129893947",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/608587738/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6129893947.jpg",
+          "bytes": 79928,
+          "sha256": "3f7329ea4bd2acddf0487de705815f3b2e07efcc1b9d736646a3b0450ac07894"
+        }
+      ]
+    },
+    {
+      "name": "Trachemys scripta · GBIF 5938049924",
+      "author": "MIMI",
+      "source": "https://www.gbif.org/occurrence/5938049924",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605115156/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938049924.jpg",
+          "bytes": 128900,
+          "sha256": "25e2ff5297418885a5e756524f3e0d678ac2edceebc7df52a144f1c365e04a3e"
+        }
+      ]
+    },
+    {
+      "name": "Hemidactylus platyurus · GBIF 5938064037",
+      "author": "Andreas Manz",
+      "source": "https://www.gbif.org/occurrence/5938064037",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605622952/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938064037.jpg",
+          "bytes": 63583,
+          "sha256": "b35d4ce2f82e82e435abc8593ae4e2d8ff5c980814bd28388318f75fb3ce41c7"
+        }
+      ]
+    },
+    {
+      "name": "Mauremys sinensis · GBIF 5938079202",
+      "author": "MIMI",
+      "source": "https://www.gbif.org/occurrence/5938079202",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605098540/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938079202.jpg",
+          "bytes": 104071,
+          "sha256": "b889eedded39d8a244e65031fcd2caa541c8a39663faa53f44870286c3b3ad21"
+        }
+      ]
+    },
+    {
+      "name": "Varanus salvator · GBIF 5938101774",
+      "author": "Senko",
+      "source": "https://www.gbif.org/occurrence/5938101774",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605087591/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938101774.jpg",
+          "bytes": 201692,
+          "sha256": "151b77ef8f22eea9bf0aec780c9090fd5407f1c0db3c374e51a7eebcbd20cced"
+        }
+      ]
+    },
+    {
+      "name": "Tetramorium lanuginosum · GBIF 5938029488",
+      "author": "Mitul and Vijul Singh",
+      "source": "https://www.gbif.org/occurrence/5938029488",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/604771676/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938029488.jpg",
+          "bytes": 59185,
+          "sha256": "de99ff2340a1e2b304938892666f654f9801acd7fca88a04ae0d00ed5b151a1d"
+        }
+      ]
+    },
+    {
+      "name": "Glycythyma chrysorycta · GBIF 5938037297",
+      "author": "Aleksandr Gromov",
+      "source": "https://www.gbif.org/occurrence/5938037297",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605401832/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938037297.jpg",
+          "bytes": 115553,
+          "sha256": "b9cd384e091edb56b2fa908a20e97d0433618b7ff9ba952f570ffcfcc309828e"
+        }
+      ]
+    },
+    {
+      "name": "Elymnias hypermnestra · GBIF 5938065210",
+      "author": "PampaSorro",
+      "source": "https://www.gbif.org/occurrence/5938065210",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605599960/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938065210.jpg",
+          "bytes": 80091,
+          "sha256": "1939c5aa83195288c25fcc672b3ed0492c4e838acec39039a781b3d87cfea2cd"
+        }
+      ]
+    },
+    {
+      "name": "Crocothemis servilia · GBIF 5938066424",
+      "author": "Rainer Breitling",
+      "source": "https://www.gbif.org/occurrence/5938066424",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605336644/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/5938066424.jpg",
+          "bytes": 81604,
+          "sha256": "28d0722dee8f5432916c158742026023da0992c49b6690138fe9af400b89d780"
+        }
+      ]
+    },
+    {
+      "name": "Balaenoptera musculus · GBIF 6159261031",
+      "author": "Egor Dyukarev",
+      "source": "https://www.gbif.org/occurrence/6159261031",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/615430245/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6159261031.jpg",
+          "bytes": 193385,
+          "sha256": "4d915d4b6eafb57ea8fdbd72636c87dfa38c5aef955d41de1b45fcfaf63a50a4"
+        }
+      ]
+    },
+    {
+      "name": "Chaetodon auriga · GBIF 6159263780",
+      "author": "Jan Ebr & Ivana Ebrová",
+      "source": "https://www.gbif.org/occurrence/6159263780",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/615061262/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6159263780.jpg",
+          "bytes": 116747,
+          "sha256": "8db945f79407f8d61262e84b6c52c8fbc565406896ece1af622ecd9361476bb8"
+        }
+      ]
+    },
+    {
+      "name": "Xestospongia testudinaria · GBIF 6129931185",
+      "author": "Jay Paroline",
+      "source": "https://www.gbif.org/occurrence/6129931185",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/605836685/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6129931185.jpg",
+          "bytes": 159235,
+          "sha256": "8df245c8f7cd425e1b4fe2387d9890c9113f0153f46bf078b829db2790b170d2"
+        }
+      ]
+    },
+    {
+      "name": "Pocillopora damicornis · GBIF 6130466992",
+      "author": "Aleksandr Gromov",
+      "source": "https://www.gbif.org/occurrence/6130466992",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/606600663/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6130466992.jpg",
+          "bytes": 199305,
+          "sha256": "6d14e2ca88a87fad0cbc08663d21db647237ba012d63158c2a0a1aad6430ba8d"
+        }
+      ]
+    },
+    {
+      "name": "Tubastraea micranthus · GBIF 6869228846",
+      "author": "Nicola Crockford",
+      "source": "https://www.gbif.org/occurrence/6869228846",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/753468732/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6869228846.jpg",
+          "bytes": 90230,
+          "sha256": "85a20279ffae31eef874c0e6f41845ee66f8a74bac3f6de703cc3aae1f00a994"
+        }
+      ]
+    },
+    {
+      "name": "Coelastrea aspera · GBIF 6869348889",
+      "author": "Nicola Crockford",
+      "source": "https://www.gbif.org/occurrence/6869348889",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Resized within 1024×768 and JPEG recompressed; no generated imagery. Original photograph: https://inaturalist-open-data.s3.amazonaws.com/photos/753445144/original.jpg",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "life/photos/6869348889.jpg",
+          "bytes": 141009,
+          "sha256": "e54f3a76f6e8230be5396d5b1f9c35e1cee8789bbe8c85c93b56a3893a5853f8"
+        }
+      ]
+    },
+    {
+      "name": "GBIF regional offline expansion cache",
+      "author": "Original observers and dataset publishers via GBIF",
+      "source": "https://techdocs.gbif.org/en/openapi/v1/occurrence",
+      "license": "Per record: CC-BY-4.0",
+      "licenseUrl": "https://www.gbif.org/terms",
+      "downloadDate": "2026-11-29",
+      "notes": "Unmodified record identifiers, coordinates, scientific names, dataset/source and media licenses. May overlap global snapshot; not a population census.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "species/regional-v2.json",
+          "bytes": 464126,
+          "sha256": "f21905cf346781b26c759530a035b968eecbf085074f9069f2f323b860d197b5"
+        }
+      ]
+    },
+    {
+      "name": "Source manifests and model specifications",
+      "author": "A Living Earth maintainers; original source authors credited above",
+      "source": "https://www.gbif.org/terms",
+      "license": "Metadata; source-specific terms retained",
+      "licenseUrl": "",
+      "downloadDate": "2026-11-29",
+      "notes": "Attribution/provenance records and source model measurements, not newly generated natural assets.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/model-info.json",
+          "bytes": 11319,
+          "sha256": "52624dcd5ebcef0c35868b3fc37f1eacdb7dd59984ed4f7737a45fbc23660c96"
+        },
+        {
+          "path": "v2/credits.json",
+          "bytes": 38362,
+          "sha256": "61dbfd1015c2272da6847f9a65cf866fee839110fa7a3269ad1422ca8001e285"
+        },
+        {
+          "path": "v2/textures/opacity-credits.json",
+          "bytes": 7260,
+          "sha256": "1dfdfc2a9bcd20483b912a8fa1d83daae4905aee9f91302b4a577c52d8766cb6"
+        },
+        {
+          "path": "v2/terrain/provenance.json",
+          "bytes": 23401,
+          "sha256": "3c654aaad3faa2c1aa685c67a32872f9c4319b4b43d28c44ed9db6ed3a47f0b6"
+        },
+        {
+          "path": "v2/terrain/TERRAIN_ATTRIBUTION.md",
+          "bytes": 12300,
+          "sha256": "2ce4d3414b4592d17ad56a5af57feb480686ddcfb0a3e4ea0b566d28cde13567"
+        }
+      ]
+    }
+  ],
+  "onlineServices": [
+    {
+      "name": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "license": "Esri service terms; online use with provider attribution, not CC0, no tiles redistributed",
+      "terms": "https://www.esri.com/en-us/legal/terms/full-master-agreement"
+    },
+    {
+      "name": "Cesium World Terrain / ion",
+      "url": "https://cesium.com/ion/",
+      "license": "Cesium ion account service terms; token authorization required; provider credits retained"
+    },
+    {
+      "name": "Open-Meteo geocoding / GeoNames",
+      "url": "https://open-meteo.com/en/docs/geocoding-api",
+      "license": "CC-BY-4.0 / GeoNames attribution"
+    }
+  ]
+}

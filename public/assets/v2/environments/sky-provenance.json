@@ -1,0 +1,63 @@
+{
+  "asset": {
+    "evs_cap": 12,
+    "type": 0,
+    "whitebalance": 5319,
+    "tags": [
+      "pure skies"
+    ],
+    "date_published": 1669420800,
+    "name": "Kloppenheim 06 (Pure Sky)",
+    "categories": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "pure skies"
+    ],
+    "staging": null,
+    "date_taken": 1572799620,
+    "coords": [
+      -25.648383,
+      30.151945
+    ],
+    "authors": {
+      "Greg Zaal": "Original",
+      "Jarod Guest": "Sky edits"
+    },
+    "info": "Edited sky-only version of [Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06).",
+    "files_hash": "32a160eb0580bedda5929ba831209105e1e24947",
+    "max_resolution": [
+      24576,
+      12288
+    ],
+    "sponsors": [
+      "37678923",
+      "76058381"
+    ],
+    "description": "Free 24K unclipped HDRI. Soft, low-contrast sunrise with warm sun rays breaking through scattered clouds, cool blue ambient light.",
+    "category_id": "61ac0f4c-0977-548f-b345-f34c2d9eff35",
+    "attributes": {
+      "time_of_day": "sunset",
+      "weather": "partly_cloudy",
+      "light_type": "natural",
+      "contrast": "low",
+      "environment": "outdoor",
+      "sky_view": "open"
+    },
+    "category": "Pure Skies",
+    "img_version": "2602f66e",
+    "download_count": 506971,
+    "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/kloppenheim_06_puresky.png?width=256&height=256&format=webp&v=2602f66e"
+  },
+  "file": {
+    "size": 4434394,
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_06_puresky_2k.hdr",
+    "md5": "590a829b3cf71216451655e601d542c6"
+  },
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/kloppenheim_06_puresky"
+}

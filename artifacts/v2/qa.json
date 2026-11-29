@@ -1,0 +1,337 @@
+{
+  "scenes": {
+    "forest": {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000172,
+        16
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 5303,
+      "triangles": 17923980,
+      "geometries": 47,
+      "textures": 59,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false
+    },
+    "ocean": {
+      "id": "ocean",
+      "position": [
+        0,
+        8,
+        18
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 339,
+      "triangles": 7190414,
+      "geometries": 23,
+      "textures": 58,
+      "budget": 1,
+      "depth": 19,
+      "microhabitat": "浅水岩礁",
+      "loading": false
+    },
+    "rainforest": {
+      "id": "rainforest",
+      "position": [
+        16,
+        0.8669999999999944,
+        32
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 4879,
+      "triangles": 14395307,
+      "geometries": 39,
+      "textures": 55,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "层叠树冠",
+      "loading": false
+    },
+    "savanna": {
+      "id": "savanna",
+      "position": [
+        16,
+        1.7440000000000966,
+        0
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 7183,
+      "triangles": 2282322,
+      "geometries": 11,
+      "textures": 24,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "开阔草地",
+      "loading": false
+    },
+    "alpine": {
+      "id": "alpine",
+      "position": [
+        0,
+        -4.56700000000028,
+        16
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 3379,
+      "triangles": 4525030,
+      "geometries": 16,
+      "textures": 35,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "山地草甸",
+      "loading": false
+    },
+    "wetland": {
+      "id": "wetland",
+      "position": [
+        0,
+        1.9090000000000034,
+        -16
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 6406,
+      "triangles": 10406744,
+      "geometries": 22,
+      "textures": 29,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "浅水池塘",
+      "loading": false
+    },
+    "desert": {
+      "id": "desert",
+      "position": [
+        -16,
+        4.733000000000016,
+        0
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 278,
+      "triangles": 1293295,
+      "geometries": 10,
+      "textures": 26,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "沙丘",
+      "loading": false
+    },
+    "coast": {
+      "id": "coast",
+      "position": [
+        0,
+        1.663,
+        16
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 2003,
+      "triangles": 4512779,
+      "geometries": 19,
+      "textures": 35,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "海岸小径",
+      "loading": false
+    }
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "missing": [],
+  "cleanup": [
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4613504746995518,
+        13.164780029894194
+      ],
+      "fps": 60,
+      "distance": 2.835219970105806,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 17923980,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "ocean",
+      "position": [
+        0,
+        8,
+        14.846196092410004
+      ],
+      "fps": 60,
+      "distance": 3.153803907589996,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 7167264,
+      "geometries": 0,
+      "textures": 8,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "浅水岩礁",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "rainforest",
+      "position": [
+        16,
+        0.8527755905775787,
+        29.139344037753283
+      ],
+      "fps": 60,
+      "distance": 2.8606559622467174,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 14169295,
+      "geometries": 0,
+      "textures": 2,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "层叠树冠",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "savanna",
+      "position": [
+        16,
+        1.832763728732898,
+        -2.8353332465649665
+      ],
+      "fps": 60,
+      "distance": 2.8353332465649665,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 3240937,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "开阔草地",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "alpine",
+      "position": [
+        2.0339452279874903,
+        -3.7658484970466306,
+        14.024602697655192
+      ],
+      "fps": 60,
+      "distance": 2.835335552022763,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 4483666,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "山地草甸",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "wetland",
+      "position": [
+        0,
+        1.944642527383344,
+        -18.835343666301814
+      ],
+      "fps": 60,
+      "distance": 2.8353436663018137,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 10356020,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "浅水池塘",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "desert",
+      "position": [
+        -16,
+        4.916693654681751,
+        -2.8352226477847084
+      ],
+      "fps": 60,
+      "distance": 2.8352226477847084,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 1799854,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "沙丘",
+      "loading": false,
+      "disposed": true
+    },
+    {
+      "id": "coast",
+      "position": [
+        -2.690585823511254,
+        1.6703048244313932,
+        15.105989854005323
+      ],
+      "fps": 60,
+      "distance": 2.835225954808745,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 5931426,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "海岸小径",
+      "loading": false,
+      "disposed": true
+    }
+  ]
+}

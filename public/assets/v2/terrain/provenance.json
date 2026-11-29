@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "orientation": "x east, z south; first height row is northern edge",
+  "attributionFile": "TERRAIN_ATTRIBUTION.md",
+  "entries": [
+    {
+      "name": "forest real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4638/2678.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4638/2679.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4639/2678.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4639/2679.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/forest.json",
+      "sha256": "24b69e7921571832c94e811411d32d0d60905804f2e2beccdab2b07adba00f77",
+      "bytes": 523153,
+      "min": 148.325,
+      "max": 186.298
+    },
+    {
+      "name": "forest-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/289/167.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/290/167.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/forest-horizon.json",
+      "sha256": "94bb356007223d2285a70a392a60890a579395fd5ae9ed4a7f371baad2b9a161",
+      "bytes": 132505,
+      "min": 135.166,
+      "max": 208.209
+    },
+    {
+      "name": "ocean real DEM",
+      "author": "NOAA National Geophysical Data Center; Open Topo Data API hosting",
+      "source": "https://api.opentopodata.org/v1/etopo1",
+      "sourceURLs": [
+        "https://api.opentopodata.org/v1/etopo1?locations=-16.4816025,145.8808124|-16.4816025,145.8856093|-16.4816025,145.8904062|-16.4816025,145.8952031|-16.4816025,145.9|-16.4816025,145.9047969|-16.4816025,145.9095938|-16.4816025,145.9143907|-16.4816025,145.9191876|-16.4862019,145.8808124|-16.4862019,145.8856093|-16.4862019,145.8904062|-16.4862019,145.8952031|-16.4862019,145.9|-16.4862019,145.9047969|-16.4862019,145.9095938|-16.4862019,145.9143907|-16.4862019,145.9191876|-16.4908013,145.8808124|-16.4908013,145.8856093|-16.4908013,145.8904062|-16.4908013,145.8952031|-16.4908013,145.9|-16.4908013,145.9047969|-16.4908013,145.9095938|-16.4908013,145.9143907|-16.4908013,145.9191876|-16.4954006,145.8808124|-16.4954006,145.8856093|-16.4954006,145.8904062|-16.4954006,145.8952031|-16.4954006,145.9|-16.4954006,145.9047969|-16.4954006,145.9095938|-16.4954006,145.9143907|-16.4954006,145.9191876|-16.5,145.8808124|-16.5,145.8856093|-16.5,145.8904062|-16.5,145.8952031|-16.5,145.9|-16.5,145.9047969|-16.5,145.9095938|-16.5,145.9143907|-16.5,145.9191876|-16.5045994,145.8808124|-16.5045994,145.8856093|-16.5045994,145.8904062|-16.5045994,145.8952031|-16.5045994,145.9|-16.5045994,145.9047969|-16.5045994,145.9095938|-16.5045994,145.9143907|-16.5045994,145.9191876|-16.5091987,145.8808124|-16.5091987,145.8856093|-16.5091987,145.8904062|-16.5091987,145.8952031|-16.5091987,145.9|-16.5091987,145.9047969|-16.5091987,145.9095938|-16.5091987,145.9143907|-16.5091987,145.9191876|-16.5137981,145.8808124|-16.5137981,145.8856093|-16.5137981,145.8904062|-16.5137981,145.8952031|-16.5137981,145.9|-16.5137981,145.9047969|-16.5137981,145.9095938|-16.5137981,145.9143907|-16.5137981,145.9191876|-16.5183975,145.8808124|-16.5183975,145.8856093|-16.5183975,145.8904062|-16.5183975,145.8952031|-16.5183975,145.9|-16.5183975,145.9047969|-16.5183975,145.9095938|-16.5183975,145.9143907|-16.5183975,145.9191876&interpolation=bilinear"
+      ],
+      "license": "Public Domain (NOAA ETOPO1 US federal work)",
+      "licenseURL": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:316",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/ocean.json",
+      "sha256": "4df21a4cc875b8eaa897fa115d75ee9dcf85606348c33a7255469639e502f317",
+      "bytes": 120918,
+      "min": -30.0,
+      "max": -26.0
+    },
+    {
+      "name": "ocean-horizon real DEM",
+      "author": "NOAA National Geophysical Data Center; Open Topo Data API hosting",
+      "source": "https://api.opentopodata.org/v1/etopo1",
+      "sourceURLs": [
+        "https://api.opentopodata.org/v1/etopo1?locations=-16.3203369,145.7126206|-16.3203369,145.7594655|-16.3203369,145.8063103|-16.3203369,145.8531552|-16.3203369,145.9|-16.3203369,145.9468448|-16.3203369,145.9936897|-16.3203369,146.0405345|-16.3203369,146.0873794|-16.3652527,145.7126206|-16.3652527,145.7594655|-16.3652527,145.8063103|-16.3652527,145.8531552|-16.3652527,145.9|-16.3652527,145.9468448|-16.3652527,145.9936897|-16.3652527,146.0405345|-16.3652527,146.0873794|-16.4101685,145.7126206|-16.4101685,145.7594655|-16.4101685,145.8063103|-16.4101685,145.8531552|-16.4101685,145.9|-16.4101685,145.9468448|-16.4101685,145.9936897|-16.4101685,146.0405345|-16.4101685,146.0873794|-16.4550842,145.7126206|-16.4550842,145.7594655|-16.4550842,145.8063103|-16.4550842,145.8531552|-16.4550842,145.9|-16.4550842,145.9468448|-16.4550842,145.9936897|-16.4550842,146.0405345|-16.4550842,146.0873794|-16.5,145.7126206|-16.5,145.7594655|-16.5,145.8063103|-16.5,145.8531552|-16.5,145.9|-16.5,145.9468448|-16.5,145.9936897|-16.5,146.0405345|-16.5,146.0873794|-16.5449158,145.7126206|-16.5449158,145.7594655|-16.5449158,145.8063103|-16.5449158,145.8531552|-16.5449158,145.9|-16.5449158,145.9468448|-16.5449158,145.9936897|-16.5449158,146.0405345|-16.5449158,146.0873794|-16.5898315,145.7126206|-16.5898315,145.7594655|-16.5898315,145.8063103|-16.5898315,145.8531552|-16.5898315,145.9|-16.5898315,145.9468448|-16.5898315,145.9936897|-16.5898315,146.0405345|-16.5898315,146.0873794|-16.6347473,145.7126206|-16.6347473,145.7594655|-16.6347473,145.8063103|-16.6347473,145.8531552|-16.6347473,145.9|-16.6347473,145.9468448|-16.6347473,145.9936897|-16.6347473,146.0405345|-16.6347473,146.0873794|-16.6796631,145.7126206|-16.6796631,145.7594655|-16.6796631,145.8063103|-16.6796631,145.8531552|-16.6796631,145.9|-16.6796631,145.9468448|-16.6796631,145.9936897|-16.6796631,146.0405345|-16.6796631,146.0873794&interpolation=bilinear"
+      ],
+      "license": "Public Domain (NOAA ETOPO1 US federal work)",
+      "licenseURL": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:316",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/ocean-horizon.json",
+      "sha256": "cc84835ac5fed3a55cbd2a36deba4fa171d4bdd815c886c0c4f8d25f71ad4a64",
+      "bytes": 134415,
+      "min": -285.0,
+      "max": -5.0
+    },
+    {
+      "name": "rainforest real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/2184/3856.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/2184/3857.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/rainforest.json",
+      "sha256": "cbfe3babf9076f6c8435d60090908e72d97a625ee34b1a32d1ba026b904635d7",
+      "bytes": 450333,
+      "min": 34.013,
+      "max": 133.94
+    },
+    {
+      "name": "rainforest-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/136/240.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/136/241.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/rainforest-horizon.json",
+      "sha256": "0ce2ad5f7b9da82033aed53c1ba84fef7ede549322139739e93c36b8307c13c8",
+      "bytes": 123873,
+      "min": -34.063,
+      "max": 1340.924
+    },
+    {
+      "name": "savanna real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4888/4149.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/savanna.json",
+      "sha256": "46b72fafa2ddda17489e845f814b7ca5bcbf5aa9ed148014955236a720a68d33",
+      "bytes": 569885,
+      "min": 1418.0,
+      "max": 1480.0
+    },
+    {
+      "name": "savanna-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/305/259.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/savanna-horizon.json",
+      "sha256": "e5beeb98d5147a90f4a497050929cb7ca44c8c104bab9ad9f551ba0ecfb6fd6f",
+      "bytes": 149554,
+      "min": 1314.232,
+      "max": 1785.745
+    },
+    {
+      "name": "alpine real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4276/2894.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4276/2895.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4277/2894.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4277/2895.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/alpine.json",
+      "sha256": "5a42db2e7d3bbb47a4bd9c0913f01cb0283fe26e5bbfe9af775f2dedec28aeae",
+      "bytes": 589289,
+      "min": 1123.897,
+      "max": 2827.463
+    },
+    {
+      "name": "alpine-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/533/361.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/533/362.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/534/361.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/534/362.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/535/361.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/535/362.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/alpine-horizon.json",
+      "sha256": "00bd3d974e8378b36f27e3be282919615b5c40f338ca23dd163947e0f2dae858",
+      "bytes": 147300,
+      "min": 548.142,
+      "max": 4044.787
+    },
+    {
+      "name": "wetland real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4610/2646.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4610/2647.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4610/2648.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4611/2646.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4611/2647.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4611/2648.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4612/2646.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4612/2647.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4612/2648.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/wetland.json",
+      "sha256": "b2c380cc439718b01bcf127b4da76ebaf8275082bc902917a708ebb285cd49ec",
+      "bytes": 523502,
+      "min": 107.655,
+      "max": 124.902
+    },
+    {
+      "name": "wetland-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/287/165.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/288/165.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/wetland-horizon.json",
+      "sha256": "f433ae3e42fa205cf8c8beee3dc6e4a9e849b9da9cd7a0bc41af03aefc8b9a9b",
+      "bytes": 132969,
+      "min": 101.113,
+      "max": 195.696
+    },
+    {
+      "name": "desert real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4443/4676.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4443/4677.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4444/4676.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/4444/4677.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/desert.json",
+      "sha256": "7dcaf749c1b79fbb21be63f43b3e617194b00707953aa6c085570b28e513c43b",
+      "bytes": 522071,
+      "min": 534.279,
+      "max": 823.275
+    },
+    {
+      "name": "desert-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/277/292.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/278/292.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/desert-horizon.json",
+      "sha256": "22f74a7c3b9c27f2b41afa88d909f5a0805b43f74d9443ae7c376b84970fa5c8",
+      "bytes": 133083,
+      "min": 427.479,
+      "max": 959.367
+    },
+    {
+      "name": "coast real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/1320/3201.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/1320/3202.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/1321/3201.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/1321/3202.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "local 4.096 km terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision. Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey. Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey. Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey.",
+      "path": "terrain/coast.json",
+      "sha256": "b82e815e344b0237c2561250a23d7c0a23484e09465af28fab6a8250260d20aa",
+      "bytes": 495119,
+      "min": -276.0,
+      "max": 383.148,
+      "additionalSource": "NOAA ETOPO1 / Open Topo Data; see coast.json bathymetryFill"
+    },
+    {
+      "name": "coast-horizon real DEM",
+      "author": "Mapzen / Linux Foundation, USGS, NASA/NGA, European Union Copernicus and original contributors",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sourceURLs": [
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/82/199.png",
+        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/82/200.png"
+      ],
+      "license": "Source-specific open terrain data licenses; USGS/NOAA public domain and Copernicus/EU-DEM attribution terms; retain attribution file.",
+      "licenseURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "usage": "40 km distant geographic terrain",
+      "downloadDate": "2026-11-29",
+      "modifications": "Geographic crop; bilinear resampling to runtime grid; rounded to 0.001 m for compact storage, without increasing original measurement precision.",
+      "path": "terrain/coast-horizon.json",
+      "sha256": "f488e5d08e9e286efa6e95b33c10693dbb6355236881077a6823774db311d207",
+      "bytes": 140580,
+      "min": -2340.472,
+      "max": 1312.682
+    }
+  ]
+}

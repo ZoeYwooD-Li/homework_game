@@ -1,0 +1,548 @@
+{
+  "record": {
+    "id": "ld1-1643411885645-1643411894232-0",
+    "title": "Madrepora spicifera",
+    "unitCode": "NMNHINV",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhinvertebratezoology_14572",
+    "content": {
+      "freetext": {
+        "date": [
+          {
+            "label": "Collection Date",
+            "content": "1838 to 1842"
+          }
+        ],
+        "name": [
+          {
+            "label": "Expedition",
+            "content": "U.S. Exploring Expedition"
+          },
+          {
+            "label": "Ocean/Sea/Gulf",
+            "content": "North Pacific Ocean"
+          }
+        ],
+        "notes": [
+          {
+            "label": "Record Last Modified",
+            "content": "7 May 2026"
+          },
+          {
+            "label": "Specimen Count",
+            "content": "1"
+          }
+        ],
+        "place": [
+          {
+            "label": "Place",
+            "content": "Singapore, North Pacific Ocean"
+          }
+        ],
+        "setName": [
+          {
+            "label": "See more items in",
+            "content": "Invertebrate Zoology"
+          },
+          {
+            "label": "See more items in",
+            "content": "Cnidaria"
+          }
+        ],
+        "publisher": [
+          {
+            "label": "Published Name",
+            "content": "Madrepora spicifera Dana, 1846"
+          },
+          {
+            "label": "Published Name",
+            "content": "Acropora spicifera (Dana)"
+          }
+        ],
+        "dataSource": [
+          {
+            "label": "Data Source",
+            "content": "NMNH - Invertebrate Zoology Dept."
+          }
+        ],
+        "identifier": [
+          {
+            "label": "USNM Number",
+            "content": "244"
+          }
+        ],
+        "objectType": [
+          {
+            "label": "Type Citation",
+            "content": "Dana. 1846. Zoophytes. 7 : 442-443, pl.33, fig.4."
+          },
+          {
+            "label": "Type Status",
+            "content": "Syntype"
+          }
+        ],
+        "physicalDescription": [
+          {
+            "label": "Preparation",
+            "content": "Dry"
+          }
+        ]
+      },
+      "indexedStructured": {
+        "date": [
+          "1830s",
+          "1840s"
+        ],
+        "place": [
+          "Singapore",
+          "North Pacific Ocean"
+        ],
+        "topic": [
+          "Anthozoa"
+        ],
+        "tax_class": [
+          "Anthozoa"
+        ],
+        "tax_order": [
+          "Scleractinia"
+        ],
+        "tax_family": [
+          "Oculinidae"
+        ],
+        "tax_phylum": [
+          "Cnidaria"
+        ],
+        "geoLocation": [
+          {
+            "L1": {
+              "type": "Continent",
+              "content": "North Pacific Ocean"
+            },
+            "L2": {
+              "type": "Country",
+              "content": "Singapore"
+            }
+          }
+        ],
+        "object_type": [
+          "Syntypes",
+          "Taxonomic type specimens"
+        ],
+        "tax_kingdom": [
+          "Animalia"
+        ],
+        "scientific_name": [
+          "Madrepora spicifera Dana, 1846",
+          "Acropora spicifera (Dana)"
+        ],
+        "online_media_type": [
+          "Images"
+        ]
+      },
+      "descriptiveNonRepeating": {
+        "guid": "http://n2t.net/ark:/65665/34f5a3152-effd-4dd6-9ccb-d715d6b57e38",
+        "title": {
+          "label": "title",
+          "content": "Madrepora spicifera"
+        },
+        "record_ID": "nmnhinvertebratezoology_14572",
+        "unit_code": "NMNHINV",
+        "title_sort": "MADREPORA SPICIFERA",
+        "data_source": "NMNH - Invertebrate Zoology Dept.",
+        "record_link": "http://n2t.net/ark:/65665/34f5a3152-effd-4dd6-9ccb-d715d6b57e38",
+        "online_media": {
+          "media": [
+            {
+              "id": "media:NMNH-IZCOE244verycloseup-000001",
+              "guid": "http://n2t.net/ark:/65665/m39e879a99-0b02-4742-8745-a3bcd50736b1",
+              "type": "Images",
+              "idsId": "ark:/65665/m39e879a990b0247428745a3bcd50736b1",
+              "usage": {
+                "access": "CC0"
+              },
+              "width": 1877,
+              "height": 2880,
+              "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m39e879a990b0247428745a3bcd50736b1",
+              "maxsize": 0,
+              "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m39e879a990b0247428745a3bcd50736b1/90",
+              "altTextAccessibility": "",
+              "extDescrAccessibility": "",
+              "resources": [
+                {
+                  "label": "High-resolution JPEG",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244verycloseup-000001.jpg",
+                  "width": 1960,
+                  "height": 3008,
+                  "dimensions": "1960x3008"
+                },
+                {
+                  "label": "Screen Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244verycloseup-000001_screen"
+                },
+                {
+                  "label": "Thumbnail Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244verycloseup-000001_thumb"
+                }
+              ]
+            },
+            {
+              "id": "media:NMNH-IZCOE244wholecolony-000001",
+              "guid": "http://n2t.net/ark:/65665/m3599d5eed-1eeb-47f6-83bf-bbd141095481",
+              "type": "Images",
+              "idsId": "ark:/65665/m3599d5eed1eeb47f683bfbbd141095481",
+              "usage": {
+                "access": "CC0"
+              },
+              "width": 2560,
+              "height": 1071,
+              "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3599d5eed1eeb47f683bfbbd141095481",
+              "maxsize": 0,
+              "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3599d5eed1eeb47f683bfbbd141095481/90",
+              "altTextAccessibility": "",
+              "extDescrAccessibility": "",
+              "resources": [
+                {
+                  "label": "High-resolution JPEG",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244wholecolony-000001.jpg",
+                  "width": 2865,
+                  "height": 1199,
+                  "dimensions": "2865x1199"
+                },
+                {
+                  "label": "Screen Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244wholecolony-000001_screen"
+                },
+                {
+                  "label": "Thumbnail Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244wholecolony-000001_thumb"
+                }
+              ]
+            },
+            {
+              "id": "media:NMNH-IZCOE244wholeupper-000001",
+              "guid": "http://n2t.net/ark:/65665/m3e2f61b5e-1dd1-4697-a066-0c6cfb99fac0",
+              "type": "Images",
+              "idsId": "ark:/65665/m3e2f61b5e1dd14697a0660c6cfb99fac0",
+              "usage": {
+                "access": "CC0"
+              },
+              "width": 2240,
+              "height": 1680,
+              "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e2f61b5e1dd14697a0660c6cfb99fac0",
+              "maxsize": 0,
+              "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e2f61b5e1dd14697a0660c6cfb99fac0/90",
+              "altTextAccessibility": "",
+              "extDescrAccessibility": "",
+              "resources": [
+                {
+                  "label": "High-resolution JPEG",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244wholeupper-000001.jpg",
+                  "width": 2503,
+                  "height": 1877,
+                  "dimensions": "2503x1877"
+                },
+                {
+                  "label": "Screen Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244wholeupper-000001_screen"
+                },
+                {
+                  "label": "Thumbnail Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE244wholeupper-000001_thumb"
+                }
+              ]
+            },
+            {
+              "id": "3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+              "type": "3d_voyager",
+              "usage": {
+                "text": "",
+                "codes": "",
+                "access": "CC0"
+              },
+              "content": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+              "resources": [
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048_std.glb",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (Low Resolution 3D mesh, glb, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_244-100k-2048_std.glb",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "glb",
+                      "MODEL_FILE_TYPE": "glb"
+                    },
+                    {
+                      "FILE_SIZE": 7137952
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-150k.usdz",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (iOS AR model 3D mesh, usdz, scale in m)",
+                  "category": "iOS AR model",
+                  "filename": "usnm_244-150k.usdz",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "usdz",
+                      "MODEL_FILE_TYPE": "usdz"
+                    },
+                    {
+                      "FILE_SIZE": 5109982
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048-obj_std.zip",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (Low Resolution 3D mesh, obj, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_244-100k-2048-obj_std.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "obj"
+                    },
+                    {
+                      "FILE_SIZE": 5825157
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048_std_draco.glb",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (Low Resolution 3D mesh, darco compressed glb, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_244-100k-2048_std_draco.glb",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "darco compressed glb",
+                      "MODEL_FILE_TYPE": "darco compressed glb"
+                    },
+                    {
+                      "FILE_SIZE": 3779576
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048-gltf_std.zip",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (Low Resolution 3D mesh, gltf, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_244-100k-2048-gltf_std.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "gltf"
+                    },
+                    {
+                      "FILE_SIZE": 5606305
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-full_resolution-obj_std.zip",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (Full Resolution 3D mesh, obj, scale in m)",
+                  "category": "Full Resolution",
+                  "filename": "usnm_244-full_resolution-obj_std.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "obj"
+                    },
+                    {
+                      "FILE_SIZE": 824458319
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-print_ready.zip",
+                  "name": "Madrepora spicifera",
+                  "type": "3D mesh",
+                  "title": "Madrepora spicifera (Watertight 3D mesh, stl, scale in mm)",
+                  "category": "Watertight",
+                  "filename": "usnm_244-print_ready.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "mm",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "stl"
+                    },
+                    {
+                      "FILE_SIZE": 23870915
+                    }
+                  ]
+                }
+              ],
+              "thumbnail": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/scene-image-thumb.jpg",
+              "voyagerId": "3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a"
+            }
+          ],
+          "mediaCount": 4
+        },
+        "metadata_usage": {
+          "access": "CC0"
+        }
+      }
+    },
+    "hash": "8aba1a02557a927ddf2d37e2c2a05396fe2c2366",
+    "docSignature": "af3c896eb9ce9c4a63b0820012ae3752",
+    "timestamp": "1663786662",
+    "lastTimeUpdated": "1793818636",
+    "version": "1793793266"
+  },
+  "asset": {
+    "id": "3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+    "type": "3d_voyager",
+    "usage": {
+      "text": "",
+      "codes": "",
+      "access": "CC0"
+    },
+    "content": "https://3d-api.si.edu/voyager/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a",
+    "resources": [
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048_std.glb",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (Low Resolution 3D mesh, glb, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_244-100k-2048_std.glb",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "glb",
+            "MODEL_FILE_TYPE": "glb"
+          },
+          {
+            "FILE_SIZE": 7137952
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-150k.usdz",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (iOS AR model 3D mesh, usdz, scale in m)",
+        "category": "iOS AR model",
+        "filename": "usnm_244-150k.usdz",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "usdz",
+            "MODEL_FILE_TYPE": "usdz"
+          },
+          {
+            "FILE_SIZE": 5109982
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048-obj_std.zip",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (Low Resolution 3D mesh, obj, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_244-100k-2048-obj_std.zip",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "obj"
+          },
+          {
+            "FILE_SIZE": 5825157
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048_std_draco.glb",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (Low Resolution 3D mesh, darco compressed glb, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_244-100k-2048_std_draco.glb",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "darco compressed glb",
+            "MODEL_FILE_TYPE": "darco compressed glb"
+          },
+          {
+            "FILE_SIZE": 3779576
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-100k-2048-gltf_std.zip",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (Low Resolution 3D mesh, gltf, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_244-100k-2048-gltf_std.zip",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "gltf"
+          },
+          {
+            "FILE_SIZE": 5606305
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-full_resolution-obj_std.zip",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (Full Resolution 3D mesh, obj, scale in m)",
+        "category": "Full Resolution",
+        "filename": "usnm_244-full_resolution-obj_std.zip",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "obj"
+          },
+          {
+            "FILE_SIZE": 824458319
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/resources/usnm_244-print_ready.zip",
+        "name": "Madrepora spicifera",
+        "type": "3D mesh",
+        "title": "Madrepora spicifera (Watertight 3D mesh, stl, scale in mm)",
+        "category": "Watertight",
+        "filename": "usnm_244-print_ready.zip",
+        "attributes": [
+          {
+            "UNITS": "mm",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "stl"
+          },
+          {
+            "FILE_SIZE": 23870915
+          }
+        ]
+      }
+    ],
+    "thumbnail": "https://3d-api.si.edu/content/document/3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a/scene-image-thumb.jpg",
+    "voyagerId": "3d_package:debebbb8-f7ee-4a6d-941c-12ea01dec71a"
+  }
+}

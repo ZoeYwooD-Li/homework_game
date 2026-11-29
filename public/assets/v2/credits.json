@@ -1,0 +1,823 @@
+{
+  "date": "2026-11-29",
+  "assets": [
+    {
+      "id": "jacaranda_tree",
+      "name": "jacaranda_tree",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "rainforest,savanna; broadleaf canopy, natural study, not site/species reconstruction",
+      "path": "assets/v2/models/jacaranda_tree.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant jacaranda_tree_LOD0, geometry simplification ratio 0.12, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/jacaranda_tree.glb",
+          "bytes": 14473148,
+          "sha256": "23a2a0e5da13bce63baaf5bc11bc40e5afee3c93dd8e7f728014754d7710fe61"
+        }
+      ],
+      "bytes": 14473148,
+      "sha256": "23a2a0e5da13bce63baaf5bc11bc40e5afee3c93dd8e7f728014754d7710fe61"
+    },
+    {
+      "id": "grass_bermuda_01",
+      "name": "grass_bermuda_01",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "savanna,forest,wetland,alpine; grass clump",
+      "path": "assets/v2/models/grass_bermuda_01.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant grass_bermuda_01_seedling_d, geometry simplification ratio 0.4, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/grass_bermuda_01.glb",
+          "bytes": 440516,
+          "sha256": "9523a922ad10eb6ad255641411a92f113205d822076eb3dd62e133cffb4c5b7f"
+        }
+      ],
+      "bytes": 440516,
+      "sha256": "9523a922ad10eb6ad255641411a92f113205d822076eb3dd62e133cffb4c5b7f"
+    },
+    {
+      "id": "shrub_02",
+      "name": "shrub_02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "forest,rainforest,wetland; understory",
+      "path": "assets/v2/models/shrub_02.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant shrub_02_a, geometry simplification ratio 0.65, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/shrub_02.glb",
+          "bytes": 376560,
+          "sha256": "56aa44ade8267ba7d04133a0799d047a8b5de4281aca63c07d19adb10720708d"
+        }
+      ],
+      "bytes": 376560,
+      "sha256": "56aa44ade8267ba7d04133a0799d047a8b5de4281aca63c07d19adb10720708d"
+    },
+    {
+      "id": "calathea_orbifolia_01",
+      "name": "calathea_orbifolia_01",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "rainforest; broad tropical understory leaves",
+      "path": "assets/v2/models/calathea_orbifolia_01.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant calathea_orbifolia_01_a, geometry simplification ratio 1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/calathea_orbifolia_01.glb",
+          "bytes": 411240,
+          "sha256": "f44bb031467e26ac47b2cc870e44ce8d0a778b53469d63d48ecfbbf0248d66c8"
+        }
+      ],
+      "bytes": 411240,
+      "sha256": "f44bb031467e26ac47b2cc870e44ce8d0a778b53469d63d48ecfbbf0248d66c8"
+    },
+    {
+      "id": "dead_tree_trunk",
+      "name": "dead_tree_trunk",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/dead_tree_trunk",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "forest,rainforest,wetland; fallen wood",
+      "path": "assets/v2/models/dead_tree_trunk.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant dead_tree_trunk, geometry simplification ratio 0.6, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/dead_tree_trunk.glb",
+          "bytes": 1064516,
+          "sha256": "9de9e596c75c01f22f09180307cc8c9f3e2a0c639ac4824dede788e56e487b9a"
+        }
+      ],
+      "bytes": 1064516,
+      "sha256": "9de9e596c75c01f22f09180307cc8c9f3e2a0c639ac4824dede788e56e487b9a"
+    },
+    {
+      "id": "rock_face_02",
+      "name": "rock_face_02",
+      "author": "Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/rock_face_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "alpine,ocean,coast; rock faces",
+      "path": "assets/v2/models/rock_face_02.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant rock_face_02, geometry simplification ratio 1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/rock_face_02.glb",
+          "bytes": 1035360,
+          "sha256": "fca906485b1eb9ca0e5b9abda21ec20f9ab74e62b97a8ba0d734307e1366da80"
+        }
+      ],
+      "bytes": 1035360,
+      "sha256": "fca906485b1eb9ca0e5b9abda21ec20f9ab74e62b97a8ba0d734307e1366da80"
+    },
+    {
+      "id": "quiver_tree_01",
+      "name": "quiver_tree_01",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "desert; arid succulent tree",
+      "path": "assets/v2/models/quiver_tree_01.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant quiver_tree_01, geometry simplification ratio 0.45, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/quiver_tree_01.glb",
+          "bytes": 1665748,
+          "sha256": "14f95e8154e493d0965456dd6629b4965264430c1bbcffd2bc8fbf1f168744ab"
+        }
+      ],
+      "bytes": 1665748,
+      "sha256": "14f95e8154e493d0965456dd6629b4965264430c1bbcffd2bc8fbf1f168744ab"
+    },
+    {
+      "id": "crystalline_iceplant",
+      "name": "crystalline_iceplant",
+      "author": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/crystalline_iceplant",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "coast,desert; low coastal succulent groundcover",
+      "path": "assets/v2/models/crystalline_iceplant.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant crystalline_iceplant_a_LOD0, geometry simplification ratio 1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/crystalline_iceplant.glb",
+          "bytes": 703788,
+          "sha256": "601ac3d37df6403a72a5fc974816635d0cb38df48bdc009783f403c22ffdcfb3"
+        }
+      ],
+      "bytes": 703788,
+      "sha256": "601ac3d37df6403a72a5fc974816635d0cb38df48bdc009783f403c22ffdcfb3"
+    },
+    {
+      "id": "namaqualand_rocks_01",
+      "name": "namaqualand_rocks_01",
+      "author": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_rocks_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "desert,alpine,savanna; small scanned rocks",
+      "path": "assets/v2/models/namaqualand_rocks_01.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant namaqualand_rocks_02_a, geometry simplification ratio 0.7, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/namaqualand_rocks_01.glb",
+          "bytes": 943728,
+          "sha256": "9c5d8c7a6d7c0c519108e2178e6fe647089d66237d47775279a886148b6a59ac"
+        }
+      ],
+      "bytes": 943728,
+      "sha256": "9c5d8c7a6d7c0c519108e2178e6fe647089d66237d47775279a886148b6a59ac"
+    },
+    {
+      "id": "wild_rooibos_bush",
+      "name": "wild_rooibos_bush",
+      "author": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "savanna,desert; dry shrub",
+      "path": "assets/v2/models/wild_rooibos_bush.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant wild_rooibos_bush_a, geometry simplification ratio 0.7, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/wild_rooibos_bush.glb",
+          "bytes": 497488,
+          "sha256": "4254c2940cdade533d1ea6c66a16e8a27f99ec1395b5ba9705ea0cfae193b015"
+        }
+      ],
+      "bytes": 497488,
+      "sha256": "4254c2940cdade533d1ea6c66a16e8a27f99ec1395b5ba9705ea0cfae193b015"
+    },
+    {
+      "id": "island_tree_02",
+      "name": "island_tree_02",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "coast,savanna,rainforest; broad wind-shaped coastal canopy",
+      "path": "assets/v2/models/island_tree_02.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant island_tree_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/island_tree_02.glb",
+          "bytes": 3833888,
+          "sha256": "6e9298d5e36c31b808d793fa06fdbe5f7d3726d276b6ec950ff89b23d8cfb906"
+        }
+      ],
+      "bytes": 3833888,
+      "sha256": "6e9298d5e36c31b808d793fa06fdbe5f7d3726d276b6ec950ff89b23d8cfb906"
+    },
+    {
+      "id": "tree_small_02",
+      "name": "tree_small_02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "wetland,forest; small branching tree",
+      "path": "assets/v2/models/tree_small_02.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant tree_small_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/tree_small_02.glb",
+          "bytes": 6281052,
+          "sha256": "c7e6338849fc5ed5867d43c8e6ffa56144fbfeadd7ae43dd372a86243e2d4ca0"
+        }
+      ],
+      "bytes": 6281052,
+      "sha256": "c7e6338849fc5ed5867d43c8e6ffa56144fbfeadd7ae43dd372a86243e2d4ca0"
+    },
+    {
+      "id": "grass_medium_02",
+      "name": "grass_medium_02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "wetland,grassland; tall meadow grass clump, not a botanical reed model",
+      "path": "assets/v2/models/grass_medium_02.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant grass_medium_02_e, geometry simplification ratio 0.1, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry.",
+      "files": [
+        {
+          "path": "assets/v2/models/grass_medium_02.glb",
+          "bytes": 190696,
+          "sha256": "64bab119f588c26a9f852f57bfa5e16b4d10970ac9e4f8e2cbd9deff34f2a1ae"
+        }
+      ],
+      "bytes": 190696,
+      "sha256": "64bab119f588c26a9f852f57bfa5e16b4d10970ac9e4f8e2cbd9deff34f2a1ae"
+    },
+    {
+      "id": "grass_ground",
+      "name": "grass_ground",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "savanna,wetland,forest; meadow ground",
+      "paths": [
+        "assets/v2/textures/grass_ground-color.jpg",
+        "assets/v2/textures/grass_ground-normal.jpg",
+        "assets/v2/textures/grass_ground-arm.jpg"
+      ],
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "files": [
+        {
+          "path": "assets/v2/textures/grass_ground-color.jpg",
+          "bytes": 876584,
+          "sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b"
+        },
+        {
+          "path": "assets/v2/textures/grass_ground-normal.jpg",
+          "bytes": 1310516,
+          "sha256": "7000e2ccd479bb7b66dcdf4faef7b47554324566886314ca620cbf03e274e826"
+        },
+        {
+          "path": "assets/v2/textures/grass_ground-arm.jpg",
+          "bytes": 896135,
+          "sha256": "b8c13e5972827dda6465fc98bbb8b3a0e67215bf8e864c729072fc9c1cc502ef"
+        }
+      ]
+    },
+    {
+      "id": "brown_mud_03",
+      "name": "brown_mud_03",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/brown_mud_03",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "wetland; mud bank",
+      "paths": [
+        "assets/v2/textures/brown_mud_03-color.jpg",
+        "assets/v2/textures/brown_mud_03-normal.jpg",
+        "assets/v2/textures/brown_mud_03-arm.jpg"
+      ],
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "files": [
+        {
+          "path": "assets/v2/textures/brown_mud_03-color.jpg",
+          "bytes": 526262,
+          "sha256": "6da4fbd6fc5d21044dcbdbd96e098fb464ed544b42c982e72ce8ccd1d53686c5"
+        },
+        {
+          "path": "assets/v2/textures/brown_mud_03-normal.jpg",
+          "bytes": 1229474,
+          "sha256": "b53758dbc93f1ab3ad2884ca07a217dd90450e6a70d055f34573573668812a2a"
+        },
+        {
+          "path": "assets/v2/textures/brown_mud_03-arm.jpg",
+          "bytes": 277655,
+          "sha256": "5ccf63481d1e10893d389a55280c764034e218de173dd6a40610f1b111e06249"
+        }
+      ]
+    },
+    {
+      "id": "coast_sand_03",
+      "name": "coast_sand_03",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/coast_sand_03",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "desert,coast; sand",
+      "paths": [
+        "assets/v2/textures/coast_sand_03-color.jpg",
+        "assets/v2/textures/coast_sand_03-normal.jpg",
+        "assets/v2/textures/coast_sand_03-arm.jpg"
+      ],
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "files": [
+        {
+          "path": "assets/v2/textures/coast_sand_03-color.jpg",
+          "bytes": 1164522,
+          "sha256": "83f048d3d2931f193e498e7e9e687fba116c227fba827998614003707cd27c38"
+        },
+        {
+          "path": "assets/v2/textures/coast_sand_03-normal.jpg",
+          "bytes": 1522963,
+          "sha256": "9fbc52583f761577df65556f8cca80b33fb54094cda8b5deae3025ab56bedfb2"
+        },
+        {
+          "path": "assets/v2/textures/coast_sand_03-arm.jpg",
+          "bytes": 1126675,
+          "sha256": "8fe9615ece10cce49642ff7daed6188c7db463438d8529d4a1a24a408293b2ad"
+        }
+      ]
+    },
+    {
+      "id": "rocky_terrain_02",
+      "name": "rocky_terrain_02",
+      "author": "Amal Kumar",
+      "source": "https://polyhaven.com/a/rocky_terrain_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "alpine; rocky ground",
+      "paths": [
+        "assets/v2/textures/rocky_terrain_02-color.jpg",
+        "assets/v2/textures/rocky_terrain_02-normal.jpg",
+        "assets/v2/textures/rocky_terrain_02-arm.jpg"
+      ],
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "files": [
+        {
+          "path": "assets/v2/textures/rocky_terrain_02-color.jpg",
+          "bytes": 843188,
+          "sha256": "d570c10b1d5302f4fde9e0e94f4cbab0d5e112fc3fe2b3b91c38a98bd3ddaf4b"
+        },
+        {
+          "path": "assets/v2/textures/rocky_terrain_02-normal.jpg",
+          "bytes": 993692,
+          "sha256": "f4f9d9671c660f4e509e96d5da3091887dfd557e1353e313fa2d1dc789499ffd"
+        },
+        {
+          "path": "assets/v2/textures/rocky_terrain_02-arm.jpg",
+          "bytes": 524868,
+          "sha256": "1894a2b068c006b27087703b8b8ffb9ac67af469481897d395f54735d699a8a1"
+        }
+      ]
+    },
+    {
+      "id": "snow_03",
+      "name": "snow_03",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/snow_03",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "alpine; snow",
+      "paths": [
+        "assets/v2/textures/snow_03-color.jpg",
+        "assets/v2/textures/snow_03-normal.jpg",
+        "assets/v2/textures/snow_03-arm.jpg"
+      ],
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "files": [
+        {
+          "path": "assets/v2/textures/snow_03-color.jpg",
+          "bytes": 574004,
+          "sha256": "1210d17f1395c030c33c1a2c6dc3f5e0e9edac4c4365d163fc9ebb52416cddc3"
+        },
+        {
+          "path": "assets/v2/textures/snow_03-normal.jpg",
+          "bytes": 1434358,
+          "sha256": "f26e3f11af257e6b46920e470299f69e24949e628a4b23059305a87842e9e8be"
+        },
+        {
+          "path": "assets/v2/textures/snow_03-arm.jpg",
+          "bytes": 248443,
+          "sha256": "e92ab535532a2c9f46b948b29db0676bba39d89b4e15fa16d7deab94369b4203"
+        }
+      ]
+    },
+    {
+      "id": "withered_grass",
+      "name": "withered_grass",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/withered_grass",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "savanna; dry meadow ground",
+      "paths": [
+        "assets/v2/textures/withered_grass-color.jpg",
+        "assets/v2/textures/withered_grass-normal.jpg",
+        "assets/v2/textures/withered_grass-arm.jpg"
+      ],
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k PBR diffuse, OpenGL normal and packed AO/roughness/metallic maps. No AI texture generation.",
+      "files": [
+        {
+          "path": "assets/v2/textures/withered_grass-color.jpg",
+          "bytes": 1138384,
+          "sha256": "8bebfb639ef74f651bc445526c46c845beee52a86d831848b82eb2bbbf2d98ee"
+        },
+        {
+          "path": "assets/v2/textures/withered_grass-normal.jpg",
+          "bytes": 1472149,
+          "sha256": "5afc122862b4c91fa5fc4d4290e1b61d5abfdfa36a2ae05b754b5a8e32e9a110"
+        },
+        {
+          "path": "assets/v2/textures/withered_grass-arm.jpg",
+          "bytes": 1109845,
+          "sha256": "94107e39002fd6de0c9993107b50e5a4379db15144a90009e3d4da2d11ab94d3"
+        }
+      ]
+    },
+    {
+      "id": "rainforest-audio",
+      "name": "Tinamu Tao singing in the Amazonian Rainforest",
+      "author": "felix.blume",
+      "source": "https://freesound.org/people/felix.blume/sounds/408650/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "rainforest; real bird, crickets, light thunder",
+      "recordingLocation": "Tefé, Amazonas, Brazil; 3°39′10″S 64°57′31″W",
+      "path": "assets/v2/audio/rainforest.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/408/408650_1661766-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 0s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/rainforest.mp3",
+          "bytes": 1441167,
+          "sha256": "3d27289a5a8e646a216fd4cae8aea02416c37ac1162c6bfecede55f47729d139"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "3d27289a5a8e646a216fd4cae8aea02416c37ac1162c6bfecede55f47729d139"
+    },
+    {
+      "id": "rain-audio",
+      "name": "Rain Sound and Rainforest.mp3",
+      "author": "INNORECORDS",
+      "source": "https://freesound.org/people/INNORECORDS/sounds/457447/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "rainforest,forest,wetland; real post-rain drops on ferns",
+      "recordingLocation": "Original page does not specify exact location",
+      "path": "assets/v2/audio/rain.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/457/457447_9518146-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 10s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/rain.mp3",
+          "bytes": 1441167,
+          "sha256": "3f4044dc1f5fb9eb32807f77d23afaca25f03f2972603935f1c017727509b60a"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "3f4044dc1f5fb9eb32807f77d23afaca25f03f2972603935f1c017727509b60a"
+    },
+    {
+      "id": "savanna-audio",
+      "name": "Dry Grasses in Wind",
+      "author": "flumpytripod",
+      "source": "https://freesound.org/people/flumpytripod/sounds/845415/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "savanna,grassland; dry grass wind; representative recording, not Tanzanian site recording",
+      "recordingLocation": "Southern Ohio, United States",
+      "path": "assets/v2/audio/savanna.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/845/845415_6998158-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 0s, up to 35s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/savanna.mp3",
+          "bytes": 560945,
+          "sha256": "1112db3cd3c29a847c473ebbc29632235414801a002bcdd0e363792b105bad2d"
+        }
+      ],
+      "bytes": 560945,
+      "sha256": "1112db3cd3c29a847c473ebbc29632235414801a002bcdd0e363792b105bad2d"
+    },
+    {
+      "id": "alpine-audio",
+      "name": "mountain wind heavy strong gusts Swiss Alps.flac",
+      "author": "kyles",
+      "source": "https://freesound.org/people/kyles/sounds/454092/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "alpine; real mountain wind",
+      "recordingLocation": "Swiss Alps, Switzerland",
+      "path": "assets/v2/audio/alpine.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/454/454092_612689-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 10s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/alpine.mp3",
+          "bytes": 1441167,
+          "sha256": "2197966f7bcc09d44a3796a242c2d3bc4f1fcefb08c1603fa18c354b7b87e633"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "2197966f7bcc09d44a3796a242c2d3bc4f1fcefb08c1603fa18c354b7b87e633"
+    },
+    {
+      "id": "wetland-audio",
+      "name": "Many Frogs at Night in Marsh.wav",
+      "author": "bmacphail",
+      "source": "https://freesound.org/people/bmacphail/sounds/569543/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "wetland; real marsh frogs at sundown; not Polish site recording",
+      "recordingLocation": "Vancouver, Canada",
+      "path": "assets/v2/audio/wetland.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/569/569543_12816528-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 0s, up to 60s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/wetland.mp3",
+          "bytes": 960932,
+          "sha256": "108a208e2f22140cb7f6d9ff3a4e3ad8a58cea4c2828cb3396ea4d4180f555f7"
+        }
+      ],
+      "bytes": 960932,
+      "sha256": "108a208e2f22140cb7f6d9ff3a4e3ad8a58cea4c2828cb3396ea4d4180f555f7"
+    },
+    {
+      "id": "desert-audio",
+      "name": "Desert binaural Wind.WAV",
+      "author": "Benbojangles",
+      "source": "https://freesound.org/people/Benbojangles/sounds/457159/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "desert; real wind and sand; not Namib site recording",
+      "recordingLocation": "La Oliva, Fuerteventura, Canary Islands, Spain",
+      "path": "assets/v2/audio/desert.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/457/457159_806506-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 30s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/desert.mp3",
+          "bytes": 1441167,
+          "sha256": "7783927d67ba06646e14f4e899d6304a74fc4f940bddd400a8063cfb33ccc9ce"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "7783927d67ba06646e14f4e899d6304a74fc4f940bddd400a8063cfb33ccc9ce"
+    },
+    {
+      "id": "coast-audio",
+      "name": "Sea waves on the beach, some seagulls in background",
+      "author": "felix.blume",
+      "source": "https://freesound.org/people/felix.blume/sounds/500171/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "coast; real waves and distant seabirds; not Monterey site recording",
+      "recordingLocation": "Caleta Portales, Valparaíso, Chile",
+      "path": "assets/v2/audio/coast.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/500/500171_1661766-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 10s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/coast.mp3",
+          "bytes": 1441167,
+          "sha256": "b2209cc2f537347ea8ae5c20e491f2252bbfdce024543e2ef24b33326f79e94c"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "b2209cc2f537347ea8ae5c20e491f2252bbfdce024543e2ef24b33326f79e94c"
+    },
+    {
+      "id": "stream-audio",
+      "name": "water flows creek",
+      "author": "caquet",
+      "source": "https://freesound.org/people/caquet/sounds/486299/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "alpine,forest,wetland; real flowing creek",
+      "recordingLocation": "Rigi Klösterli, Schwyz, Switzerland",
+      "path": "assets/v2/audio/stream.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/486/486299_1645319-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 5s, up to 80s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/stream.mp3",
+          "bytes": 1281088,
+          "sha256": "62e465a2344329f046d36290b7684ced2052ed5e667c385063b8c8cc19034b47"
+        }
+      ],
+      "bytes": 1281088,
+      "sha256": "62e465a2344329f046d36290b7684ced2052ed5e667c385063b8c8cc19034b47"
+    },
+    {
+      "id": "rainforest-night-audio",
+      "name": "Costa Rica cloud forest at night.wav",
+      "author": "sethlind",
+      "source": "https://freesound.org/people/sethlind/sounds/332722/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "rainforest; real regional cloud-forest night insects and birds",
+      "recordingLocation": "Monteverde, Costa Rica; December 2015",
+      "path": "assets/v2/audio/rainforest-night.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/332/332722_4101863-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 0s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/rainforest-night.mp3",
+          "bytes": 1441167,
+          "sha256": "a68f41e301a3116e88d31ac9c93e8b1612b4d345a0263c4d92f7265912f03868"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "a68f41e301a3116e88d31ac9c93e8b1612b4d345a0263c4d92f7265912f03868"
+    },
+    {
+      "id": "savanna-night-audio",
+      "name": "African savanna 2.wav",
+      "author": "AugustSandberg",
+      "source": "https://freesound.org/people/AugustSandberg/sounds/202876/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "savanna; real African night wildlife and crickets; regional habitat recording, not Serengeti original site",
+      "recordingLocation": "Masai Mara National Park, Siana, Narok, Kenya",
+      "path": "assets/v2/audio/savanna-night.mp3",
+      "downloadDate": "2026-11-29",
+      "originalFile": "https://cdn.freesound.org/previews/202/202876_1934171-hq.mp3",
+      "modifications": "Excerpt of author public HQ MP3, start 0s, up to 90s, original speed, mono 44.1kHz/128kbps, 0.8s edge fades; no generated or synthetic animal audio.",
+      "files": [
+        {
+          "path": "assets/v2/audio/savanna-night.mp3",
+          "bytes": 1441167,
+          "sha256": "bddab7ffb4d7ebdb8855b80775b3ac319ef631df2a70a405aabb219a44a0fc4f"
+        }
+      ],
+      "bytes": 1441167,
+      "sha256": "bddab7ffb4d7ebdb8855b80775b3ac319ef631df2a70a405aabb219a44a0fc4f"
+    },
+    {
+      "id": "forest-hdri",
+      "name": "forest_slope",
+      "author": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/forest_slope",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "Natural photographic environment lighting/reflection via PMREM; visual sky may be rendered separately",
+      "path": "assets/v2/environments/nature.hdr",
+      "downloadDate": "2026-11-29",
+      "modifications": "Original 1k HDR photographic environment; no generated image.",
+      "files": [
+        {
+          "path": "assets/v2/environments/nature.hdr",
+          "bytes": 1911073,
+          "sha256": "926a6bb81897919b2924f42407162b8d54be91eab2da3fe7fe19daf308cfa09a"
+        }
+      ],
+      "bytes": 1911073,
+      "sha256": "926a6bb81897919b2924f42407162b8d54be91eab2da3fe7fe19daf308cfa09a"
+    },
+    {
+      "id": "jacaranda_tree-mid",
+      "name": "jacaranda_tree MID LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "rainforest,savanna; broadleaf canopy, natural study, not site/species reconstruction",
+      "path": "assets/v2/models/jacaranda_tree-mid.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant jacaranda_tree_LOD0, geometry simplification ratio 0.12, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 24000 triangles for distance LOD (ratio 0.027767525647359365)."
+    },
+    {
+      "id": "jacaranda_tree-lod",
+      "name": "jacaranda_tree LOD LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "rainforest,savanna; broadleaf canopy, natural study, not site/species reconstruction",
+      "path": "assets/v2/models/jacaranda_tree-lod.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant jacaranda_tree_LOD0, geometry simplification ratio 0.12, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.0034709407059199207)."
+    },
+    {
+      "id": "tree_small_02-mid",
+      "name": "tree_small_02 MID LOD",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "wetland,forest; small branching tree",
+      "path": "assets/v2/models/tree_small_02-mid.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant tree_small_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 24000 triangles for distance LOD (ratio 0.0660856635413655)."
+    },
+    {
+      "id": "tree_small_02-lod",
+      "name": "tree_small_02 LOD LOD",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "wetland,forest; small branching tree",
+      "path": "assets/v2/models/tree_small_02-lod.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant tree_small_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.008260707942670687)."
+    },
+    {
+      "id": "island_tree_02-mid",
+      "name": "island_tree_02 MID LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "coast,savanna,rainforest; broad wind-shaped coastal canopy",
+      "path": "assets/v2/models/island_tree_02-mid.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant island_tree_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 24000 triangles for distance LOD (ratio 0.168321831341525)."
+    },
+    {
+      "id": "island_tree_02-lod",
+      "name": "island_tree_02 LOD LOD",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "coast,savanna,rainforest; broad wind-shaped coastal canopy",
+      "path": "assets/v2/models/island_tree_02-lod.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant island_tree_02_LOD0, geometry simplification ratio 0.09, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.021040228917690626)."
+    },
+    {
+      "id": "quiver_tree_01-mid",
+      "name": "quiver_tree_01 MID LOD",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "desert; arid succulent tree",
+      "path": "assets/v2/models/quiver_tree_01-mid.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant quiver_tree_01, geometry simplification ratio 0.45, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 16000 triangles for distance LOD (ratio 0.23687911762528685)."
+    },
+    {
+      "id": "quiver_tree_01-lod",
+      "name": "quiver_tree_01 LOD LOD",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "usage": "desert; arid succulent tree",
+      "path": "assets/v2/models/quiver_tree_01-lod.glb",
+      "downloadDate": "2026-11-29",
+      "modifications": "Selected existing source variant quiver_tree_01, geometry simplification ratio 0.45, 1k textures, meshopt compression; separate pot primitives excluded when present. No generated replacement geometry. Additional existing geometry simplification to target 3000 triangles for distance LOD (ratio 0.04441483455474128)."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+// Geometry-only LOD reduction of the credited source; remove disconnected tiny
+// leaf components at distance, never synthesize replacement canopy geometry.
+import{NodeIO}from'@gltf-transform/core';import{ALL_EXTENSIONS}from'@gltf-transform/extensions';import{simplify,weld,prune,meshopt}from'@gltf-transform/functions';import{MeshoptDecoder,MeshoptEncoder,MeshoptSimplifier}from'meshoptimizer';
+await Promise.all([MeshoptDecoder.ready,MeshoptEncoder.ready,MeshoptSimplifier.ready]);MeshoptSimplifier.useExperimentalFeatures=true;
+const io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.decoder':MeshoptDecoder,'meshopt.encoder':MeshoptEncoder});const adapter={...MeshoptSimplifier,simplify:(indices,positions,stride,target,error,flags)=>MeshoptSimplifier.simplify(indices,positions,stride,target,error,[...(flags||[]),'Prune'])};
+for(const[suffix,target]of[['mid',24000],['lod',3000]]){const p='public/assets/v2/models/jacaranda_tree-'+suffix+'.glb';const doc=await io.read(p);const count=doc.getRoot().listMeshes().reduce((a,m)=>a+m.listPrimitives().reduce((b,p)=>b+p.getIndices().getCount()/3,0),0);await doc.transform(weld(),simplify({simplifier:adapter,ratio:Math.min(1,target/count),error:1}),prune(),meshopt({encoder:MeshoptEncoder,level:'high'}));await io.write(p,doc);console.log(suffix,target);}

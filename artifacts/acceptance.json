@@ -1,0 +1,215 @@
+{
+  "forestAudio": {
+    "state": "running",
+    "master": 0.3499999940395355,
+    "listener": [
+      0,
+      1.4119999408721924,
+      16
+    ],
+    "buffers": [
+      {
+        "key": "forest.mp3",
+        "duration": 27.051666666666666,
+        "channels": 2,
+        "samples": 1298480,
+        "peak": 0.06866664439439774
+      },
+      {
+        "key": "/assets/v2/audio/stream.mp3",
+        "duration": 80,
+        "channels": 1,
+        "samples": 3840000,
+        "peak": 0.08828151971101761
+      },
+      {
+        "key": "/assets/v2/audio/rain.mp3",
+        "duration": 90,
+        "channels": 1,
+        "samples": 4320000,
+        "peak": 0.40217408537864685
+      }
+    ],
+    "active": [
+      {
+        "id": "forest",
+        "gain": 0.5933486819267273,
+        "ref": 90,
+        "max": 600,
+        "model": "inverse"
+      },
+      {
+        "id": "forest-stream",
+        "gain": 0.23537395894527435,
+        "ref": 15,
+        "max": 180,
+        "model": "inverse"
+      },
+      {
+        "id": "forest-rain",
+        "gain": 0.006166871637105942,
+        "ref": 120,
+        "max": 600,
+        "model": "inverse"
+      }
+    ]
+  },
+  "forestMetrics": "60 FPS · 17 m · 4.096 km",
+  "spatialListener": {
+    "initial": [
+      0,
+      1.4119999408721924,
+      16
+    ],
+    "walking": [
+      0,
+      1.4929955005645752,
+      11.500251770019531
+    ],
+    "cycling": [
+      0,
+      1.9559944868087769,
+      -1.9981815814971924
+    ]
+  },
+  "species": "照片：Biray Pinar · CC BY\n欧洲狍\nCapreolus capreolus\n\n来自附近的真实公开观测。温带森林参考物种；此记录不证明你眼前的模型就是该物种个体。\n\n观测时间\n2026-01-14T15:00\n观测坐标\n52.781° N 23.809° E\n记录来源\niNaturalist research-grade observations\n记录许可\nhttp://creativecommons.org/licenses/by/4.0/legalcode\n声音录音\n未绑定物种个体录音\n查看原始观测与照片署名",
+  "pointerControls": {
+    "tabStayedInScene": true,
+    "settingsClickable": true,
+    "clickRestoredLock": true
+  },
+  "oceanAudio": {
+    "state": "running",
+    "master": 0.3499999940395355,
+    "listener": [
+      -100,
+      1.7861460447311401,
+      18
+    ],
+    "buffers": [
+      {
+        "key": "forest.mp3",
+        "duration": 27.051666666666666,
+        "channels": 2,
+        "samples": 1298480,
+        "peak": 0.06866664439439774
+      },
+      {
+        "key": "/assets/v2/audio/stream.mp3",
+        "duration": 80,
+        "channels": 1,
+        "samples": 3840000,
+        "peak": 0.08828151971101761
+      },
+      {
+        "key": "/assets/v2/audio/rain.mp3",
+        "duration": 90,
+        "channels": 1,
+        "samples": 4320000,
+        "peak": 0.40217408537864685
+      },
+      {
+        "key": "humpback.mp3",
+        "duration": 54.583,
+        "channels": 1,
+        "samples": 2619984,
+        "peak": 0.036499083042144775
+      },
+      {
+        "key": "ocean.mp3",
+        "duration": 90,
+        "channels": 1,
+        "samples": 4320000,
+        "peak": 0.01826353557407856
+      }
+    ],
+    "active": [
+      {
+        "id": "ocean",
+        "gain": 0.3499999940395355,
+        "ref": 160,
+        "max": 900,
+        "model": "inverse"
+      },
+      {
+        "id": "whale",
+        "gain": 0.6499999761581421,
+        "ref": 15,
+        "max": 140,
+        "model": "inverse"
+      }
+    ]
+  },
+  "oceanMetrics": "60 FPS · 0 m · 32.768 km · 深度 24.6 m",
+  "audioSignal": {
+    "peak": 0.002681308425962925
+  },
+  "liveTiles": 44,
+  "localDensityTilesInNormalSession": 18,
+  "pageErrors": [],
+  "shaderErrors": [],
+  "offline": {
+    "localTiles": 18,
+    "errors": [],
+    "audio": {
+      "state": "running",
+      "master": 0.3499999940395355,
+      "listener": [
+        0,
+        1.4119999408721924,
+        16
+      ],
+      "buffers": [
+        {
+          "key": "forest.mp3",
+          "duration": 27.051666666666666,
+          "channels": 2,
+          "samples": 1298480,
+          "peak": 0.06866664439439774
+        },
+        {
+          "key": "/assets/v2/audio/stream.mp3",
+          "duration": 80,
+          "channels": 1,
+          "samples": 3840000,
+          "peak": 0.08828151971101761
+        },
+        {
+          "key": "/assets/v2/audio/rain.mp3",
+          "duration": 90,
+          "channels": 1,
+          "samples": 4320000,
+          "peak": 0.40217408537864685
+        }
+      ],
+      "active": [
+        {
+          "id": "forest",
+          "gain": 0.5821597576141357,
+          "ref": 90,
+          "max": 600,
+          "model": "inverse"
+        },
+        {
+          "id": "forest-stream",
+          "gain": 0.23111402988433838,
+          "ref": 15,
+          "max": 180,
+          "model": "inverse"
+        },
+        {
+          "id": "forest-rain",
+          "gain": 0.006420565769076347,
+          "ref": 120,
+          "max": 600,
+          "model": "inverse"
+        }
+      ]
+    },
+    "speciesCount": 126
+  },
+  "withoutToken": {
+    "ionRequests": 0,
+    "status": " 无 ion Token · 卫星影像 / 椭球地表\n拖动旋转 · 滚轮缩放 · 点击选择地点"
+  }
+}

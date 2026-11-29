@@ -1,0 +1,13 @@
+{
+  "productionUrl": "http://localhost:5182",
+  "viewport": "1920×1080",
+  "metrics": "60 FPS · 0 m · 深度 19.0 m",
+  "gpu": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5090/PCIe/SSE2, OpenGL 4.5.0)",
+  "creditsStatus": 200,
+  "errors": [],
+  "forestAndPhotoCheck": {
+    "credit": "照片：Biray Pinar · CC BY",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "errors": []
+  }
+}

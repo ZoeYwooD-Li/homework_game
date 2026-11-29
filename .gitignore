@@ -1,0 +1,9 @@
+node_modules/
+.env*
+!.env.example
+dist/
+test-results/
+playwright-report/
+.asset-cache/
+*.tsbuildinfo
+__pycache__/

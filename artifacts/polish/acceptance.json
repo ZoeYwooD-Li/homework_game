@@ -1,0 +1,1085 @@
+{
+  "selector": [
+    {
+      "width": 1920,
+      "mode": "Earth View",
+      "bounds": [
+        {
+          "x": 49,
+          "y": 768,
+          "right": 190.5,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 768,
+          "right": 335,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 49,
+          "y": 819.5,
+          "right": 190.5,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 819.5,
+          "right": 335,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 49,
+          "y": 871,
+          "right": 190.5,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 871,
+          "right": 335,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 49,
+          "y": 922.5,
+          "right": 190.5,
+          "bottom": 971,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 922.5,
+          "right": 335,
+          "bottom": 971,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "mode": "Life View",
+      "bounds": [
+        {
+          "x": 49,
+          "y": 768,
+          "right": 190.5,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 768,
+          "right": 335,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 49,
+          "y": 819.5,
+          "right": 190.5,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 819.5,
+          "right": 335,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 49,
+          "y": 871,
+          "right": 190.5,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 871,
+          "right": 335,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 49,
+          "y": 922.5,
+          "right": 190.5,
+          "bottom": 971,
+          "visible": true
+        },
+        {
+          "x": 193.5,
+          "y": 922.5,
+          "right": 335,
+          "bottom": 971,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "Earth View",
+      "bounds": [
+        {
+          "x": 33,
+          "y": 768,
+          "right": 158.5,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 768,
+          "right": 287,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 33,
+          "y": 819.5,
+          "right": 158.5,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 819.5,
+          "right": 287,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 33,
+          "y": 871,
+          "right": 158.5,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 871,
+          "right": 287,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 33,
+          "y": 922.5,
+          "right": 158.5,
+          "bottom": 971,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 922.5,
+          "right": 287,
+          "bottom": 971,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "Life View",
+      "bounds": [
+        {
+          "x": 33,
+          "y": 768,
+          "right": 158.5,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 768,
+          "right": 287,
+          "bottom": 816.5,
+          "visible": true
+        },
+        {
+          "x": 33,
+          "y": 819.5,
+          "right": 158.5,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 819.5,
+          "right": 287,
+          "bottom": 868,
+          "visible": true
+        },
+        {
+          "x": 33,
+          "y": 871,
+          "right": 158.5,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 871,
+          "right": 287,
+          "bottom": 919.5,
+          "visible": true
+        },
+        {
+          "x": 33,
+          "y": 922.5,
+          "right": 158.5,
+          "bottom": 971,
+          "visible": true
+        },
+        {
+          "x": 161.5,
+          "y": 922.5,
+          "right": 287,
+          "bottom": 971,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "Earth View",
+      "bounds": [
+        {
+          "x": 23,
+          "y": 641,
+          "right": 107.5,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 109.5,
+          "y": 641,
+          "right": 194,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 196,
+          "y": 641,
+          "right": 280.5,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 282.5,
+          "y": 641,
+          "right": 367,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 23,
+          "y": 690,
+          "right": 107.5,
+          "bottom": 737,
+          "visible": true
+        },
+        {
+          "x": 109.5,
+          "y": 690,
+          "right": 194,
+          "bottom": 737,
+          "visible": true
+        },
+        {
+          "x": 196,
+          "y": 690,
+          "right": 280.5,
+          "bottom": 737,
+          "visible": true
+        },
+        {
+          "x": 282.5,
+          "y": 690,
+          "right": 367,
+          "bottom": 737,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "Life View",
+      "bounds": [
+        {
+          "x": 23,
+          "y": 641,
+          "right": 107.5,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 109.5,
+          "y": 641,
+          "right": 194,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 196,
+          "y": 641,
+          "right": 280.5,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 282.5,
+          "y": 641,
+          "right": 367,
+          "bottom": 688,
+          "visible": true
+        },
+        {
+          "x": 23,
+          "y": 690,
+          "right": 107.5,
+          "bottom": 737,
+          "visible": true
+        },
+        {
+          "x": 109.5,
+          "y": 690,
+          "right": 194,
+          "bottom": 737,
+          "visible": true
+        },
+        {
+          "x": 196,
+          "y": 690,
+          "right": 280.5,
+          "bottom": 737,
+          "visible": true
+        },
+        {
+          "x": 282.5,
+          "y": 690,
+          "right": 367,
+          "bottom": 737,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "habitats": [
+    {
+      "region": "forest",
+      "site": {
+        "id": "trail",
+        "name": "林间小径",
+        "x": 0,
+        "z": 18,
+        "radius": 75
+      },
+      "diagnostics": {
+        "id": "forest",
+        "position": [
+          0,
+          1.3438750000000084,
+          18
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 40375,
+        "triangles": 46241433,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "林间小径",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 398,
+          "broadleaf": 835,
+          "tree_small_02": 340,
+          "shrub_02": 358,
+          "fern_02": 9800,
+          "fern_young": 6790,
+          "nettle_plant": 1573,
+          "shrub_sorrel_01": 10055,
+          "grass_bermuda_01": 8383,
+          "grass_medium_02": 1476,
+          "rock_moss_set_01": 151,
+          "rock_moss_02": 58,
+          "dead_tree_trunk": 158
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ]
+      }
+    },
+    {
+      "region": "forest",
+      "site": {
+        "id": "fern",
+        "name": "蕨类谷地",
+        "x": -210,
+        "z": -230,
+        "radius": 150
+      },
+      "diagnostics": {
+        "id": "forest",
+        "position": [
+          -210,
+          -2.9355312499999853,
+          -230
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 48,
+        "instances": 44440,
+        "triangles": 49367113,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "蕨类谷地",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 383,
+          "broadleaf": 854,
+          "tree_small_02": 330,
+          "shrub_02": 387,
+          "fern_02": 11794,
+          "fern_young": 8070,
+          "nettle_plant": 1826,
+          "shrub_sorrel_01": 11575,
+          "grass_bermuda_01": 7633,
+          "grass_medium_02": 1290,
+          "rock_moss_set_01": 137,
+          "dead_tree_trunk": 106,
+          "rock_moss_02": 55
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ]
+      }
+    },
+    {
+      "region": "forest",
+      "site": {
+        "id": "old-growth",
+        "name": "老林与倒木",
+        "x": 160,
+        "z": -460,
+        "radius": 210
+      },
+      "diagnostics": {
+        "id": "forest",
+        "position": [
+          160,
+          0.7045000000000072,
+          -460
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 30817,
+        "triangles": 58148291,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "老林与倒木",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 453,
+          "broadleaf": 993,
+          "tree_small_02": 383,
+          "shrub_02": 386,
+          "fern_02": 8368,
+          "fern_young": 5834,
+          "nettle_plant": 1268,
+          "shrub_sorrel_01": 8038,
+          "grass_bermuda_01": 3950,
+          "grass_medium_02": 699,
+          "rock_moss_set_01": 162,
+          "dead_tree_trunk": 247,
+          "rock_moss_02": 36
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ]
+      }
+    },
+    {
+      "region": "forest",
+      "site": {
+        "id": "stream",
+        "name": "苔岩溪岸",
+        "x": 71.00371692478562,
+        "z": -750,
+        "radius": 110
+      },
+      "diagnostics": {
+        "id": "forest",
+        "position": [
+          71.00371692478562,
+          2.0213040219155802,
+          -750
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 35528,
+        "triangles": 36526072,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "苔岩溪岸",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 412,
+          "broadleaf": 855,
+          "tree_small_02": 348,
+          "shrub_02": 370,
+          "fern_02": 9448,
+          "fern_young": 6392,
+          "nettle_plant": 1421,
+          "shrub_sorrel_01": 9245,
+          "grass_bermuda_01": 5654,
+          "grass_medium_02": 956,
+          "rock_moss_set_01": 170,
+          "rock_moss_02": 55,
+          "dead_tree_trunk": 202
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ]
+      }
+    },
+    {
+      "region": "forest",
+      "site": {
+        "id": "meadow",
+        "name": "林间草甸",
+        "x": 350,
+        "z": -80,
+        "radius": 135
+      },
+      "diagnostics": {
+        "id": "forest",
+        "position": [
+          350,
+          3.028875000000011,
+          -80
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 49296,
+        "triangles": 34972496,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "林间草甸",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 324,
+          "shrub_02": 312,
+          "fern_02": 8015,
+          "fern_young": 5578,
+          "nettle_plant": 1634,
+          "shrub_sorrel_01": 10664,
+          "grass_bermuda_01": 18273,
+          "grass_medium_02": 3196,
+          "rock_moss_set_01": 162,
+          "rock_moss_02": 45,
+          "dead_tree_trunk": 122,
+          "broadleaf": 690,
+          "tree_small_02": 281
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ]
+      }
+    },
+    {
+      "region": "forest",
+      "site": {
+        "id": "ridge",
+        "name": "针阔混交林",
+        "x": -1250,
+        "z": -1500,
+        "radius": 340
+      },
+      "diagnostics": {
+        "id": "forest",
+        "position": [
+          -1250,
+          -8.532812500000023,
+          -1500
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 39,
+        "instances": 29246,
+        "triangles": 27947417,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "针阔混交林",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 516,
+          "broadleaf": 286,
+          "tree_small_02": 483,
+          "shrub_02": 540,
+          "fern_02": 7242,
+          "fern_young": 5031,
+          "nettle_plant": 1105,
+          "shrub_sorrel_01": 6910,
+          "grass_bermuda_01": 5907,
+          "grass_medium_02": 1038,
+          "rock_moss_set_01": 121,
+          "rock_moss_02": 28,
+          "dead_tree_trunk": 39
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "reef-edge",
+        "name": "礁缘",
+        "x": -100,
+        "z": 18,
+        "radius": 140
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          -100,
+          3.2042499999999996,
+          18
+        ],
+        "fps": 55,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 49,
+        "instances": 3535,
+        "triangles": 6514722,
+        "geometries": 41,
+        "textures": 131,
+        "budget": 1,
+        "depth": 23.79575,
+        "microhabitat": "礁缘",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "coral": 203,
+          "reef-table": 752,
+          "reef-boulder": 557,
+          "reef-brain": 617,
+          "reef-sponge": 93,
+          "reef-soft": 215,
+          "reef-starfish": 169,
+          "rock_moss_set_01": 445,
+          "rock_moss_02": 216,
+          "rock_moss_03": 211,
+          "rock_face_01": 34,
+          "branching-coral": 23
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "coral-garden",
+        "name": "珊瑚花园",
+        "x": -190,
+        "z": -210,
+        "radius": 170
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          -190,
+          3.028937499999999,
+          -210
+        ],
+        "fps": 53,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 49,
+        "instances": 4137,
+        "triangles": 7643768,
+        "geometries": 54,
+        "textures": 182,
+        "budget": 1,
+        "depth": 23.971062500000002,
+        "microhabitat": "珊瑚花园",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "coral": 235,
+          "reef-table": 1089,
+          "reef-boulder": 638,
+          "reef-brain": 739,
+          "reef-sponge": 130,
+          "reef-soft": 244,
+          "reef-starfish": 218,
+          "rock_moss_set_01": 405,
+          "rock_moss_02": 193,
+          "rock_moss_03": 195,
+          "rock_face_01": 34,
+          "branching-coral": 17
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "rock-channel",
+        "name": "礁岩通道",
+        "x": 160,
+        "z": -430,
+        "radius": 210
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          160,
+          3.4,
+          -430
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 49,
+        "instances": 3114,
+        "triangles": 8154754,
+        "geometries": 56,
+        "textures": 188,
+        "budget": 1,
+        "depth": 23.6,
+        "microhabitat": "礁岩通道",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "coral": 113,
+          "reef-table": 324,
+          "reef-boulder": 572,
+          "reef-brain": 373,
+          "reef-sponge": 49,
+          "reef-soft": 111,
+          "reef-starfish": 110,
+          "rock_moss_set_01": 692,
+          "rock_moss_02": 350,
+          "rock_moss_03": 357,
+          "rock_face_01": 57,
+          "branching-coral": 6
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "sand-basin",
+        "name": "开阔沙地",
+        "x": 470,
+        "z": -150,
+        "radius": 220
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          470,
+          3.4,
+          -150
+        ],
+        "fps": 58,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 44,
+        "instances": 605,
+        "triangles": 2019811,
+        "geometries": 58,
+        "textures": 194,
+        "budget": 1,
+        "depth": 23.6,
+        "microhabitat": "开阔沙地",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "coral": 24,
+          "reef-table": 95,
+          "reef-boulder": 77,
+          "reef-brain": 73,
+          "reef-starfish": 54,
+          "rock_moss_set_01": 126,
+          "rock_moss_02": 53,
+          "rock_moss_03": 63,
+          "rock_face_01": 10,
+          "reef-sponge": 9,
+          "reef-soft": 20,
+          "branching-coral": 1
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "sponge-garden",
+        "name": "海绵与软珊瑚",
+        "x": -620,
+        "z": -620,
+        "radius": 200
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          -620,
+          2.4,
+          -620
+        ],
+        "fps": 56,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 49,
+        "instances": 5223,
+        "triangles": 6964595,
+        "geometries": 69,
+        "textures": 239,
+        "budget": 1,
+        "depth": 24.6,
+        "microhabitat": "海绵与软珊瑚",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "coral": 261,
+          "reef-table": 694,
+          "reef-boulder": 648,
+          "reef-brain": 804,
+          "reef-sponge": 765,
+          "reef-soft": 1418,
+          "reef-starfish": 230,
+          "rock_moss_02": 94,
+          "rock_moss_03": 94,
+          "rock_moss_set_01": 179,
+          "branching-coral": 20,
+          "rock_face_01": 16
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "outer-water",
+        "name": "外海水域",
+        "x": 660,
+        "z": -870,
+        "radius": 380
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          660,
+          3.68875,
+          -870
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 49,
+        "instances": 104,
+        "triangles": 547547,
+        "geometries": 69,
+        "textures": 239,
+        "budget": 1,
+        "depth": 23.31125,
+        "microhabitat": "外海水域",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "reef-table": 3,
+          "reef-brain": 1,
+          "rock_moss_set_01": 53,
+          "rock_moss_02": 25,
+          "rock_moss_03": 17,
+          "reef-starfish": 1,
+          "reef-boulder": 2,
+          "rock_face_01": 1,
+          "reef-soft": 1
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    },
+    {
+      "region": "ocean",
+      "site": {
+        "id": "shelf-slope",
+        "name": "外礁坡地",
+        "x": 15800,
+        "z": -15800,
+        "radius": 900
+      },
+      "diagnostics": {
+        "id": "ocean",
+        "position": [
+          15800,
+          -36.53590400000004,
+          -15800
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 43,
+        "instances": 105,
+        "triangles": 430618,
+        "geometries": 69,
+        "textures": 239,
+        "budget": 1,
+        "depth": 63.53590400000004,
+        "microhabitat": "外礁坡地",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "rock_moss_02": 20,
+          "rock_moss_set_01": 51,
+          "rock_moss_03": 26,
+          "rock_face_01": 4,
+          "coral": 1,
+          "reef-brain": 2,
+          "reef-table": 1
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

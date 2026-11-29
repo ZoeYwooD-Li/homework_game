@@ -1,0 +1,940 @@
+{
+  "scenes": [
+    {
+      "initial": {
+        "id": "forest",
+        "position": [
+          0,
+          1.4120000000000172,
+          16
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 40375,
+        "triangles": 46052145,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "林间小径",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 398,
+          "broadleaf": 835,
+          "tree_small_02": 340,
+          "shrub_02": 358,
+          "fern_02": 9800,
+          "fern_young": 6790,
+          "nettle_plant": 1573,
+          "shrub_sorrel_01": 10055,
+          "grass_bermuda_01": 8383,
+          "grass_medium_02": 1476,
+          "rock_moss_set_01": 151,
+          "rock_moss_02": 58,
+          "dead_tree_trunk": 158
+        }
+      },
+      "distant": {
+        "id": "forest",
+        "position": [
+          360,
+          1.3882500000000106,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.7700728657440514,
+        "extent": 4096,
+        "chunks": 32,
+        "instances": 20964,
+        "triangles": 44288048,
+        "geometries": 47,
+        "textures": 102,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "老林与倒木",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 299,
+          "broadleaf": 702,
+          "tree_small_02": 266,
+          "shrub_02": 277,
+          "fern_02": 5583,
+          "fern_young": 3865,
+          "nettle_plant": 861,
+          "shrub_sorrel_01": 5477,
+          "grass_bermuda_01": 2853,
+          "grass_medium_02": 478,
+          "rock_moss_set_01": 112,
+          "rock_moss_02": 28,
+          "dead_tree_trunk": 163
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "forest",
+          "forest-stream",
+          "forest-rain"
+        ],
+        "decoded": [
+          "forest.mp3",
+          "/assets/v2/audio/stream.mp3",
+          "/assets/v2/audio/rain.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "ocean",
+        "position": [
+          -100,
+          3.2042499999999996,
+          18
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 32768,
+        "chunks": 49,
+        "instances": 3535,
+        "triangles": 6514722,
+        "geometries": 41,
+        "textures": 131,
+        "budget": 1,
+        "depth": 23.79575,
+        "microhabitat": "礁缘",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "coral": 203,
+          "reef-table": 752,
+          "reef-boulder": 557,
+          "reef-brain": 617,
+          "reef-sponge": 93,
+          "reef-soft": 215,
+          "reef-starfish": 169,
+          "rock_moss_set_01": 445,
+          "rock_moss_02": 216,
+          "rock_moss_03": 211,
+          "rock_face_01": 34,
+          "branching-coral": 23
+        }
+      },
+      "distant": {
+        "id": "ocean",
+        "position": [
+          360,
+          3.4,
+          -440
+        ],
+        "fps": 57,
+        "distance": 1.6766901246704897,
+        "extent": 32768,
+        "chunks": 27,
+        "instances": 1691,
+        "triangles": 5366090,
+        "geometries": 52,
+        "textures": 176,
+        "budget": 1,
+        "depth": 23.6,
+        "microhabitat": "礁岩通道",
+        "loading": false,
+        "actors": 27,
+        "animatedActors": 9,
+        "warnings": [],
+        "composition": {
+          "reef-table": 290,
+          "reef-boulder": 321,
+          "reef-brain": 219,
+          "reef-sponge": 29,
+          "reef-soft": 73,
+          "reef-starfish": 79,
+          "rock_moss_set_01": 280,
+          "rock_moss_02": 145,
+          "rock_moss_03": 146,
+          "rock_face_01": 26,
+          "coral": 79,
+          "branching-coral": 4
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "ocean",
+          "whale"
+        ],
+        "decoded": [
+          "forest.mp3",
+          "/assets/v2/audio/stream.mp3",
+          "/assets/v2/audio/rain.mp3",
+          "humpback.mp3",
+          "ocean.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "rainforest",
+        "position": [
+          16,
+          0.8669999999999944,
+          32
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 4913,
+        "triangles": 5363966,
+        "geometries": 34,
+        "textures": 63,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "层叠树冠",
+        "loading": false,
+        "actors": 3,
+        "animatedActors": 3,
+        "warnings": [],
+        "composition": {
+          "jacaranda_tree": 636,
+          "island_tree_02": 368,
+          "calathea_orbifolia_01": 1142,
+          "fern_02": 1148,
+          "shrub_02": 350,
+          "shrub_sorrel_01": 1123,
+          "rock_moss_set_01": 97,
+          "dead_tree_trunk": 49
+        }
+      },
+      "distant": {
+        "id": "rainforest",
+        "position": [
+          360,
+          13.811249999999998,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.77007565466592,
+        "extent": 4096,
+        "chunks": 33,
+        "instances": 3023,
+        "triangles": 4243431,
+        "geometries": 34,
+        "textures": 63,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "潮湿林下",
+        "loading": false,
+        "actors": 3,
+        "animatedActors": 3,
+        "warnings": [],
+        "composition": {
+          "jacaranda_tree": 462,
+          "island_tree_02": 264,
+          "calathea_orbifolia_01": 659,
+          "fern_02": 669,
+          "shrub_02": 202,
+          "shrub_sorrel_01": 668,
+          "rock_moss_set_01": 66,
+          "dead_tree_trunk": 33
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "rainforest-rainforest",
+          "rainforest-rainforest-night",
+          "rainforest-stream",
+          "rainforest-rain"
+        ],
+        "decoded": [
+          "/assets/v2/audio/stream.mp3",
+          "/assets/v2/audio/rain.mp3",
+          "humpback.mp3",
+          "ocean.mp3",
+          "/assets/v2/audio/rainforest-night.mp3",
+          "/assets/v2/audio/rainforest.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "savanna",
+        "position": [
+          16,
+          1.7440000000000966,
+          0
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 18562,
+        "triangles": 1447750,
+        "geometries": 24,
+        "textures": 32,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "开阔草地",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "shrub_02": 96,
+          "grass_medium_02": 6783,
+          "grass_bermuda_01": 11624,
+          "namaqualand_rocks_01": 32,
+          "jacaranda_tree": 27
+        }
+      },
+      "distant": {
+        "id": "savanna",
+        "position": [
+          360,
+          0.9947500000000218,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.7700670374820946,
+        "extent": 4096,
+        "chunks": 35,
+        "instances": 13408,
+        "triangles": 1247427,
+        "geometries": 24,
+        "textures": 36,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "稀树林",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "shrub_02": 70,
+          "grass_medium_02": 4900,
+          "grass_bermuda_01": 8400,
+          "namaqualand_rocks_01": 20,
+          "jacaranda_tree": 18
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "savanna-savanna",
+          "savanna-savanna-night",
+          "savanna-rain"
+        ],
+        "decoded": [
+          "ocean.mp3",
+          "/assets/v2/audio/rainforest-night.mp3",
+          "/assets/v2/audio/rainforest.mp3",
+          "forest.mp3",
+          "/assets/v2/audio/savanna.mp3",
+          "/assets/v2/audio/savanna-night.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "alpine",
+        "position": [
+          0,
+          -4.56700000000028,
+          16
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 3395,
+        "triangles": 6022766,
+        "geometries": 29,
+        "textures": 41,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "山地草甸",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 96,
+          "grass_medium_02": 1122,
+          "grass_bermuda_01": 1836,
+          "rock_face_02": 195,
+          "namaqualand_rocks_01": 146
+        }
+      },
+      "distant": {
+        "id": "alpine",
+        "position": [
+          360,
+          65.3867500000003,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.770072266104593,
+        "extent": 4096,
+        "chunks": 32,
+        "instances": 1844,
+        "triangles": 3322053,
+        "geometries": 29,
+        "textures": 41,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "岩脊",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "fir": 64,
+          "grass_medium_02": 598,
+          "grass_bermuda_01": 958,
+          "rock_face_02": 128,
+          "namaqualand_rocks_01": 96
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "alpine-alpine",
+          "alpine-stream",
+          "alpine-rain"
+        ],
+        "decoded": [
+          "forest.mp3",
+          "/assets/v2/audio/savanna.mp3",
+          "/assets/v2/audio/savanna-night.mp3",
+          "/assets/v2/audio/stream.mp3",
+          "/assets/v2/audio/rain.mp3",
+          "/assets/v2/audio/alpine.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "wetland",
+        "position": [
+          0,
+          1.9090000000000034,
+          -16
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 16958,
+        "triangles": 2125773,
+        "geometries": 25,
+        "textures": 37,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "浅水池塘",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "shrub_02": 77,
+          "grass_medium_02": 9251,
+          "grass_bermuda_01": 7044,
+          "nettle_plant": 529,
+          "rock_moss_set_01": 36,
+          "tree_small_02": 21
+        }
+      },
+      "distant": {
+        "id": "wetland",
+        "position": [
+          360,
+          1.6687500000000002,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.7700779371377564,
+        "extent": 4096,
+        "chunks": 34,
+        "instances": 5434,
+        "triangles": 979216,
+        "geometries": 28,
+        "textures": 40,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "湿草甸",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "tree_small_02": 8,
+          "shrub_02": 31,
+          "grass_medium_02": 2973,
+          "grass_bermuda_01": 2233,
+          "nettle_plant": 169,
+          "rock_moss_set_01": 20
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "wetland-wetland",
+          "wetland-stream",
+          "wetland-rain"
+        ],
+        "decoded": [
+          "/assets/v2/audio/savanna.mp3",
+          "/assets/v2/audio/savanna-night.mp3",
+          "/assets/v2/audio/stream.mp3",
+          "/assets/v2/audio/rain.mp3",
+          "/assets/v2/audio/alpine.mp3",
+          "/assets/v2/audio/wetland.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "desert",
+        "position": [
+          -16,
+          4.733000000000016,
+          0
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 273,
+        "triangles": 1088175,
+        "geometries": 23,
+        "textures": 29,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "沙丘",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "quiver_tree_01": 10,
+          "crystalline_iceplant": 70,
+          "namaqualand_rocks_01": 146,
+          "rock_face_02": 47
+        }
+      },
+      "distant": {
+        "id": "desert",
+        "position": [
+          360,
+          49.896749999999955,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.770327956692045,
+        "extent": 4096,
+        "chunks": 34,
+        "instances": 191,
+        "triangles": 876283,
+        "geometries": 23,
+        "textures": 29,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "砾石平原",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "quiver_tree_01": 9,
+          "crystalline_iceplant": 46,
+          "namaqualand_rocks_01": 102,
+          "rock_face_02": 34
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "desert-desert",
+          "desert-rain"
+        ],
+        "decoded": [
+          "/assets/v2/audio/stream.mp3",
+          "/assets/v2/audio/rain.mp3",
+          "/assets/v2/audio/alpine.mp3",
+          "/assets/v2/audio/wetland.mp3",
+          "forest.mp3",
+          "/assets/v2/audio/desert.mp3"
+        ]
+      }
+    },
+    {
+      "initial": {
+        "id": "coast",
+        "position": [
+          -32,
+          10.075999999999999,
+          0
+        ],
+        "fps": 60,
+        "distance": 0,
+        "extent": 4096,
+        "chunks": 49,
+        "instances": 1224,
+        "triangles": 1928900,
+        "geometries": 27,
+        "textures": 34,
+        "budget": 1,
+        "depth": 0,
+        "microhabitat": "海岸小径",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "island_tree_02": 72,
+          "crystalline_iceplant": 610,
+          "grass_medium_02": 332,
+          "rock_face_01": 104,
+          "rock_moss_set_01": 106
+        }
+      },
+      "distant": {
+        "id": "coast",
+        "position": [
+          360,
+          1.888,
+          -440
+        ],
+        "fps": 60,
+        "distance": 1.7703418379317775,
+        "extent": 4096,
+        "chunks": 34,
+        "instances": 331,
+        "triangles": 290814,
+        "geometries": 28,
+        "textures": 40,
+        "budget": 1,
+        "depth": 5.112,
+        "microhabitat": "岩岸",
+        "loading": false,
+        "actors": 0,
+        "animatedActors": 0,
+        "warnings": [],
+        "composition": {
+          "rock_face_01": 29,
+          "rock_moss_set_01": 30,
+          "island_tree_02": 20,
+          "crystalline_iceplant": 164,
+          "grass_medium_02": 88
+        }
+      },
+      "sound": {
+        "state": "running",
+        "sources": [
+          "coast-coast",
+          "coast-rain",
+          "coast-underwater"
+        ],
+        "decoded": [
+          "/assets/v2/audio/alpine.mp3",
+          "/assets/v2/audio/wetland.mp3",
+          "forest.mp3",
+          "/assets/v2/audio/desert.mp3",
+          "ocean.mp3",
+          "/assets/v2/audio/coast.mp3"
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "console": [],
+  "filters": {
+    "total": "5,100",
+    "plants": "760",
+    "combined": "570"
+  },
+  "life": {
+    "rendered": 230,
+    "mode": "overview",
+    "sourceRecords": 5100,
+    "labels": 144,
+    "visible": true
+  },
+  "species": "附近物种\nChiromantis xerampelina\n两栖动物\n\n原始记录未统一标注栖息地，详见来源\n\n区域\nSouth Africa\n视图中记录\n4 条 · 非种群数\n声音\n未绑定物种录音\n全球分布\n前往观测地\n300 个有效坐标 · GBIF 可检索 592 条记录\nGBIF · 原始记录与数据发布者",
+  "cleanup": [
+    {
+      "id": "forest",
+      "position": [
+        360,
+        1.3882500000000106,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.7700728657440514,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 49437627,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "老林与倒木",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "ocean",
+      "position": [
+        360,
+        3.4,
+        -440
+      ],
+      "fps": 57,
+      "distance": 1.6766901246704897,
+      "extent": 32768,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 6310886,
+      "geometries": 0,
+      "textures": 0,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "礁岩通道",
+      "loading": false,
+      "actors": 27,
+      "animatedActors": 9,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "rainforest",
+      "position": [
+        360,
+        13.811249999999998,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.77007565466592,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 4749689,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "潮湿林下",
+      "loading": false,
+      "actors": 3,
+      "animatedActors": 3,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "savanna",
+      "position": [
+        360,
+        0.9947500000000218,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.7700670374820946,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 1315081,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "稀树林",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "alpine",
+      "position": [
+        360,
+        65.3867500000003,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.770072266104593,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 3899583,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "岩脊",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "wetland",
+      "position": [
+        360,
+        1.6687500000000002,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.7700779371377564,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 1001216,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "湿草甸",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "desert",
+      "position": [
+        360,
+        49.896749999999955,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.770327956692045,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 1081909,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "砾石平原",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    },
+    {
+      "id": "coast",
+      "position": [
+        360,
+        1.888,
+        -440
+      ],
+      "fps": 60,
+      "distance": 1.7703418379317775,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 290814,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "岩岸",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "composition": {},
+      "disposed": true
+    }
+  ],
+  "nightRain": {
+    "environment": {
+      "hour": 23.9,
+      "weather": "rain",
+      "depth": 0,
+      "position": [
+        16,
+        0.8669999999999944,
+        32
+      ],
+      "region": "rainforest"
+    },
+    "gains": [
+      {
+        "id": "rainforest-rainforest",
+        "gain": 0.005190564319491386
+      },
+      {
+        "id": "rainforest-rainforest-night",
+        "gain": 0.4150088429450989
+      },
+      {
+        "id": "rainforest-stream",
+        "gain": 0.26967906951904297
+      },
+      {
+        "id": "rainforest-rain",
+        "gain": 0.29648369550704956
+      }
+    ],
+    "scene": {
+      "id": "rainforest",
+      "position": [
+        16,
+        0.8669999999999944,
+        32
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 4913,
+      "triangles": 4845789,
+      "geometries": 35,
+      "textures": 63,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "层叠树冠",
+      "loading": false,
+      "actors": 3,
+      "animatedActors": 3,
+      "warnings": [],
+      "composition": {
+        "jacaranda_tree": 636,
+        "island_tree_02": 368,
+        "calathea_orbifolia_01": 1142,
+        "fern_02": 1148,
+        "shrub_02": 350,
+        "shrub_sorrel_01": 1123,
+        "rock_moss_set_01": 97,
+        "dead_tree_trunk": 49
+      }
+    }
+  }
+}

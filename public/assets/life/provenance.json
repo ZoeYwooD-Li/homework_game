@@ -1,0 +1,990 @@
+{
+  "version": 2,
+  "snapshotDate": "2026-11-29",
+  "provider": "GBIF",
+  "source": "https://www.gbif.org/",
+  "apiDocumentation": "https://techdocs.gbif.org/en/openapi/v1/occurrence",
+  "terms": "https://www.gbif.org/terms",
+  "licensePolicy": "Only CC0 1.0 and CC BY 4.0 occurrence records; media license checked independently, only CC0/CC BY downloaded.",
+  "sampling": "Bounded, non-random, continent/category-stratified display sample, up to 100 API rows per stratum, observed between 2010 and 2026-11-29. Not an exhaustive species inventory, sampling effort correction, population count or population density. Arctic stratum is latitude ≥66.5°. Species are counted by GBIF speciesKey, not by occurrence count.",
+  "coordinatePolicy": "Coordinates are original GBIF occurrence coordinates. No invented or jittered positions. Exclude unknown/non-species classification, flagged geospatial issues, Null Island, and reported coordinate uncertainty over 25km. An occurrence is evidence of a recorded observation, not a currently present individual.",
+  "marinePolicy": "Marine layer contains a verified set of marine whale/dolphin/fish species and CC BY Global Reef Life Survey marine reef-fish observations; benthic layer covers Scleractinia and Xestospongia. This is a deliberately limited coverage, not all marine biodiversity. Some mammal records also belong to the marine filter; counts can overlap.",
+  "taxonomyPolicy": "Amphibia key 131, Aves 212, Mammalia 359, Insecta 216 and Plantae 6 checked by exact key endpoint. Reptilia 358 is a pro-parte synonym: reptile queries use accepted Squamata 11592253, Testudines 11418114 and Crocodylia 11493978 instead. Scleractinia 714, Xestospongia 2239914.",
+  "taxonKeys": {
+    "plants": [
+      6
+    ],
+    "birds": [
+      212
+    ],
+    "mammals": [
+      359
+    ],
+    "amphibians": [
+      131
+    ],
+    "reptiles": [
+      11592253,
+      11418114,
+      11493978
+    ],
+    "insects": [
+      216
+    ],
+    "marine": [
+      5220086,
+      8324617,
+      2440447,
+      2440735,
+      2420694,
+      2385390,
+      5212068,
+      5209124,
+      2374013,
+      8084280
+    ],
+    "benthic": [
+      714,
+      2239914
+    ]
+  },
+  "observationCount": 5100,
+  "speciesCount": 2204,
+  "categories": {
+    "plants": {
+      "observations": 760,
+      "species": 562
+    },
+    "birds": {
+      "observations": 756,
+      "species": 351
+    },
+    "mammals": {
+      "observations": 966,
+      "species": 136
+    },
+    "amphibians": {
+      "observations": 602,
+      "species": 178
+    },
+    "reptiles": {
+      "observations": 568,
+      "species": 215
+    },
+    "insects": {
+      "observations": 684,
+      "species": 510
+    },
+    "marine": {
+      "observations": 719,
+      "species": 138
+    },
+    "benthic": {
+      "observations": 519,
+      "species": 118
+    }
+  },
+  "continents": {
+    "AFRICA": 618,
+    "ASIA": 682,
+    "EUROPE": 1409,
+    "NORTH_AMERICA": 635,
+    "OCEANIA": 730,
+    "SOUTH_AMERICA": 673,
+    "ANTARCTICA": 338,
+    "UNSPECIFIED": 15
+  },
+  "queries": [
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=ASIA",
+      "category": "plants",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 3444870,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=EUROPE",
+      "category": "plants",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 111998671,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=AFRICA",
+      "category": "plants",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 2378384,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=NORTH_AMERICA",
+      "category": "plants",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 10224572,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=SOUTH_AMERICA",
+      "category": "plants",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 4959320,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=OCEANIA",
+      "category": "plants",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 10124298,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&continent=ANTARCTICA",
+      "category": "plants",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 18414,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=ASIA",
+      "category": "birds",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 108962651,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=EUROPE",
+      "category": "birds",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 348021215,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=AFRICA",
+      "category": "birds",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 48474445,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=NORTH_AMERICA",
+      "category": "birds",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 1143386179,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=SOUTH_AMERICA",
+      "category": "birds",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 77914948,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=OCEANIA",
+      "category": "birds",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 71915799,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&continent=ANTARCTICA",
+      "category": "birds",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 153952,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=ASIA",
+      "category": "mammals",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 302496,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=EUROPE",
+      "category": "mammals",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 16483487,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=AFRICA",
+      "category": "mammals",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 333387,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=NORTH_AMERICA",
+      "category": "mammals",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 1087168,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=SOUTH_AMERICA",
+      "category": "mammals",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 637372,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=OCEANIA",
+      "category": "mammals",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 4663888,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&continent=ANTARCTICA",
+      "category": "mammals",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 129764,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=ASIA",
+      "category": "amphibians",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 94521,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=EUROPE",
+      "category": "amphibians",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 2111391,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=AFRICA",
+      "category": "amphibians",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 41896,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=NORTH_AMERICA",
+      "category": "amphibians",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 318711,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=SOUTH_AMERICA",
+      "category": "amphibians",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 191017,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=OCEANIA",
+      "category": "amphibians",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 379880,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&continent=ANTARCTICA",
+      "category": "amphibians",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 31,
+      "fetchedRows": 31
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=ASIA",
+      "category": "reptiles",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 133981,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=EUROPE",
+      "category": "reptiles",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 964533,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=AFRICA",
+      "category": "reptiles",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 114951,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=NORTH_AMERICA",
+      "category": "reptiles",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 424066,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=SOUTH_AMERICA",
+      "category": "reptiles",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 226468,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=OCEANIA",
+      "category": "reptiles",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 921712,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&continent=ANTARCTICA",
+      "category": "reptiles",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 0,
+      "fetchedRows": 0
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=ASIA",
+      "category": "insects",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 3789440,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=EUROPE",
+      "category": "insects",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 71153873,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=AFRICA",
+      "category": "insects",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 3769190,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=NORTH_AMERICA",
+      "category": "insects",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 19980510,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=SOUTH_AMERICA",
+      "category": "insects",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 2956198,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=OCEANIA",
+      "category": "insects",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 1697127,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&continent=ANTARCTICA",
+      "category": "insects",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 546,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=ASIA",
+      "category": "marine",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 2371,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=EUROPE",
+      "category": "marine",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 74151,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=AFRICA",
+      "category": "marine",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 19275,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=NORTH_AMERICA",
+      "category": "marine",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 1169585,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=SOUTH_AMERICA",
+      "category": "marine",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 10942,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=OCEANIA",
+      "category": "marine",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 74160,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&continent=ANTARCTICA",
+      "category": "marine",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 21695,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=ASIA",
+      "category": "benthic",
+      "stratum": "ASIA",
+      "apiMatchingRecordCount": 11804,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=EUROPE",
+      "category": "benthic",
+      "stratum": "EUROPE",
+      "apiMatchingRecordCount": 23950,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=AFRICA",
+      "category": "benthic",
+      "stratum": "AFRICA",
+      "apiMatchingRecordCount": 7763,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=NORTH_AMERICA",
+      "category": "benthic",
+      "stratum": "NORTH_AMERICA",
+      "apiMatchingRecordCount": 82839,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=SOUTH_AMERICA",
+      "category": "benthic",
+      "stratum": "SOUTH_AMERICA",
+      "apiMatchingRecordCount": 115417,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=OCEANIA",
+      "category": "benthic",
+      "stratum": "OCEANIA",
+      "apiMatchingRecordCount": 76696,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&continent=ANTARCTICA",
+      "category": "benthic",
+      "stratum": "ANTARCTICA",
+      "apiMatchingRecordCount": 19,
+      "fetchedRows": 19
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=6&decimalLatitude=66.5%2C90",
+      "category": "plants",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 1265925,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=212&decimalLatitude=66.5%2C90",
+      "category": "birds",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 3942934,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=359&decimalLatitude=66.5%2C90",
+      "category": "mammals",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 218229,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=131&decimalLatitude=66.5%2C90",
+      "category": "amphibians",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 2329,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=11592253&taxonKey=11418114&taxonKey=11493978&decimalLatitude=66.5%2C90",
+      "category": "reptiles",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 488,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=216&decimalLatitude=66.5%2C90",
+      "category": "insects",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 1024872,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=5220086&taxonKey=8324617&taxonKey=2440447&taxonKey=2440735&taxonKey=2420694&taxonKey=2385390&taxonKey=5212068&taxonKey=5209124&taxonKey=2374013&taxonKey=8084280&decimalLatitude=66.5%2C90",
+      "category": "marine",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 31649,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&license=CC0_1_0&eventDate=2010-01-01%2C2026-11-29&limit=100&offset=0&taxonKey=714&taxonKey=2239914&decimalLatitude=66.5%2C90",
+      "category": "benthic",
+      "stratum": "ARCTIC",
+      "apiMatchingRecordCount": 1173,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&eventDate=2010-01-01%2C2026-11-29&limit=100&continent=ASIA&datasetKey=38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "category": "marine",
+      "stratum": "ASIA",
+      "datasetKey": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "apiMatchingRecordCount": 1432,
+      "fetchedRows": 100
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&eventDate=2010-01-01%2C2026-11-29&limit=100&continent=EUROPE&datasetKey=38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "category": "marine",
+      "stratum": "EUROPE",
+      "datasetKey": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "apiMatchingRecordCount": 0,
+      "fetchedRows": 0
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&eventDate=2010-01-01%2C2026-11-29&limit=100&continent=AFRICA&datasetKey=38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "category": "marine",
+      "stratum": "AFRICA",
+      "datasetKey": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "apiMatchingRecordCount": 0,
+      "fetchedRows": 0
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&eventDate=2010-01-01%2C2026-11-29&limit=100&continent=NORTH_AMERICA&datasetKey=38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "category": "marine",
+      "stratum": "NORTH_AMERICA",
+      "datasetKey": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "apiMatchingRecordCount": 0,
+      "fetchedRows": 0
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&eventDate=2010-01-01%2C2026-11-29&limit=100&continent=SOUTH_AMERICA&datasetKey=38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "category": "marine",
+      "stratum": "SOUTH_AMERICA",
+      "datasetKey": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "apiMatchingRecordCount": 0,
+      "fetchedRows": 0
+    },
+    {
+      "url": "https://api.gbif.org/v1/occurrence/search?hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&license=CC_BY_4_0&eventDate=2010-01-01%2C2026-11-29&limit=100&continent=OCEANIA&datasetKey=38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "category": "marine",
+      "stratum": "OCEANIA",
+      "datasetKey": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "apiMatchingRecordCount": 203353,
+      "fetchedRows": 100
+    }
+  ],
+  "photos": [
+    {
+      "path": "/assets/life/photos/5938044634.jpg",
+      "sha256": "6cface7ef22c425d011f0bb1a47e3d819494c792e82b2066f9e1b07f0d57a7c9",
+      "occurrenceKey": 5938044634,
+      "speciesKey": 3066321,
+      "scientificName": "Euphorbia hypericifolia",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604989081/original.jpg",
+      "author": "Raja Sekhar Chimirala",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938044634",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938053095.jpg",
+      "sha256": "04a52a8a571ca6ab19b02b281f7ada935776a5937fdcc5df7b1bc3b22c91eec9",
+      "occurrenceKey": 5938053095,
+      "speciesKey": 7307492,
+      "scientificName": "Leonurus quinquelobatus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604428703/original.jpg",
+      "author": "Евгений Маринкин",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938053095",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938060300.jpg",
+      "sha256": "3b95bf4b0562d73f3321e3d6c37bd33ad8dc94c3cfb63306a970467527b93fe4",
+      "occurrenceKey": 5938060300,
+      "speciesKey": 2733994,
+      "scientificName": "Arenga engleri",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604412822/original.jpg",
+      "author": "銀杏",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938060300",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938065353.jpg",
+      "sha256": "982b790a36f29a0207bb72d3cb8d3cbf98d5641389e8ae53f787d6300f1a8557",
+      "occurrenceKey": 5938065353,
+      "speciesKey": 2925756,
+      "scientificName": "Lappula squarrosa",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604427606/original.jpg",
+      "author": "Евгений Маринкин",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938065353",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938027458.jpg",
+      "sha256": "9e7a081420f5066921a3c6af89cbe1287cc3cecd356f491b4f839f5ce7b9cfe3",
+      "occurrenceKey": 5938027458,
+      "speciesKey": 5231198,
+      "scientificName": "Passer montanus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604959732/original.jpg",
+      "author": "FUKUDA Kazuhito 福田一人",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938027458",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938027515.jpg",
+      "sha256": "a8e6d9820e39413e8f1086d0866a872c1177e82d788f1a4a4b0ad1b5147a75f8",
+      "occurrenceKey": 5938027515,
+      "speciesKey": 2482515,
+      "scientificName": "Corvus cornix",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605076137/original.jpg",
+      "author": "Дарья Орлова",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938027515",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938028039.jpg",
+      "sha256": "917f5220a5563a9bcafcca26f097ad7775409ee29596f426dc66f5bd4cc7f2e1",
+      "occurrenceKey": 5938028039,
+      "speciesKey": 2484605,
+      "scientificName": "Bombycilla garrulus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605316502/original.jpg",
+      "author": "Marina Potapova",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938028039",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938028054.jpg",
+      "sha256": "52c582ada0fc2dbf671fc4c037d63536a7fc5c7c70cb4b8f624ec353392447cc",
+      "occurrenceKey": 5938028054,
+      "speciesKey": 9797180,
+      "scientificName": "Ardea cinerea",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605330572/original.jpg",
+      "author": "胡正恆(Jackson Hu)",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938028054",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938030164.jpg",
+      "sha256": "7980beca3ea5fdfbd24832f8c7053e765d660fcb17f6ef26e9821cbd377c4aed",
+      "occurrenceKey": 5938030164,
+      "speciesKey": 2440946,
+      "scientificName": "Muntiacus reevesi",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604989127/original.jpg",
+      "author": "Yi-fan翊凡",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938030164",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938031706.jpg",
+      "sha256": "bff5c03bd23c851501e007f9284af98c93424d6970ea3f272dcf484cea131167",
+      "occurrenceKey": 5938031706,
+      "speciesKey": 2437394,
+      "scientificName": "Callosciurus erythraeus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605098032/original.jpg",
+      "author": "MIMI",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938031706",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938050972.jpg",
+      "sha256": "b97e63134c5d913733f2bb88ce658ffea4e2ba750c362b1506f80a150ebcef0c",
+      "occurrenceKey": 5938050972,
+      "speciesKey": 2436615,
+      "scientificName": "Macaca cyclopis",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604989187/original.jpg",
+      "author": "Yi-fan翊凡",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938050972",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938104700.jpg",
+      "sha256": "08f33b784ebc275b8525279f8691520858e52f65429cdcd4b1560d5aced64038",
+      "occurrenceKey": 5938104700,
+      "speciesKey": 7705930,
+      "scientificName": "Sus scrofa",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604445137/original.jpg",
+      "author": "Stephen Matthews",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938104700",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938267333.jpg",
+      "sha256": "83ce2d72df83015bceef4cd996e9ead75a6751f0b38c1aa0acc12317b19d87cf",
+      "occurrenceKey": 5938267333,
+      "speciesKey": 2440447,
+      "scientificName": "Tursiops truncatus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605487927/original.jpg",
+      "author": "ignacio_diaz05",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938267333",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6129844010.jpg",
+      "sha256": "665980427c0435c7716a3ce523909a01c3a8f34eea2c515a1aa5b6515ca9f76e",
+      "occurrenceKey": 6129844010,
+      "speciesKey": 5220086,
+      "scientificName": "Megaptera novaeangliae",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608627038/original.jpg",
+      "author": "Tomás Tamagno",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6129844010",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938604523.jpg",
+      "sha256": "7c76ea3a3f34d54115529659d2a8eb5b4c10789a0be339b44006917dc994d0e9",
+      "occurrenceKey": 5938604523,
+      "speciesKey": 2423789,
+      "scientificName": "Polypedates occidentalis",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605593463/original.jpg",
+      "author": "ABHINAV JEEVAN K",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938604523",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938711518.jpg",
+      "sha256": "161f1d4d23e938001080aeae95aa5cc387f34dd9a26daed019be081bf3d6445d",
+      "occurrenceKey": 5938711518,
+      "speciesKey": 5785055,
+      "scientificName": "Micrixalus herrei",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605341748/original.jpg",
+      "author": "Ronith Urs",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938711518",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6129846227.jpg",
+      "sha256": "ac2558f0d6cc4be9ae3c64041ebfb008017ae13a5e1b93e31976d3987df35aa1",
+      "occurrenceKey": 6129846227,
+      "speciesKey": 2430454,
+      "scientificName": "Limnonectes hascheanus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/609483989/original.jpg",
+      "author": "Oscar Hopgood",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6129846227",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6129893947.jpg",
+      "sha256": "3f7329ea4bd2acddf0487de705815f3b2e07efcc1b9d736646a3b0450ac07894",
+      "occurrenceKey": 6129893947,
+      "speciesKey": 2423787,
+      "scientificName": "Polypedates megacephalus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/608587738/original.jpg",
+      "author": "PampaSorro",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6129893947",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938049924.jpg",
+      "sha256": "25e2ff5297418885a5e756524f3e0d678ac2edceebc7df52a144f1c365e04a3e",
+      "occurrenceKey": 5938049924,
+      "speciesKey": 2443002,
+      "scientificName": "Trachemys scripta",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605115156/original.jpg",
+      "author": "MIMI",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938049924",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938064037.jpg",
+      "sha256": "b35d4ce2f82e82e435abc8593ae4e2d8ff5c980814bd28388318f75fb3ce41c7",
+      "occurrenceKey": 5938064037,
+      "speciesKey": 5816059,
+      "scientificName": "Hemidactylus platyurus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605622952/original.jpg",
+      "author": "Andreas Manz",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938064037",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938079202.jpg",
+      "sha256": "b889eedded39d8a244e65031fcd2caa541c8a39663faa53f44870286c3b3ad21",
+      "occurrenceKey": 5938079202,
+      "speciesKey": 2443244,
+      "scientificName": "Mauremys sinensis",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605098540/original.jpg",
+      "author": "MIMI",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938079202",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938101774.jpg",
+      "sha256": "151b77ef8f22eea9bf0aec780c9090fd5407f1c0db3c374e51a7eebcbd20cced",
+      "occurrenceKey": 5938101774,
+      "speciesKey": 2470685,
+      "scientificName": "Varanus salvator",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605087591/original.jpg",
+      "author": "Senko",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938101774",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938029488.jpg",
+      "sha256": "de99ff2340a1e2b304938892666f654f9801acd7fca88a04ae0d00ed5b151a1d",
+      "occurrenceKey": 5938029488,
+      "speciesKey": 1323448,
+      "scientificName": "Tetramorium lanuginosum",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/604771676/original.jpg",
+      "author": "Mitul and Vijul Singh",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938029488",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938037297.jpg",
+      "sha256": "b9cd384e091edb56b2fa908a20e97d0433618b7ff9ba952f570ffcfcc309828e",
+      "occurrenceKey": 5938037297,
+      "speciesKey": 10375403,
+      "scientificName": "Glycythyma chrysorycta",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605401832/original.jpg",
+      "author": "Aleksandr Gromov",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938037297",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938065210.jpg",
+      "sha256": "1939c5aa83195288c25fcc672b3ed0492c4e838acec39039a781b3d87cfea2cd",
+      "occurrenceKey": 5938065210,
+      "speciesKey": 1895499,
+      "scientificName": "Elymnias hypermnestra",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605599960/original.jpg",
+      "author": "PampaSorro",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938065210",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/5938066424.jpg",
+      "sha256": "28d0722dee8f5432916c158742026023da0992c49b6690138fe9af400b89d780",
+      "occurrenceKey": 5938066424,
+      "speciesKey": 1427734,
+      "scientificName": "Crocothemis servilia",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605336644/original.jpg",
+      "author": "Rainer Breitling",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/5938066424",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6159261031.jpg",
+      "sha256": "4d915d4b6eafb57ea8fdbd72636c87dfa38c5aef955d41de1b45fcfaf63a50a4",
+      "occurrenceKey": 6159261031,
+      "speciesKey": 2440735,
+      "scientificName": "Balaenoptera musculus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/615430245/original.jpg",
+      "author": "Egor Dyukarev",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6159261031",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6159263780.jpg",
+      "sha256": "8db945f79407f8d61262e84b6c52c8fbc565406896ece1af622ecd9361476bb8",
+      "occurrenceKey": 6159263780,
+      "speciesKey": 2385390,
+      "scientificName": "Chaetodon auriga",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/615061262/original.jpg",
+      "author": "Jan Ebr & Ivana Ebrová",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6159263780",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6129931185.jpg",
+      "sha256": "8df245c8f7cd425e1b4fe2387d9890c9113f0153f46bf078b829db2790b170d2",
+      "occurrenceKey": 6129931185,
+      "speciesKey": 2246291,
+      "scientificName": "Xestospongia testudinaria",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/605836685/original.jpg",
+      "author": "Jay Paroline",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6129931185",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6130466992.jpg",
+      "sha256": "6d14e2ca88a87fad0cbc08663d21db647237ba012d63158c2a0a1aad6430ba8d",
+      "occurrenceKey": 6130466992,
+      "speciesKey": 2259464,
+      "scientificName": "Pocillopora damicornis",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/606600663/original.jpg",
+      "author": "Aleksandr Gromov",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6130466992",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6869228846.jpg",
+      "sha256": "85a20279ffae31eef874c0e6f41845ee66f8a74bac3f6de703cc3aae1f00a994",
+      "occurrenceKey": 6869228846,
+      "speciesKey": 2259550,
+      "scientificName": "Tubastraea micranthus",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/753468732/original.jpg",
+      "author": "Nicola Crockford",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6869228846",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    },
+    {
+      "path": "/assets/life/photos/6869348889.jpg",
+      "sha256": "e54f3a76f6e8230be5396d5b1f9c35e1cee8789bbe8c85c93b56a3893a5853f8",
+      "occurrenceKey": 6869348889,
+      "speciesKey": 7514839,
+      "scientificName": "Coelastrea aspera",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/753445144/original.jpg",
+      "author": "Nicola Crockford",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.gbif.org/occurrence/6869348889",
+      "modifications": "Resized within 1024×768 and JPEG recompressed; no generated imagery."
+    }
+  ],
+  "specialDatasets": [
+    {
+      "key": "38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "title": "Reef Life Survey: Global reef fish dataset",
+      "source": "https://www.gbif.org/dataset/38f06820-08c5-42b2-94f6-47cc3e83a54a",
+      "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+      "scope": "Marine fish observed by trained divers on shallow rocky and coral reefs worldwide; source individual counts/abundance are not used as display record count or population estimate."
+    }
+  ]
+}

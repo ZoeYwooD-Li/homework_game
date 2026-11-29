@@ -1,0 +1,167 @@
+{
+  "errors": [],
+  "scenes": [
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000175,
+        16
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 40458,
+      "triangles": 46304583,
+      "geometries": 47,
+      "textures": 101,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": []
+    },
+    {
+      "id": "ocean",
+      "position": [
+        -100,
+        3.2042499999999996,
+        18
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 49,
+      "instances": 3535,
+      "triangles": 6514722,
+      "geometries": 41,
+      "textures": 131,
+      "budget": 1,
+      "depth": 23.79575,
+      "microhabitat": "礁缘",
+      "loading": false,
+      "actors": 27,
+      "animatedActors": 9,
+      "warnings": []
+    }
+  ],
+  "selector": [
+    {
+      "name": "比亚沃维耶扎森林",
+      "x": 49,
+      "y": 770,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "珊瑚海的静谧",
+      "x": 193.5,
+      "y": 770,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "拉塞尔瓦雨林",
+      "x": 49,
+      "y": 821,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "塞伦盖蒂原野",
+      "x": 193.5,
+      "y": 821,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "劳特布龙嫩山谷",
+      "x": 49,
+      "y": 872,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "别布扎湿地",
+      "x": 193.5,
+      "y": 872,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "纳米布的风",
+      "x": 49,
+      "y": 923,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    },
+    {
+      "name": "洛博斯角海岸",
+      "x": 193.5,
+      "y": 923,
+      "w": 141.5,
+      "h": 48,
+      "visible": true
+    }
+  ],
+  "cleanup": [
+    {
+      "id": "forest",
+      "position": [
+        0,
+        1.4120000000000172,
+        16
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 46304583,
+      "geometries": 0,
+      "textures": 1,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "林间小径",
+      "loading": false,
+      "actors": 0,
+      "animatedActors": 0,
+      "warnings": [],
+      "disposed": true
+    },
+    {
+      "id": "ocean",
+      "position": [
+        -100,
+        3.2042499999999996,
+        18
+      ],
+      "fps": 60,
+      "distance": 0,
+      "extent": 4096,
+      "chunks": 0,
+      "instances": 0,
+      "triangles": 6511746,
+      "geometries": 0,
+      "textures": 0,
+      "budget": 1,
+      "depth": 0,
+      "microhabitat": "礁缘",
+      "loading": false,
+      "actors": 27,
+      "animatedActors": 9,
+      "warnings": [],
+      "disposed": true
+    }
+  ]
+}

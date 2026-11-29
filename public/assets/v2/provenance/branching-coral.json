@@ -1,0 +1,526 @@
+{
+  "record": {
+    "id": "ld1-1643411558713-1643411569444-0",
+    "title": "Acropora cervicornis",
+    "unitCode": "NMNHINV",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhinvertebratezoology_10166790",
+    "content": {
+      "freetext": {
+        "date": [
+          {
+            "label": "Collection Date",
+            "content": "3 Aug 1932"
+          }
+        ],
+        "name": [
+          {
+            "label": "Collector",
+            "content": "Dr. Waldo L. Schmitt"
+          },
+          {
+            "label": "Expedition",
+            "content": "Tortugas Expedition Carnegie Lab"
+          },
+          {
+            "label": "Ocean/Sea/Gulf",
+            "content": "North Atlantic Ocean, Gulf of Mexico"
+          }
+        ],
+        "notes": [
+          {
+            "label": "Notes",
+            "content": "\"photo'd\" written on original tag 3 Aug 1932"
+          },
+          {
+            "label": "Record Last Modified",
+            "content": "7 May 2026"
+          },
+          {
+            "label": "Site Number",
+            "content": "69-32"
+          },
+          {
+            "label": "Specimen Count",
+            "content": "1"
+          }
+        ],
+        "place": [
+          {
+            "label": "Place",
+            "content": "Florida Keys, South Of Dry Tortugas, Florida, United States, North Atlantic Ocean"
+          }
+        ],
+        "setName": [
+          {
+            "label": "See more items in",
+            "content": "Invertebrate Zoology"
+          },
+          {
+            "label": "See more items in",
+            "content": "Cnidaria"
+          }
+        ],
+        "publisher": [
+          {
+            "label": "Published Name",
+            "content": "Acropora cervicornis (Lamarck, 1816)"
+          }
+        ],
+        "dataSource": [
+          {
+            "label": "Data Source",
+            "content": "NMNH - Invertebrate Zoology Dept."
+          }
+        ],
+        "identifier": [
+          {
+            "label": "USNM Number",
+            "content": "1171477"
+          }
+        ],
+        "physicalDescription": [
+          {
+            "label": "Depth (m)",
+            "content": "455 - 655"
+          },
+          {
+            "label": "Preparation",
+            "content": "Dry"
+          }
+        ]
+      },
+      "indexedStructured": {
+        "date": [
+          "1930s"
+        ],
+        "name": [
+          "Schmitt, W. L."
+        ],
+        "place": [
+          "United States",
+          "Florida",
+          "North Atlantic Ocean"
+        ],
+        "topic": [
+          "Anthozoa"
+        ],
+        "tax_class": [
+          "Anthozoa"
+        ],
+        "tax_order": [
+          "Scleractinia"
+        ],
+        "tax_family": [
+          "Acroporidae"
+        ],
+        "tax_phylum": [
+          "Cnidaria"
+        ],
+        "geoLocation": [
+          {
+            "L1": {
+              "type": "Continent",
+              "content": "North Atlantic Ocean"
+            },
+            "L2": {
+              "type": "Country",
+              "content": "United States"
+            },
+            "L3": {
+              "type": "State",
+              "content": "Florida"
+            },
+            "points": {
+              "point": {
+                "latitude": {
+                  "type": "decimal",
+                  "content": "24.6004"
+                },
+                "longitude": {
+                  "type": "decimal",
+                  "content": "-82.8549"
+                }
+              }
+            }
+          }
+        ],
+        "tax_kingdom": [
+          "Animalia"
+        ],
+        "scientific_name": [
+          "Acropora cervicornis (Lamarck, 1816)"
+        ],
+        "online_media_type": [
+          "Images"
+        ]
+      },
+      "descriptiveNonRepeating": {
+        "guid": "http://n2t.net/ark:/65665/36962278c-4329-482f-a577-7200c9e0b32a",
+        "title": {
+          "label": "title",
+          "content": "Acropora cervicornis"
+        },
+        "record_ID": "nmnhinvertebratezoology_10166790",
+        "unit_code": "NMNHINV",
+        "title_sort": "ACROPORA CERVICORNIS",
+        "data_source": "NMNH - Invertebrate Zoology Dept.",
+        "record_link": "http://n2t.net/ark:/65665/36962278c-4329-482f-a577-7200c9e0b32a",
+        "online_media": {
+          "media": [
+            {
+              "id": "media:NMNH-IZCOE1171477wholecolonytopview",
+              "guid": "http://n2t.net/ark:/65665/m3585cff46-2864-4e35-b04f-9624275f97d5",
+              "type": "Images",
+              "idsId": "ark:/65665/m3585cff4628644e35b04f9624275f97d5",
+              "usage": {
+                "access": "CC0"
+              },
+              "width": 2240,
+              "height": 1807,
+              "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3585cff4628644e35b04f9624275f97d5",
+              "maxsize": 0,
+              "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3585cff4628644e35b04f9624275f97d5/90",
+              "altTextAccessibility": "",
+              "extDescrAccessibility": "",
+              "resources": [
+                {
+                  "label": "High-resolution JPEG",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE1171477wholecolonytopview.jpg",
+                  "width": 2444,
+                  "height": 1972,
+                  "dimensions": "2444x1972"
+                },
+                {
+                  "label": "Screen Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE1171477wholecolonytopview_screen"
+                },
+                {
+                  "label": "Thumbnail Image",
+                  "url": "https://ids.si.edu/ids/download?id=NMNH-IZCOE1171477wholecolonytopview_thumb"
+                }
+              ]
+            },
+            {
+              "id": "3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+              "type": "3d_voyager",
+              "usage": {
+                "text": "",
+                "codes": "",
+                "access": "CC0"
+              },
+              "content": "https://3d-api.si.edu/voyager/3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+              "resources": [
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-150k.usdz",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (iOS AR model 3D mesh, usdz, scale in m)",
+                  "category": "iOS AR model",
+                  "filename": "usnm_1171477-150k.usdz",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "usdz",
+                      "MODEL_FILE_TYPE": "usdz",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 4078913
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048-gltf_std.zip",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (Low Resolution 3D mesh, gltf, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_1171477-100k-2048-gltf_std.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "gltf",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 5063022
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048-obj_std.zip",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (Low Resolution 3D mesh, obj, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_1171477-100k-2048-obj_std.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "obj",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 5311809
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048_std.glb",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (Low Resolution 3D mesh, glb, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_1171477-100k-2048_std.glb",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "glb",
+                      "MODEL_FILE_TYPE": "glb",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 5667744
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-full_resolution-obj_std.zip",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (Full Resolution 3D mesh, obj, scale in m)",
+                  "category": "Full Resolution",
+                  "filename": "usnm_1171477-full_resolution-obj_std.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "obj",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 487402554
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048_std_draco.glb",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (Low Resolution 3D mesh, draco compressed glb, scale in m)",
+                  "category": "Low Resolution",
+                  "filename": "usnm_1171477-100k-2048_std_draco.glb",
+                  "attributes": [
+                    {
+                      "UNITS": "m",
+                      "FILE_TYPE": "draco compressed glb",
+                      "MODEL_FILE_TYPE": "draco compressed glb",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 3360544
+                    }
+                  ]
+                },
+                {
+                  "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-print_ready.zip",
+                  "name": "Acropora cervicornis",
+                  "type": "3D mesh",
+                  "title": "Acropora cervicornis (Watertight 3D mesh, stl, scale in mm)",
+                  "category": "Watertight",
+                  "filename": "usnm_1171477-print_ready.zip",
+                  "attributes": [
+                    {
+                      "UNITS": "mm",
+                      "FILE_TYPE": "zip",
+                      "MODEL_FILE_TYPE": "stl",
+                      "DRACO_COMPRESSED": false,
+                      "GLTF_STANDARDIZED": false
+                    },
+                    {
+                      "FILE_SIZE": 25815315
+                    }
+                  ]
+                }
+              ],
+              "thumbnail": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/scene-image-thumb.jpg",
+              "voyagerId": "3d_package:31d1de41-2c76-46bd-8484-afb32e969431"
+            }
+          ],
+          "mediaCount": 2
+        },
+        "metadata_usage": {
+          "access": "CC0"
+        }
+      }
+    },
+    "hash": "6d7e2111eab2efee08a35300ee66ce9814efa100",
+    "docSignature": "9c2cda69db8055bed4eecbb7a33e4c30",
+    "timestamp": "1663786549",
+    "lastTimeUpdated": "1793820684",
+    "version": "1793793927"
+  },
+  "asset": {
+    "id": "3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+    "type": "3d_voyager",
+    "usage": {
+      "text": "",
+      "codes": "",
+      "access": "CC0"
+    },
+    "content": "https://3d-api.si.edu/voyager/3d_package:31d1de41-2c76-46bd-8484-afb32e969431",
+    "resources": [
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-150k.usdz",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (iOS AR model 3D mesh, usdz, scale in m)",
+        "category": "iOS AR model",
+        "filename": "usnm_1171477-150k.usdz",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "usdz",
+            "MODEL_FILE_TYPE": "usdz",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 4078913
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048-gltf_std.zip",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (Low Resolution 3D mesh, gltf, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_1171477-100k-2048-gltf_std.zip",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "gltf",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 5063022
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048-obj_std.zip",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (Low Resolution 3D mesh, obj, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_1171477-100k-2048-obj_std.zip",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "obj",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 5311809
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048_std.glb",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (Low Resolution 3D mesh, glb, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_1171477-100k-2048_std.glb",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "glb",
+            "MODEL_FILE_TYPE": "glb",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 5667744
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-full_resolution-obj_std.zip",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (Full Resolution 3D mesh, obj, scale in m)",
+        "category": "Full Resolution",
+        "filename": "usnm_1171477-full_resolution-obj_std.zip",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "obj",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 487402554
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-100k-2048_std_draco.glb",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (Low Resolution 3D mesh, draco compressed glb, scale in m)",
+        "category": "Low Resolution",
+        "filename": "usnm_1171477-100k-2048_std_draco.glb",
+        "attributes": [
+          {
+            "UNITS": "m",
+            "FILE_TYPE": "draco compressed glb",
+            "MODEL_FILE_TYPE": "draco compressed glb",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 3360544
+          }
+        ]
+      },
+      {
+        "url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/resources/usnm_1171477-print_ready.zip",
+        "name": "Acropora cervicornis",
+        "type": "3D mesh",
+        "title": "Acropora cervicornis (Watertight 3D mesh, stl, scale in mm)",
+        "category": "Watertight",
+        "filename": "usnm_1171477-print_ready.zip",
+        "attributes": [
+          {
+            "UNITS": "mm",
+            "FILE_TYPE": "zip",
+            "MODEL_FILE_TYPE": "stl",
+            "DRACO_COMPRESSED": false,
+            "GLTF_STANDARDIZED": false
+          },
+          {
+            "FILE_SIZE": 25815315
+          }
+        ]
+      }
+    ],
+    "thumbnail": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/scene-image-thumb.jpg",
+    "voyagerId": "3d_package:31d1de41-2c76-46bd-8484-afb32e969431"
+  }
+}

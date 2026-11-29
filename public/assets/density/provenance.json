@@ -1,0 +1,17 @@
+{
+  "source": "GBIF Maps API",
+  "url": "https://techdocs.gbif.org/en/openapi/v2/maps",
+  "date": "2026-11-29",
+  "zoomLevels": [
+    0,
+    1,
+    2
+  ],
+  "taxonKeys": {
+    "plants": 6,
+    "birds": 212,
+    "mammals": 359,
+    "marine": 733
+  },
+  "note": "Marine layer covers Cetacea only. Occurrence records, not population density."
+}

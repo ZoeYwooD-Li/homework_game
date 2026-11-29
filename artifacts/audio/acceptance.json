@@ -1,0 +1,164 @@
+{
+  "errors": [],
+  "global": {
+    "region": "global",
+    "requested": "global",
+    "state": "running",
+    "volume": 0.35,
+    "muted": false,
+    "master": 0.5475516319274902,
+    "active": [
+      {
+        "id": "global-birds",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.0019431040855124593,
+        "ended": false
+      },
+      {
+        "id": "global-stream",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.0013248438481241465,
+        "ended": false
+      }
+    ],
+    "retiring": 0,
+    "buffers": 2
+  },
+  "globalPeak": 0.032289959490299225,
+  "arbitraryPeak": 0.00584806501865387,
+  "localMuted": {
+    "region": "forest",
+    "requested": "forest",
+    "state": "running",
+    "volume": 0.35,
+    "muted": true,
+    "master": 0,
+    "active": [
+      {
+        "id": "forest",
+        "region": "forest",
+        "gain": 0.4050951898097992,
+        "ended": false
+      },
+      {
+        "id": "forest-stream",
+        "region": "forest",
+        "gain": 0.19549867510795593,
+        "ended": false
+      },
+      {
+        "id": "forest-rain",
+        "region": "forest",
+        "gain": 0.07621501386165619,
+        "ended": false
+      }
+    ],
+    "retiring": 2,
+    "buffers": 3
+  },
+  "returnPeak": 0.021085884422063828,
+  "returned": {
+    "region": "global",
+    "requested": "global",
+    "state": "running",
+    "volume": 0.35,
+    "muted": false,
+    "master": 0.3499999940395355,
+    "active": [
+      {
+        "id": "global-birds",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.1645287126302719,
+        "ended": false
+      },
+      {
+        "id": "global-stream",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.11217870563268661,
+        "ended": false
+      }
+    ],
+    "retiring": 5,
+    "buffers": 3
+  },
+  "duringLoad": {
+    "region": "global",
+    "requested": "rainforest",
+    "state": "running",
+    "volume": 0.35,
+    "muted": false,
+    "master": 0.36324718594551086,
+    "active": [
+      {
+        "id": "global-birds",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.06305950880050659,
+        "ended": false
+      },
+      {
+        "id": "global-stream",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.04299509525299072,
+        "ended": false
+      }
+    ],
+    "retiring": 0,
+    "buffers": 3
+  },
+  "failure": {
+    "region": "global",
+    "requested": "global",
+    "state": "running",
+    "volume": 0.35,
+    "muted": false,
+    "master": 0.3502306342124939,
+    "active": [
+      {
+        "id": "global-birds",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.125443235039711,
+        "ended": false
+      },
+      {
+        "id": "global-stream",
+        "region": "global",
+        "spatial": false,
+        "gain": 0.08552948385477066,
+        "ended": false
+      }
+    ],
+    "retiring": 0,
+    "buffers": 3
+  },
+  "crossfade": {
+    "region": "ocean",
+    "requested": "ocean",
+    "state": "running",
+    "volume": 0.35,
+    "muted": false,
+    "master": 0.3499999940395355,
+    "active": [
+      {
+        "id": "ocean",
+        "region": "ocean",
+        "gain": 0,
+        "ended": false
+      },
+      {
+        "id": "whale",
+        "region": "ocean",
+        "gain": 0,
+        "ended": false
+      }
+    ],
+    "retiring": 2,
+    "buffers": 5
+  }
+}
