@@ -60,6 +60,7 @@ export function animateMaterial(
 export class AssetRepository {
   loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   loaded: T.Object3D[] = [];
+  actorSources = new Map<string, Promise<GLTF>>();
   templates = new Map<string, Promise<Template>>();
   disposed = false;
   alphaMasks = new Map<string, Promise<T.Texture>>();
@@ -68,16 +69,22 @@ export class AssetRepository {
     private underwater: boolean,
     private register: (o: T.Object3D) => void,
   ) {}
-  async raw(id: string): Promise<GLTF> {
+  raw(id: string): Promise<GLTF> {
     const spec = assetSpecs[id];
-    if (!spec) throw Error("Unknown asset " + id);
-    const g = await this.loader.loadAsync(spec.url);
-    this.loaded.push(g.scene);
-    if (this.disposed) {
-      disposeObjects([g.scene]);
-      throw Error("Scene disposed");
+    if (!spec) return Promise.reject(Error("Unknown asset " + id));
+    let job = this.actorSources.get(id);
+    if (!job) {
+      job = this.loader.loadAsync(spec.url).then((g) => {
+        this.loaded.push(g.scene);
+        if (this.disposed) {
+          disposeObjects([g.scene]);
+          throw Error("Scene disposed");
+        }
+        return g;
+      });
+      this.actorSources.set(id, job);
     }
-    return g;
+    return job;
   }
   get(id: string, distant = false): Promise<Template> {
     if (distant && !assetSpecs[id]?.distant) return this.get(id, false);
@@ -277,6 +284,7 @@ export class AssetRepository {
       new T.Vector3(-center.x * scale, -center.y * scale, -center.z * scale),
     );
     root.add(model);
+    root.userData.groundOffset = size.y * scale * 0.5;
     let mixer: T.AnimationMixer | undefined;
     if (gltf.animations.length) {
       mixer = new T.AnimationMixer(model);
@@ -285,6 +293,12 @@ export class AssetRepository {
         gltf.animations[0];
       mixer.clipAction(clip).play();
     }
+    root.traverse((o) => {
+      if (o instanceof T.Mesh) {
+        o.castShadow = true;
+        o.receiveShadow = true;
+      }
+    });
     this.register(root);
     return { root, mixer, gltf };
   }
@@ -298,6 +312,7 @@ export class AssetRepository {
     });
     this.alphaMasks.clear();
     this.templates.clear();
+    this.actorSources.clear();
     this.loaded = [];
   }
 }

@@ -174,7 +174,7 @@ export function makeTerrain(
   mesh.receiveShadow = true;
   return mesh;
 }
-export function streamSurface(
+export function streamGeometry(
   region: Region,
   ground: (x: number, z: number) => number,
 ) {
@@ -191,31 +191,5 @@ export function streamSurface(
     p.setY(i, ground(x, z) + 0.06);
   }
   g.computeVertexNormals();
-  const m = new T.MeshPhysicalMaterial({
-    color: region.kind === "rainforest" ? 0x617f6e : 0x94b0ab,
-    metalness: 0.08,
-    roughness: 0.19,
-    transparent: true,
-    opacity: 0.73,
-    clearcoat: 0.8,
-  });
-  return new T.Mesh(g, m);
-}
-export function waterSurface(size: number, height: number) {
-  const g = new T.PlaneGeometry(size, size, 80, 80);
-  g.rotateX(-Math.PI / 2);
-  const m = new T.MeshPhysicalMaterial({
-    color: 0x739fa1,
-    metalness: 0.12,
-    roughness: 0.16,
-    transparent: true,
-    opacity: 0.55,
-    side: T.DoubleSide,
-    clearcoat: 1,
-    envMapIntensity: 1.2,
-  });
-  const mesh = new T.Mesh(g, m);
-  mesh.position.y = height;
-  mesh.receiveShadow = true;
-  return mesh;
+  return g;
 }

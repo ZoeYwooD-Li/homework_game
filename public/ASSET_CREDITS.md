@@ -958,6 +958,46 @@ Original MIT notice preserved verbatim; per-scan source and named author in prov
 
 文件：v2/provenance/dinacon-LICENSE.txt, v2/provenance/dinacon-scans.json
 
+## Wildlife model · Butterfly - Wael Tsar
+
+Wael Tsar; web optimization by paprika3D · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) · [原始来源](https://sketchfab.com/3d-models/butterfly-wael-tsar-97c552b03c3343e783670de61e6d179a)
+
+Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/97c552b03c3343e783670de61e6d179a.glb Attribution: "Butterfly - Wael Tsar" by Wael Tsar (https://sketchfab.com/3d-models/97c552b03c3343e783670de61e6d179a) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.
+
+文件：v2/models/butterfly.glb, v2/provenance/fauna/butterfly-source.json, v2/provenance/fauna/butterfly-mirror.json
+
+## Wildlife model · AA Green frog
+
+TrzaskaKatarzyna; web optimization by paprika3D · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) · [原始来源](https://sketchfab.com/3d-models/aa-green-frog-9c55de70f3c147d183cc9dbbc2798020)
+
+Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/9c55de70f3c147d183cc9dbbc2798020.glb Attribution: "AA Green frog" by TrzaskaKatarzyna (https://sketchfab.com/3d-models/9c55de70f3c147d183cc9dbbc2798020) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.
+
+文件：v2/models/frog.glb, v2/provenance/fauna/frog-source.json, v2/provenance/fauna/frog-mirror.json
+
+## Wildlife model · small bird
+
+Salma.Jahen; web optimization by paprika3D · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) · [原始来源](https://sketchfab.com/3d-models/small-bird-e500235d62c9433691e0fa7c51c5a161)
+
+Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/e500235d62c9433691e0fa7c51c5a161.glb Attribution: "small bird" by Salma.Jahen (https://sketchfab.com/3d-models/e500235d62c9433691e0fa7c51c5a161) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.
+
+文件：v2/models/songbird.glb, v2/provenance/fauna/songbird-source.json, v2/provenance/fauna/songbird-mirror.json
+
+## Wildlife model · 31724rabbit
+
+a855429; web optimization by paprika3D · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) · [原始来源](https://sketchfab.com/3d-models/31724rabbit-f8755595ef1b4774b168b5585acbe9c5)
+
+Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/f8755595ef1b4774b168b5585acbe9c5.glb Attribution: "31724rabbit" by a855429 (https://sketchfab.com/3d-models/f8755595ef1b4774b168b5585acbe9c5) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.
+
+文件：v2/models/rabbit.glb, v2/provenance/fauna/rabbit-source.json, v2/provenance/fauna/rabbit-mirror.json
+
+## Sea Turtle · original swimming animation
+
+Eloi · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [原始来源](https://sketchfab.com/3d-models/sea-turtle-23dcb315dea44f5082b020b04710bd31)
+
+Existing sculpted, textured and rigged model by Eloi. Original 120-frame swimming cycle retained; original PBR source textures reduced to 1k and geometry packed with Meshopt. Mirror source license preserved. Body and swimming model do not imply a local recorded individual.
+
+文件：v2/models/sea-turtle.glb, v2/provenance/fauna/sea-turtle-source.json, v2/provenance/fauna/sea-turtle-license.txt, v2/provenance/fauna/sea-turtle-import.json
+
 ## fir_tree_01 original opacity mask
 
 Rob Tuytel, Rico Cilliers · [CC0-1.0](https://polyhaven.com/license) · [原始来源](https://polyhaven.com/a/fir_tree_01)
@@ -1460,7 +1500,7 @@ A Living Earth maintainers; original source authors credited above · [Metadata;
 
 Attribution/provenance records and source model measurements, not newly generated natural assets.
 
-文件：v2/model-info.json, v2/credits.json, v2/textures/opacity-credits.json, v2/terrain/provenance.json, v2/terrain/TERRAIN_ATTRIBUTION.md
+文件：v2/model-info.json, v2/credits.json, v2/textures/opacity-credits.json, v2/terrain/provenance.json, v2/terrain/TERRAIN_ATTRIBUTION.md, v2/provenance/fauna/manifest.json
 
 ## 在线服务
 

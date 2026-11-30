@@ -16,7 +16,7 @@ npm test
 
 开发服务通常为 **http://localhost:5173/**。`dist/` 是完整生产构建，包含本地模型、PBR 材质、透明遮罩、HDRI、录音、DEM、照片、生命数据与 Cesium Workers。首次点击「进入世界」或与页面交互会解锁音频；地球、Life View、地点选择及任意坐标观察持续播放轻柔的自然声景，精选区域自动切换对应录音。无需注册、任务或主动逐种播放声音。
 
-测试使用系统 `/usr/bin/google-chrome`，可用 `CHROME_PATH` 指定其他 Chrome / Chromium 路径。测试按顺序运行，自动启动隔离端口并清理，截图及原始数据在 `artifacts/v2/`。`npm test` 包含 14 项数据和真实浏览器测试。
+测试使用系统 `/usr/bin/google-chrome`，可用 `CHROME_PATH` 指定其他 Chrome / Chromium 路径。测试按顺序运行，自动启动隔离端口并清理，截图及原始数据在 `artifacts/v2/`。`npm test` 包含 16 项数据和真实浏览器测试。
 
 ## Token 与离线
 
@@ -126,6 +126,8 @@ src/world/WorldRenderer.ts   统一场景、相机、光照、天气、动物、
 src/world/streaming.ts       生态区块、微环境、实例、LOD、碰撞与动态预算
 src/world/assets.ts          glTF / Meshopt、原始遮罩、动画、量化处理
 src/world/biomes.ts          各生态类型的素材、光照和分布配置
+src/world/WaterSystem.ts     深度折射、吸光、Fresnel、倒影及水体资源释放
+src/world/fauna.ts           各生境的小动物模型与数量预算
 src/audio.ts                SoundSource 与真实声音自动混音
 src/api.ts                  GBIF／地名、24h 缓存、本地回退
 public/assets/              原版及新增素材，全部本地管理
@@ -135,6 +137,12 @@ artifacts/v2/               新版真实浏览器截图与验收 JSON
 新增地域在 Region 注册、地形文件及加载器标识中登记；新增生态类型增加对应 BiomeLook，复用同一场景与控制器，不另开网页。局部与全球使用同一 Species 基础类型和真实记录；模型实例系统与观测数据库明确区分。
 
 素材可追溯至 [ASSET_CREDITS.md](ASSET_CREDITS.md) 与 `public/assets/credits.json`，包含逐文件 SHA-256。维护获取脚本在 `scripts/`，包括原始模型、录音、透明遮罩、地形、海岸水深及 GBIF 快照；脚本为可选维护工具，运行游戏不需要重新下载。
+
+## 水体与小动物更新
+
+海岸、湿地与溪流使用场景深度折射、深度吸光、视角相关反射和多尺度波纹；水下向上观察有近似折射窗口。主场景只渲染一次，水体复用颜色和深度；中高画质按预算更新倒影，低画质保留天空反射和折射。水纹做屏幕足迹过滤，降低远处条纹与闪烁。水体为实时光学近似，尚无破碎浪、潮汐或完整水动力模拟。
+
+新增五个逐项核验 CC BY 4.0 的现成模型：蝴蝶、小鸟、兔子、青蛙和海龟。保留原始蝴蝶、兔子和海龟动画；静态小鸟与青蛙落在地面和岸边。不同区域按生境放置，模型按来源缓存、角色骨骼独立，远离后回收并随探索重新布置。这些是代表性视觉动物，不是原址物种鉴定、真实个体位置或种群数量；未给它们添加合成叫声。原作者、许可、原始链接及模型哈希均见版权清单，画面和测试在 `artifacts/water/`。
 
 ## 已知限制
 

@@ -1,0 +1,801 @@
+{
+  "records": [
+    {
+      "id": "butterfly",
+      "mirror": {
+        "uid": "97c552b03c3343e783670de61e6d179a",
+        "name": "Butterfly - Wael Tsar",
+        "description": "A lifelike, segmented butterfly with an elongated, cylindrical dark gray body, six detailed legs, prominent multifaceted eyes, ribbed antennae, and patterned wings: forewings, large and triangular with orange, black, and white spots; hindwings, rounder with similar colors.",
+        "asset_types": [
+          "creature-animal"
+        ],
+        "style": "realistic",
+        "tags": [
+          "butterfly",
+          "insect",
+          "wing"
+        ],
+        "glb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/97c552b03c3343e783670de61e6d179a.glb",
+        "thumb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/thumb/97c552b03c3343e783670de61e6d179a-r3.webp",
+        "view_urls": [
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/97c552b03c3343e783670de61e6d179a-r3/0.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/97c552b03c3343e783670de61e6d179a-r3/1.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/97c552b03c3343e783670de61e6d179a-r3/2.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/97c552b03c3343e783670de61e6d179a-r3/3.webp"
+        ],
+        "mb": 0.057,
+        "tris": 2690,
+        "bbox": [
+          33.34294,
+          37.27049,
+          42.43582
+        ],
+        "tex_max": 512,
+        "animated": true,
+        "rigged": false,
+        "real_height_m": 0.1,
+        "scale_to_real": 0.002683,
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "author": "Wael Tsar",
+        "author_url": "https://sketchfab.com/wael.tsar",
+        "source_url": "https://sketchfab.com/3d-models/97c552b03c3343e783670de61e6d179a",
+        "attribution": "\"Butterfly - Wael Tsar\" by Wael Tsar (https://sketchfab.com/3d-models/97c552b03c3343e783670de61e6d179a) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+        "creator": "Wael Tsar"
+      },
+      "source": {
+        "animationCount": 1,
+        "categories": [
+          {
+            "uid": "ed9e048550b2478eb1ab2faaba192832",
+            "name": "Animals & Pets",
+            "slug": "animals-pets",
+            "uri": "https://api.sketchfab.com/v3/categories/ed9e048550b2478eb1ab2faaba192832",
+            "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/926733e187aa5a479aedd2581bffb3ea-v2.svg",
+            "thumbnails": [
+              {
+                "width": "512",
+                "height": "288",
+                "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/512x288.png"
+              },
+              {
+                "width": "800",
+                "height": "450",
+                "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/800x450.png"
+              }
+            ]
+          },
+          {
+            "uid": "e56c5de1e9344241909de76c5886f551",
+            "name": "Art & Abstract",
+            "slug": "art-abstract",
+            "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+            "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+            "thumbnails": [
+              {
+                "width": "512",
+                "height": "288",
+                "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+              },
+              {
+                "width": "800",
+                "height": "450",
+                "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+              }
+            ]
+          }
+        ],
+        "commentCount": 1,
+        "createdAt": "2021-04-28T13:36:31.478069",
+        "embedUrl": "https://sketchfab.com/models/97c552b03c3343e783670de61e6d179a/embed",
+        "faceCount": 2768,
+        "isAgeRestricted": false,
+        "license": {
+          "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+          "label": "CC Attribution",
+          "fullName": "Creative Commons Attribution",
+          "requirements": "Author must be credited. Commercial use is allowed.",
+          "url": "http://creativecommons.org/licenses/by/4.0/",
+          "slug": "by"
+        },
+        "likeCount": 107,
+        "name": "Butterfly - Wael Tsar",
+        "publishedAt": "2021-04-28T13:54:20.587682",
+        "soundCount": 0,
+        "staffpickedAt": null,
+        "tags": [
+          {
+            "name": "flower",
+            "slug": "flower",
+            "uri": "https://api.sketchfab.com/v3/tags/flower"
+          },
+          {
+            "name": "butterfly",
+            "slug": "butterfly",
+            "uri": "https://api.sketchfab.com/v3/tags/butterfly"
+          },
+          {
+            "name": "downloadable",
+            "slug": "downloadable",
+            "uri": "https://api.sketchfab.com/v3/tags/downloadable"
+          },
+          {
+            "name": "download_model",
+            "slug": "download_model",
+            "uri": "https://api.sketchfab.com/v3/tags/download_model"
+          },
+          {
+            "name": "fly",
+            "slug": "fly",
+            "uri": "https://api.sketchfab.com/v3/tags/fly"
+          },
+          {
+            "name": "animation",
+            "slug": "animation",
+            "uri": "https://api.sketchfab.com/v3/tags/animation"
+          },
+          {
+            "name": "free",
+            "slug": "free",
+            "uri": "https://api.sketchfab.com/v3/tags/free"
+          },
+          {
+            "name": "wael",
+            "slug": "wael",
+            "uri": "https://api.sketchfab.com/v3/tags/wael"
+          },
+          {
+            "name": "pappillon",
+            "slug": "pappillon",
+            "uri": "https://api.sketchfab.com/v3/tags/pappillon"
+          }
+        ],
+        "thumbnails": {
+          "images": [
+            {
+              "uid": "9642f3fc64a647b89a1fa2942be5f5bd",
+              "width": 64,
+              "height": 36,
+              "size": 632,
+              "url": "https://media.sketchfab.com/models/97c552b03c3343e783670de61e6d179a/thumbnails/8e7059dc2bb84aa59a034a95115b9dcb/ad8dd341e0e8448b99b9667bbdc44b30.jpeg"
+            },
+            {
+              "uid": "85674d6c82ac40448bba7f65dc6eb2f6",
+              "width": 256,
+              "height": 144,
+              "size": 3162,
+              "url": "https://media.sketchfab.com/models/97c552b03c3343e783670de61e6d179a/thumbnails/8e7059dc2bb84aa59a034a95115b9dcb/83f87e310c9f49749f1a92ea33d143bb.jpeg"
+            },
+            {
+              "uid": "c83c4f27f4ed4b998cfc5cdf95831b0b",
+              "width": 720,
+              "height": 405,
+              "size": 15881,
+              "url": "https://media.sketchfab.com/models/97c552b03c3343e783670de61e6d179a/thumbnails/8e7059dc2bb84aa59a034a95115b9dcb/96b9dd66e32f4334b3a3612063a44f73.jpeg"
+            },
+            {
+              "uid": "c5a747b8745a47d39a5d8ba01c269b7d",
+              "width": 1024,
+              "height": 576,
+              "size": 26722,
+              "url": "https://media.sketchfab.com/models/97c552b03c3343e783670de61e6d179a/thumbnails/8e7059dc2bb84aa59a034a95115b9dcb/3f9ebf406a784a9a8bfb5400359cb5fa.jpeg"
+            },
+            {
+              "uid": "3460e619a0e843e9932fb999aa36aa64",
+              "width": 1920,
+              "height": 1080,
+              "size": 73181,
+              "url": "https://media.sketchfab.com/models/97c552b03c3343e783670de61e6d179a/thumbnails/8e7059dc2bb84aa59a034a95115b9dcb/e3db67e01b9c4e02a56c5578cce587fb.jpeg"
+            }
+          ]
+        },
+        "uid": "97c552b03c3343e783670de61e6d179a",
+        "uri": "https://api.sketchfab.com/v3/models/97c552b03c3343e783670de61e6d179a",
+        "user": {
+          "uid": "34e7a60faec040e6944f6096f7b14800",
+          "username": "wael.tsar",
+          "displayName": "Wael Tsar",
+          "account": "basic",
+          "profileUrl": "https://sketchfab.com/wael.tsar",
+          "avatar": {
+            "uid": "7edfb0ebed65467cbf42d9a3111ac483",
+            "uri": "https://api.sketchfab.com/v3/avatars/7edfb0ebed65467cbf42d9a3111ac483",
+            "images": [
+              {
+                "width": 100,
+                "height": 100,
+                "size": 10384,
+                "url": "https://media.sketchfab.com/avatars/7edfb0ebed65467cbf42d9a3111ac483/c18692f90fd0485fa29510d5acd11e20.png"
+              },
+              {
+                "width": 90,
+                "height": 90,
+                "size": 8599,
+                "url": "https://media.sketchfab.com/avatars/7edfb0ebed65467cbf42d9a3111ac483/0f39964d1e4a45c59d719844b9a0ff2d.png"
+              },
+              {
+                "width": 48,
+                "height": 48,
+                "size": 3051,
+                "url": "https://media.sketchfab.com/avatars/7edfb0ebed65467cbf42d9a3111ac483/6823831af3044e5fb4a8aa7fc752edd7.png"
+              },
+              {
+                "width": 32,
+                "height": 32,
+                "size": 1530,
+                "url": "https://media.sketchfab.com/avatars/7edfb0ebed65467cbf42d9a3111ac483/8ea34e39b00145a1a47f6757cd16f151.png"
+              }
+            ]
+          },
+          "uri": "https://api.sketchfab.com/v3/users/34e7a60faec040e6944f6096f7b14800"
+        },
+        "vertexCount": 1390,
+        "viewCount": 13293,
+        "viewerUrl": "https://sketchfab.com/3d-models/butterfly-wael-tsar-97c552b03c3343e783670de61e6d179a",
+        "isDownloadable": true,
+        "isProtected": false,
+        "description": "Butterfly Desined by [**Wael Tsar**](https://www.instagram.com/wael.tsar/)",
+        "price": null,
+        "downloadCount": 2584,
+        "editorUrl": "https://sketchfab.com/models/97c552b03c3343e783670de61e6d179a/edit",
+        "status": {
+          "warning": {},
+          "processing": "SUCCEEDED"
+        },
+        "source": "website",
+        "hasCommentsDisabled": false,
+        "updatedAt": "2022-07-21T08:44:17.995239",
+        "pbrType": null,
+        "textureCount": 1,
+        "materialCount": 1
+      },
+      "file": "assets/v2/models/butterfly.glb",
+      "sha256": "c585d14b44b8a79921a5703ded4eaaf8132bb292521f28d962f3194d2bec18e4"
+    },
+    {
+      "id": "frog",
+      "mirror": {
+        "uid": "9c55de70f3c147d183cc9dbbc2798020",
+        "name": "AA Green frog",
+        "description": "A plump, rounded frog in a crouching position with a wedge-shaped head, large dark eyes, smooth yellowish-green skin with olive markings, long webbed toes, and a lighter underbelly.",
+        "asset_types": [
+          "creature-animal"
+        ],
+        "style": "realistic",
+        "tags": [
+          "frog",
+          "amphibian",
+          "animal"
+        ],
+        "glb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/9c55de70f3c147d183cc9dbbc2798020.glb",
+        "thumb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/thumb/9c55de70f3c147d183cc9dbbc2798020-r3.webp",
+        "view_urls": [
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/9c55de70f3c147d183cc9dbbc2798020-r3/0.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/9c55de70f3c147d183cc9dbbc2798020-r3/1.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/9c55de70f3c147d183cc9dbbc2798020-r3/2.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/9c55de70f3c147d183cc9dbbc2798020-r3/3.webp"
+        ],
+        "mb": 0.263,
+        "tris": 2512,
+        "bbox": [
+          887.12865,
+          711.40652,
+          941.34688
+        ],
+        "tex_max": 1024,
+        "animated": false,
+        "rigged": false,
+        "real_height_m": 0.1,
+        "scale_to_real": 0.000141,
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "author": "TrzaskaKatarzyna",
+        "author_url": "https://sketchfab.com/TrzaskaKatarzyna",
+        "source_url": "https://sketchfab.com/3d-models/9c55de70f3c147d183cc9dbbc2798020",
+        "attribution": "\"AA Green frog\" by TrzaskaKatarzyna (https://sketchfab.com/3d-models/9c55de70f3c147d183cc9dbbc2798020) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+        "creator": "TrzaskaKatarzyna"
+      },
+      "source": {
+        "animationCount": 0,
+        "categories": [],
+        "commentCount": 0,
+        "createdAt": "2021-05-05T19:35:13.016383",
+        "embedUrl": "https://sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/embed",
+        "faceCount": 2516,
+        "isAgeRestricted": false,
+        "license": {
+          "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+          "label": "CC Attribution",
+          "fullName": "Creative Commons Attribution",
+          "requirements": "Author must be credited. Commercial use is allowed.",
+          "url": "http://creativecommons.org/licenses/by/4.0/",
+          "slug": "by"
+        },
+        "likeCount": 47,
+        "name": "AA Green frog",
+        "publishedAt": "2021-05-05T20:00:51.307195",
+        "soundCount": 0,
+        "staffpickedAt": null,
+        "tags": [],
+        "thumbnails": {
+          "images": [
+            {
+              "uid": "873aa7fd014c4bf8b8918501622047b5",
+              "width": 64,
+              "height": 36,
+              "size": 1085,
+              "url": "https://media.sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/thumbnails/6c2d0ead91f84574a9871c960aea559e/a37757598e594297ae0207522786b319.jpeg"
+            },
+            {
+              "uid": "e0481947d71f4c79be221c6b7f75f8a2",
+              "width": 256,
+              "height": 144,
+              "size": 4327,
+              "url": "https://media.sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/thumbnails/6c2d0ead91f84574a9871c960aea559e/f2e5dfda009a4983b856d362bfbb0e02.jpeg"
+            },
+            {
+              "uid": "af8cd76fdd464b8ba3a6bd22f6672536",
+              "width": 720,
+              "height": 405,
+              "size": 20664,
+              "url": "https://media.sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/thumbnails/6c2d0ead91f84574a9871c960aea559e/2dce54dd53f847f8a75925a7bebf3d71.jpeg"
+            },
+            {
+              "uid": "537c8513fa4941c38f1c715befd31304",
+              "width": 1024,
+              "height": 576,
+              "size": 36315,
+              "url": "https://media.sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/thumbnails/6c2d0ead91f84574a9871c960aea559e/7e0b65c595924d05b36ed2d166075333.jpeg"
+            },
+            {
+              "uid": "b7b7012be86d46398bf849461214cf86",
+              "width": 1920,
+              "height": 1080,
+              "size": 132118,
+              "url": "https://media.sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/thumbnails/6c2d0ead91f84574a9871c960aea559e/534858a49d394421b9f4d75f1560b00d.jpeg"
+            }
+          ]
+        },
+        "uid": "9c55de70f3c147d183cc9dbbc2798020",
+        "uri": "https://api.sketchfab.com/v3/models/9c55de70f3c147d183cc9dbbc2798020",
+        "user": {
+          "uid": "a91a1d62273a4c938f5183c087131df4",
+          "username": "TrzaskaKatarzyna",
+          "displayName": "TrzaskaKatarzyna",
+          "account": "basic",
+          "profileUrl": "https://sketchfab.com/TrzaskaKatarzyna",
+          "avatar": {
+            "uid": "0d913a08d4614798839ec504c1df6045",
+            "uri": "https://api.sketchfab.com/v3/avatars/0d913a08d4614798839ec504c1df6045",
+            "images": [
+              {
+                "width": 100,
+                "height": 100,
+                "size": 3226,
+                "url": "https://media.sketchfab.com/avatars/0d913a08d4614798839ec504c1df6045/4789480ba76744749dc703124cd4b546.jpeg"
+              },
+              {
+                "width": 90,
+                "height": 90,
+                "size": 2828,
+                "url": "https://media.sketchfab.com/avatars/0d913a08d4614798839ec504c1df6045/b7a0b009870c45cf9c77777ec34d9c7d.jpeg"
+              },
+              {
+                "width": 48,
+                "height": 48,
+                "size": 1113,
+                "url": "https://media.sketchfab.com/avatars/0d913a08d4614798839ec504c1df6045/2efa835fc1d4436582ba6a0d0d63d797.jpeg"
+              },
+              {
+                "width": 32,
+                "height": 32,
+                "size": 734,
+                "url": "https://media.sketchfab.com/avatars/0d913a08d4614798839ec504c1df6045/ce0408df3c224a378b27de9b32c15c25.jpeg"
+              }
+            ]
+          },
+          "uri": "https://api.sketchfab.com/v3/users/a91a1d62273a4c938f5183c087131df4"
+        },
+        "vertexCount": 1260,
+        "viewCount": 1392,
+        "viewerUrl": "https://sketchfab.com/3d-models/aa-green-frog-9c55de70f3c147d183cc9dbbc2798020",
+        "isDownloadable": true,
+        "isProtected": false,
+        "description": "",
+        "price": null,
+        "downloadCount": 456,
+        "editorUrl": "https://sketchfab.com/models/9c55de70f3c147d183cc9dbbc2798020/edit",
+        "status": {
+          "warning": {},
+          "processing": "SUCCEEDED"
+        },
+        "source": "website",
+        "hasCommentsDisabled": false,
+        "updatedAt": "2023-01-06T13:51:06.426263",
+        "pbrType": null,
+        "textureCount": 3,
+        "materialCount": 1
+      },
+      "file": "assets/v2/models/frog.glb",
+      "sha256": "b4837f0f37d641e21a01b75afbd346cfde448b116e6c443d4e36ea423c1f0c56"
+    },
+    {
+      "id": "songbird",
+      "mirror": {
+        "uid": "e500235d62c9433691e0fa7c51c5a161",
+        "name": "small bird",
+        "description": "Small bird with round head and streamlined body, light brown upper parts, white belly, orange throat patch, short slender beak, dark eyes with orange-yellow ring, folded wings, short squared tail, and detailed feather texturing.",
+        "asset_types": [
+          "creature-animal"
+        ],
+        "style": "realistic",
+        "tags": [
+          "bird",
+          "songbird",
+          "animal"
+        ],
+        "glb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/e500235d62c9433691e0fa7c51c5a161.glb",
+        "thumb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/thumb/e500235d62c9433691e0fa7c51c5a161-r3.webp",
+        "view_urls": [
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/e500235d62c9433691e0fa7c51c5a161-r3/0.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/e500235d62c9433691e0fa7c51c5a161-r3/1.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/e500235d62c9433691e0fa7c51c5a161-r3/2.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/e500235d62c9433691e0fa7c51c5a161-r3/3.webp"
+        ],
+        "mb": 0.165,
+        "tris": 13998,
+        "bbox": [
+          0.07061,
+          0.09008,
+          0.10316
+        ],
+        "tex_max": 1024,
+        "animated": false,
+        "rigged": false,
+        "real_height_m": 0.15,
+        "scale_to_real": 1.665187,
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "author": "Salma.Jahen",
+        "author_url": "https://sketchfab.com/Salma.Jahen",
+        "source_url": "https://sketchfab.com/3d-models/e500235d62c9433691e0fa7c51c5a161",
+        "attribution": "\"small bird\" by Salma.Jahen (https://sketchfab.com/3d-models/e500235d62c9433691e0fa7c51c5a161) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+        "creator": "Salma.Jahen"
+      },
+      "source": {
+        "animationCount": 0,
+        "categories": [
+          {
+            "uid": "ed9e048550b2478eb1ab2faaba192832",
+            "name": "Animals & Pets",
+            "slug": "animals-pets",
+            "uri": "https://api.sketchfab.com/v3/categories/ed9e048550b2478eb1ab2faaba192832",
+            "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/926733e187aa5a479aedd2581bffb3ea-v2.svg",
+            "thumbnails": [
+              {
+                "width": "512",
+                "height": "288",
+                "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/512x288.png"
+              },
+              {
+                "width": "800",
+                "height": "450",
+                "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/800x450.png"
+              }
+            ]
+          }
+        ],
+        "commentCount": 0,
+        "createdAt": "2022-01-24T21:20:46.835143",
+        "embedUrl": "https://sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/embed",
+        "faceCount": 78070,
+        "isAgeRestricted": false,
+        "license": {
+          "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+          "label": "CC Attribution",
+          "fullName": "Creative Commons Attribution",
+          "requirements": "Author must be credited. Commercial use is allowed.",
+          "url": "http://creativecommons.org/licenses/by/4.0/",
+          "slug": "by"
+        },
+        "likeCount": 1,
+        "name": "small bird",
+        "publishedAt": "2022-01-24T21:37:52.389300",
+        "soundCount": 0,
+        "staffpickedAt": null,
+        "tags": [
+          {
+            "name": "bird",
+            "slug": "bird",
+            "uri": "https://api.sketchfab.com/v3/tags/bird"
+          },
+          {
+            "name": "birds",
+            "slug": "birds",
+            "uri": "https://api.sketchfab.com/v3/tags/birds"
+          },
+          {
+            "name": "small",
+            "slug": "small",
+            "uri": "https://api.sketchfab.com/v3/tags/small"
+          },
+          {
+            "name": "animal",
+            "slug": "animal",
+            "uri": "https://api.sketchfab.com/v3/tags/animal"
+          }
+        ],
+        "thumbnails": {
+          "images": [
+            {
+              "uid": "5b3809effa75410591aa7fe738b3f19e",
+              "width": 64,
+              "height": 36,
+              "size": 883,
+              "url": "https://media.sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/thumbnails/b60396f7fb764718b2ce676406ef9b98/59790975f5ad465399dc47760234ee69.jpeg"
+            },
+            {
+              "uid": "a1cb79575e9c4a08aac0942a664eedc0",
+              "width": 256,
+              "height": 144,
+              "size": 2514,
+              "url": "https://media.sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/thumbnails/b60396f7fb764718b2ce676406ef9b98/44b73bbb27774dabbcb7618de8ef8eb0.jpeg"
+            },
+            {
+              "uid": "edc522f8c1604236ad04a04feadeaaf5",
+              "width": 720,
+              "height": 405,
+              "size": 10750,
+              "url": "https://media.sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/thumbnails/b60396f7fb764718b2ce676406ef9b98/b5a4ca81e83f471d9a500d4c63179cdd.jpeg"
+            },
+            {
+              "uid": "c5c1cc4aa63d44ff961d20f07c83375c",
+              "width": 1024,
+              "height": 576,
+              "size": 18902,
+              "url": "https://media.sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/thumbnails/b60396f7fb764718b2ce676406ef9b98/3a0ff71ad4ba40f5a25604d546ff407b.jpeg"
+            },
+            {
+              "uid": "31e61a74aea247d5b7e3ef5848cfcfb9",
+              "width": 1920,
+              "height": 1080,
+              "size": 56592,
+              "url": "https://media.sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/thumbnails/b60396f7fb764718b2ce676406ef9b98/f13ef56455a6410782fec489e704f351.jpeg"
+            }
+          ]
+        },
+        "uid": "e500235d62c9433691e0fa7c51c5a161",
+        "uri": "https://api.sketchfab.com/v3/models/e500235d62c9433691e0fa7c51c5a161",
+        "user": {
+          "uid": "f4f4cd6c6df44d52a5156769a32518cf",
+          "username": "Salma.Jahen",
+          "displayName": "Salma.Jahen",
+          "account": "basic",
+          "profileUrl": "https://sketchfab.com/Salma.Jahen",
+          "avatar": {
+            "uid": "ea0a21f83d16466ca81cf76a5ec6ab87",
+            "uri": "https://api.sketchfab.com/v3/avatars/ea0a21f83d16466ca81cf76a5ec6ab87",
+            "images": [
+              {
+                "width": 100,
+                "height": 100,
+                "size": 3064,
+                "url": "https://media.sketchfab.com/avatars/ea0a21f83d16466ca81cf76a5ec6ab87/c9938e87c9424d93a194d1d476756324.jpeg"
+              },
+              {
+                "width": 90,
+                "height": 90,
+                "size": 2619,
+                "url": "https://media.sketchfab.com/avatars/ea0a21f83d16466ca81cf76a5ec6ab87/dcea4c9dcc5448fab651d35f38c8089b.jpeg"
+              },
+              {
+                "width": 48,
+                "height": 48,
+                "size": 1103,
+                "url": "https://media.sketchfab.com/avatars/ea0a21f83d16466ca81cf76a5ec6ab87/61072c63847d4ac699f6211f4027146f.jpeg"
+              },
+              {
+                "width": 32,
+                "height": 32,
+                "size": 688,
+                "url": "https://media.sketchfab.com/avatars/ea0a21f83d16466ca81cf76a5ec6ab87/05a9e0d6232b42098d68940a2bf97f2a.jpeg"
+              }
+            ]
+          },
+          "uri": "https://api.sketchfab.com/v3/users/f4f4cd6c6df44d52a5156769a32518cf"
+        },
+        "vertexCount": 39045,
+        "viewCount": 171,
+        "viewerUrl": "https://sketchfab.com/3d-models/small-bird-e500235d62c9433691e0fa7c51c5a161",
+        "isDownloadable": true,
+        "isProtected": false,
+        "description": "",
+        "price": null,
+        "downloadCount": 58,
+        "editorUrl": "https://sketchfab.com/models/e500235d62c9433691e0fa7c51c5a161/edit",
+        "status": {
+          "warning": {},
+          "processing": "SUCCEEDED"
+        },
+        "source": "website",
+        "hasCommentsDisabled": false,
+        "updatedAt": "2022-06-14T16:56:21.010927",
+        "pbrType": null,
+        "textureCount": 3,
+        "materialCount": 2
+      },
+      "file": "assets/v2/models/songbird.glb",
+      "sha256": "7b87ea5d636352dc6ff6a033618aa668ee31f9d610c3a14a7e848402fa89f692"
+    },
+    {
+      "id": "rabbit",
+      "mirror": {
+        "uid": "f8755595ef1b4774b168b5585acbe9c5",
+        "name": "31724rabbit",
+        "description": "A realistic 3D rabbit model with a rounded body, short legs, long ears, and a small, slightly pointed nose. Overall white and light gray fur texture, large dark eyes, light pinkish nose, and pinkish inner ears.",
+        "asset_types": [
+          "creature-animal"
+        ],
+        "style": "realistic",
+        "tags": [
+          "rabbit",
+          "bunny",
+          "hare",
+          "animal",
+          "pet"
+        ],
+        "glb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/f8755595ef1b4774b168b5585acbe9c5.glb",
+        "thumb_url": "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/thumb/f8755595ef1b4774b168b5585acbe9c5.webp",
+        "view_urls": [
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/f8755595ef1b4774b168b5585acbe9c5/0.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/f8755595ef1b4774b168b5585acbe9c5/1.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/f8755595ef1b4774b168b5585acbe9c5/2.webp",
+          "https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/view/f8755595ef1b4774b168b5585acbe9c5/3.webp"
+        ],
+        "mb": 0.994,
+        "tris": 21736,
+        "bbox": [
+          7.70859,
+          7.92775,
+          3.38881
+        ],
+        "tex_max": 512,
+        "animated": true,
+        "rigged": false,
+        "real_height_m": 0.3,
+        "scale_to_real": 0.037842,
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "author": "a855429",
+        "author_url": "https://sketchfab.com/a855429",
+        "source_url": "https://sketchfab.com/3d-models/f8755595ef1b4774b168b5585acbe9c5",
+        "attribution": "\"31724rabbit\" by a855429 (https://sketchfab.com/3d-models/f8755595ef1b4774b168b5585acbe9c5) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+        "creator": "a855429"
+      },
+      "source": {
+        "animationCount": 1,
+        "categories": [],
+        "commentCount": 0,
+        "createdAt": "2021-06-25T03:37:49.049221",
+        "embedUrl": "https://sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/embed",
+        "faceCount": 25664,
+        "isAgeRestricted": false,
+        "license": {
+          "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+          "label": "CC Attribution",
+          "fullName": "Creative Commons Attribution",
+          "requirements": "Author must be credited. Commercial use is allowed.",
+          "url": "http://creativecommons.org/licenses/by/4.0/",
+          "slug": "by"
+        },
+        "likeCount": 0,
+        "name": "31724rabbit",
+        "publishedAt": "2021-06-25T03:40:56.808667",
+        "soundCount": 0,
+        "staffpickedAt": null,
+        "tags": [],
+        "thumbnails": {
+          "images": [
+            {
+              "uid": "e8be8d67f20a4b969d169d9e21a87851",
+              "width": 64,
+              "height": 36,
+              "size": 913,
+              "url": "https://media.sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/thumbnails/0766f9c8f26945069bec7025ad379f42/4e8795c58f034cd68cb364745ddbfff2.jpeg"
+            },
+            {
+              "uid": "885c4258b8ff4e14aea7603c423b28ca",
+              "width": 256,
+              "height": 144,
+              "size": 2971,
+              "url": "https://media.sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/thumbnails/0766f9c8f26945069bec7025ad379f42/2cbeab1217d940108b751f893d1e0de3.jpeg"
+            },
+            {
+              "uid": "6988a27405b340dda9ce66950a3674df",
+              "width": 720,
+              "height": 405,
+              "size": 14388,
+              "url": "https://media.sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/thumbnails/0766f9c8f26945069bec7025ad379f42/5b23820c75744e66a32453d91c833f1d.jpeg"
+            },
+            {
+              "uid": "4a7d6c5d01a04df8ac6cd2ca121a17ec",
+              "width": 1024,
+              "height": 576,
+              "size": 25446,
+              "url": "https://media.sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/thumbnails/0766f9c8f26945069bec7025ad379f42/b1d2892f29ec4917a8fee29cd54fc20e.jpeg"
+            },
+            {
+              "uid": "1c3374e889b74285af10b1f0209a50f0",
+              "width": 1920,
+              "height": 1080,
+              "size": 76749,
+              "url": "https://media.sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/thumbnails/0766f9c8f26945069bec7025ad379f42/b7b6cf4f886e4b4486eb115156d25b2a.jpeg"
+            }
+          ]
+        },
+        "uid": "f8755595ef1b4774b168b5585acbe9c5",
+        "uri": "https://api.sketchfab.com/v3/models/f8755595ef1b4774b168b5585acbe9c5",
+        "user": {
+          "uid": "50fcbc3279b54893b69067d95dfd0c10",
+          "username": "a855429",
+          "displayName": "a855429",
+          "account": "basic",
+          "profileUrl": "https://sketchfab.com/a855429",
+          "avatar": {
+            "uid": "3ef1bd11d3eb4b57a0b353e8f2e5fc3e",
+            "uri": "https://api.sketchfab.com/v3/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e",
+            "images": [
+              {
+                "width": 32,
+                "height": 32,
+                "size": 680,
+                "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/116042a0854e40538adab302b593683d.jpeg"
+              },
+              {
+                "width": 48,
+                "height": 48,
+                "size": 1253,
+                "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/efea16be51d04eb7a00cb9ea0b43b87f.jpeg"
+              },
+              {
+                "width": 90,
+                "height": 90,
+                "size": 2797,
+                "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/ac9b469ccec74caf923a81fb2f0be3ed.jpeg"
+              },
+              {
+                "width": 100,
+                "height": 100,
+                "size": 3215,
+                "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/a075e1d43d2f446c949b5967b470c757.jpeg"
+              }
+            ]
+          },
+          "uri": "https://api.sketchfab.com/v3/users/50fcbc3279b54893b69067d95dfd0c10"
+        },
+        "vertexCount": 13212,
+        "viewCount": 61,
+        "viewerUrl": "https://sketchfab.com/3d-models/31724rabbit-f8755595ef1b4774b168b5585acbe9c5",
+        "isDownloadable": true,
+        "isProtected": false,
+        "description": "",
+        "price": null,
+        "downloadCount": 12,
+        "editorUrl": "https://sketchfab.com/models/f8755595ef1b4774b168b5585acbe9c5/edit",
+        "status": {
+          "warning": {},
+          "processing": "SUCCEEDED"
+        },
+        "source": "website",
+        "hasCommentsDisabled": false,
+        "updatedAt": "2022-04-05T14:42:51.168377",
+        "pbrType": null,
+        "textureCount": 1,
+        "materialCount": 1
+      },
+      "file": "assets/v2/models/rabbit.glb",
+      "sha256": "5a02fe79ec402303e08cb10f61fa68cfeea40328ad9becf0bb04baf889cc3632"
+    }
+  ],
+  "notes": "Publisher CC BY 4.0 verified individually through Sketchfab API. Existing artist-made meshes, source animation and textures retained; optimized mirror credited. No AI natural asset generation. Models are representative visual animals, not recorded individuals or population counts."
+}

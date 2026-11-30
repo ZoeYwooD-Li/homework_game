@@ -1,0 +1,127 @@
+
+> a-living-earth@2.0.0 test
+> node --test --test-concurrency=1 tests/*.test.mjs
+
+TAP version 13
+# Subtest: continuous natural audio on Earth, Life, arbitrary coordinates, local scene and return; mute persists
+ok 1 - continuous natural audio on Earth, Life, arbitrary coordinates, local scene and return; mute persists
+  ---
+  duration_ms: 18901.156571
+  type: 'test'
+  ...
+# Subtest: first Life interaction starts sound; slow/failed loading retains bed; cancelled transition cannot replace it
+ok 2 - first Life interaction starts sound; slow/failed loading retains bed; cancelled transition cannot replace it
+  ---
+  duration_ms: 9199.834464
+  type: 'test'
+  ...
+# Subtest: snapshot contains licensed real occurrence coordinates and separate species IDs
+ok 3 - snapshot contains licensed real occurrence coordinates and separate species IDs
+  ---
+  duration_ms: 48.535763
+  type: 'test'
+  ...
+# Subtest: multi-category and continent filters return matching observations without duplication
+ok 4 - multi-category and continent filters return matching observations without duplication
+  ---
+  duration_ms: 4.322511
+  type: 'test'
+  ...
+# Subtest: every aggregate preserves actual coordinates, occurrence totals and species identities
+ok 5 - every aggregate preserves actual coordinates, occurrence totals and species identities
+  ---
+  duration_ms: 6.27499
+  type: 'test'
+  ...
+# Subtest: per-species distribution request uses bundled observations when API is unavailable
+ok 6 - per-species distribution request uses bundled observations when API is unavailable
+  ---
+  duration_ms: 0.946333
+  type: 'test'
+  ...
+# Subtest: all eight destinations fit together in Earth/Life views on desktop and mobile
+ok 7 - all eight destinations fit together in Earth/Life views on desktop and mobile
+  ---
+  duration_ms: 1021.030943
+  type: 'test'
+  ...
+# Verified habitat forest 林间小径
+# Verified habitat forest 蕨类谷地
+# Verified habitat forest 老林与倒木
+# Verified habitat forest 苔岩溪岸
+# Verified habitat forest 林间草甸
+# Verified habitat forest 针阔混交林
+# Verified habitat ocean 礁缘
+# Verified habitat ocean 珊瑚花园
+# Verified habitat ocean 礁岩通道
+# Verified habitat ocean 开阔沙地
+# Verified habitat ocean 海绵与软珊瑚
+# Verified habitat ocean 外海水域
+# Verified habitat ocean 外礁坡地
+# Subtest: forest and ocean have reachable distinct habitat stops, streamed assets and continuing sound
+ok 8 - forest and ocean have reachable distinct habitat stops, streamed assets and continuing sound
+  ---
+  duration_ms: 36233.092631
+  type: 'test'
+  ...
+# Subtest: Life View: actual coordinates, multi filters, cluster picking, species distribution and location selection
+ok 9 - Life View: actual coordinates, multi filters, cluster picking, species distribution and location selection
+  ---
+  duration_ms: 17151.098819
+  type: 'test'
+  ...
+# Subtest: eight distinct regions, streaming past the old edge, real audio and cleanup
+ok 10 - eight distinct regions, streaming past the old edge, real audio and cleanup
+  ---
+  duration_ms: 86028.266692
+  type: 'test'
+  ...
+# Subtest: time/weather controls change real recording mixes and work offline in Life View
+ok 11 - time/weather controls change real recording mixes and work offline in Life View
+  ---
+  duration_ms: 10207.977837
+  type: 'test'
+  ...
+# Subtest: new fauna assets retain publisher attribution, download permission and exact credited bytes
+ok 12 - new fauna assets retain publisher attribution, download permission and exact credited bytes
+  ---
+  duration_ms: 289.497441
+  type: 'test'
+  ...
+# Verified water and wildlife coast
+# Verified water and wildlife forest
+# Verified water and wildlife ocean
+# Verified water and wildlife wetland
+# Subtest: real water reflection/refraction, resolution and quality fallback; wildlife appears in suitable scenes and all targets are disposed
+ok 13 - real water reflection/refraction, resolution and quality fallback; wildlife appears in suitable scenes and all targets are disposed
+  ---
+  duration_ms: 37227.617909
+  type: 'test'
+  ...
+# Subtest: 1080p: globe → forest → cycling → ocean → spatial recordings → globe
+ok 14 - 1080p: globe → forest → cycling → ocean → spatial recordings → globe
+  ---
+  duration_ms: 45890.096483
+  type: 'test'
+  ...
+# Subtest: offline: local Earth, density snapshot, observations, photos and forest audio
+ok 15 - offline: local Earth, density snapshot, observations, photos and forest audio
+  ---
+  duration_ms: 12193.624494
+  type: 'test'
+  ...
+# Subtest: without an ion token: browser still starts and no ion API is requested
+ok 16 - without an ion token: browser still starts and no ion API is requested
+  ---
+  duration_ms: 2765.739191
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 278475.06407

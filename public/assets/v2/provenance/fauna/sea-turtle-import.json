@@ -1,0 +1,8 @@
+{
+  "source": "https://sketchfab.com/3d-models/sea-turtle-23dcb315dea44f5082b020b04710bd31",
+  "mirror": "https://raw.githubusercontent.com/Emwi-zzz/3dEngine/main/models/fish/sea_turtle/",
+  "author": "Eloi",
+  "license": "CC-BY-4.0",
+  "modifications": "Existing textured and rigged sea turtle; original swimming animation retained. Meshopt compression and original PBR textures resized to 1k. No AI geometry or texture generation.",
+  "sourceGltfSha256": "459904b36c9177875c21ab31f1851641ab92a4e70110c18c5212cc80f8029f55"
+}

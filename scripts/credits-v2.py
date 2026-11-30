@@ -41,6 +41,13 @@ dinacon=json.load(open(root/'v2/provenance/dinacon-scans.json'))
 for r in dinacon['records']:
  add('Dinacon 2025 underwater scan · '+r['title'],r['author']+'; repository copyright Kyle Chisholm',r['source'],'MIT',r['paths'],r['notes']+' Publisher repository root MIT applies without separately stated asset terms; original notice retained in dinacon-LICENSE.txt. Original file SHA-256: '+r['originalSha256'],r['licenseUrl'])
 add('Dina3D repository license and scan catalogue','Kyle Chisholm / named Dinacon 2025 scanners','https://github.com/Reobos/Dina3D','MIT',['v2/provenance/dinacon-LICENSE.txt','v2/provenance/dinacon-scans.json'],'Original MIT notice preserved verbatim; per-scan source and named author in provenance.','https://github.com/Reobos/Dina3D/blob/main/LICENSE')
+faunaRoot=root/'v2/provenance/fauna'
+fauna=json.load(open(faunaRoot/'manifest.json'))
+for animal in fauna['records']:
+ name=animal['id'];publisher=animal['source'];mirror=animal['mirror'];assert publisher['license']['slug']=='by'
+ add('Wildlife model · '+publisher['name'],publisher['user']['displayName']+'; web optimization by paprika3D',publisher['viewerUrl'],'CC-BY-4.0',[animal['file'],'v2/provenance/fauna/'+name+'-source.json','v2/provenance/fauna/'+name+'-mirror.json'],'Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: '+mirror['glb_url']+' Attribution: '+mirror['attribution'],publisher['license']['url'])
+turtle=json.load(open(faunaRoot/'sea-turtle-source.json'));assert turtle['license']['slug']=='by'
+add('Sea Turtle · original swimming animation',turtle['user']['displayName'],turtle['viewerUrl'],'CC-BY-4.0',['v2/models/sea-turtle.glb','v2/provenance/fauna/sea-turtle-source.json','v2/provenance/fauna/sea-turtle-license.txt','v2/provenance/fauna/sea-turtle-import.json'],'Existing sculpted, textured and rigged model by Eloi. Original 120-frame swimming cycle retained; original PBR source textures reduced to 1k and geometry packed with Meshopt. Mirror source license preserved. Body and swimming model do not imply a local recorded individual.','https://creativecommons.org/licenses/by/4.0/')
 models=json.load(open('.asset-cache/metadata/models.json'))
 for a in json.load(open(root/'v2/textures/opacity-credits.json')):
  id=a['id'].replace('-opacity','');add(a['name'],', '.join(models.get(id,{}).get('authors',{}))or a['author'],a['source'],a['license'],[a['path']],a['modifications']+' Original download: '+a['sourceFile'],a['licenseUrl'])
@@ -49,7 +56,7 @@ add('Kloppenheim 06 PureSky · 2k HDRI',', '.join(sky['asset']['authors']),sky['
 terrainManifest=json.load(open(root/'v2/terrain/provenance.json'))
 for t in terrainManifest['entries']:
  path='v2/'+t['path'];note=t.get('modifications','')
- if path.endswith('/coast.json'):note+=' Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey.'
+ if path.endswith('/coast.json') and 'Connected western sea-datum plateau' not in note:note+=' Connected western sea-datum plateau (~1.219m in Mapzen) filled with actual NOAA ETOPO1 negative depths. Land outside that connected plateau preserved. Coarse mixed-source coastline, not a local bathymetric survey.'
  add(t['name'],t['author'],t['source'],t['license'],[path],note,t.get('licenseURL',''))
  t['sha256']=files([path])[0]['sha256'];t['bytes']=files([path])[0]['bytes']
  if path.endswith('/coast.json'):

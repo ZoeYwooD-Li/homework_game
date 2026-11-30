@@ -14,12 +14,9 @@ import {
 import { HabitatStreamer, seeded } from "./streaming";
 import { biomeLooks, assetSpecs } from "./biomes";
 import { habitatProfile } from "./ecology";
-import {
-  terrainMaterial,
-  makeTerrain,
-  streamSurface,
-  waterSurface,
-} from "./terrainMesh";
+import { WaterSystem } from "./WaterSystem";
+import { smallAnimals, type AnimalKind, type AnimalJob } from "./fauna";
+import { terrainMaterial, makeTerrain } from "./terrainMesh";
 export type SceneDiagnostics = {
   id: string;
   position: number[];
@@ -40,6 +37,8 @@ export type SceneDiagnostics = {
   animatedActors: number;
   warnings: string[];
   composition: Record<string, number>;
+  animalTypes: Record<string, number>;
+  water?: ReturnType<WaterSystem["diagnostics"]>;
 };
 declare global {
   interface Window {
@@ -76,7 +75,8 @@ export class WorldRenderer {
   resources: T.Object3D[] = [];
   actors: {
     actor: Actor;
-    kind: "whale" | "school" | "bird" | "fish";
+    kind: AnimalKind;
+    id: string;
     index: number;
     anchor: T.Vector3;
   }[] = [];
@@ -87,8 +87,7 @@ export class WorldRenderer {
   frame = 0;
   disposed = false;
   ready = false;
-  water?: T.Mesh;
-  waterOriginal?: Float32Array;
+  water?: WaterSystem;
   particles?: T.Points;
   rain?: T.Points;
   keys = new Set<string>();
@@ -259,6 +258,7 @@ export class WorldRenderer {
     this.camera.aspect = innerWidth / innerHeight;
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(innerWidth, innerHeight);
+    this.water?.resize();
   };
   // Used by the route compass and by acceptance tests; movement remains inside the real region.
   travel = (event: CustomEvent<{ x: number; z: number }>) => {
@@ -311,19 +311,37 @@ export class WorldRenderer {
       );
       if (r.kind === "ocean") this.pitch = -0.09;
       if (r.kind === "alpine") this.yaw = -0.8;
-      if (r.kind === "coast") this.yaw = 1.25;
-      if (r.kind === "ocean" || r.kind === "coast" || r.kind === "wetland") {
-        this.water = waterSurface(40000, this.seaLevel);
-        this.waterOriginal = new Float32Array(
-          this.water.geometry.attributes.position.array as Float32Array,
-        );
-        this.scene.add(this.water);
-        this.resources.push(this.water);
-      } else if (biomeLooks[r.kind].water) {
-        const stream = streamSurface(r, this.ground);
-        this.scene.add(stream);
-        this.resources.push(stream);
+      if (r.kind === "coast" || r.kind === "wetland") {
+        let best = Infinity;
+        for (let i = 0; i < 24; i++) {
+          const angle = (i / 24) * Math.PI * 2,
+            dx = Math.cos(angle),
+            dz = Math.sin(angle);
+          for (const distance of [45, 90, 150]) {
+            const floor = this.ground(
+              spawn.x + dx * distance,
+              spawn.z + dz * distance,
+            );
+            if (floor >= this.seaLevel - 0.35) continue;
+            const score = distance + Math.abs(floor - this.seaLevel) * 0.3;
+            if (score < best) {
+              best = score;
+              this.yaw = Math.atan2(-dx, -dz);
+              this.pitch = -0.1;
+            }
+          }
+        }
       }
+      if (biomeLooks[r.kind].water)
+        this.water = new WaterSystem(
+          this.scene,
+          this.renderer,
+          this.camera,
+          r,
+          quality,
+          this.ground,
+          this.seaLevel,
+        );
       this.o.onProgress("载入生态素材与空间层次");
       this.streamer = new HabitatStreamer(
         this.scene,
@@ -452,11 +470,7 @@ export class WorldRenderer {
   async addAnimals() {
     const kind = this.o.region.kind,
       spawn = this.camera.position.clone();
-    const jobs: {
-      id: string;
-      kind: "whale" | "school" | "bird" | "fish";
-      count: number;
-    }[] = [];
+    const jobs: AnimalJob[] = [...smallAnimals(kind, this.o.quality)];
     if (kind === "ocean") {
       jobs.push(
         { id: "blue-whale", kind: "whale", count: 2 },
@@ -466,6 +480,11 @@ export class WorldRenderer {
           count: this.o.quality === "low" ? 3 : 7,
         },
         { id: "fish", kind: "fish", count: 18 },
+        {
+          id: "sea-turtle",
+          kind: "turtle",
+          count: this.o.quality === "low" ? 1 : 3,
+        },
       );
     }
     if (kind === "coast")
@@ -492,6 +511,10 @@ export class WorldRenderer {
             0,
             spawn.z + Math.sin(angle) * range,
           );
+          if (job.kind === "turtle") {
+            anchor.x = spawn.x + 7 + i * 18;
+            anchor.z = spawn.z - 28 - i * 22;
+          }
           if (job.kind === "whale") {
             anchor.x = spawn.x - 32 + i * 170;
             anchor.z = spawn.z - 155 - i * 120;
@@ -519,13 +542,69 @@ export class WorldRenderer {
               : job.kind === "whale"
                 ? this.seaLevel - 13
                 : this.ground(anchor.x, anchor.z) + 3;
+          if (["insect", "ground", "perched", "amphibian"].includes(job.kind)) {
+            this.placeSmallAnimal(anchor, job.kind, i, spawn);
+            anchor.y =
+              this.ground(anchor.x, anchor.z) +
+              (actor.root.userData.groundOffset || 0.08) +
+              (job.kind === "perched" ? 0 : job.kind === "insect" ? 0.9 : 0);
+            if (job.kind === "insect" && actor.mixer)
+              actor.mixer.timeScale = 0.8 + i * 0.07;
+          }
           actor.root.position.copy(anchor);
-          this.actors.push({ actor, kind: job.kind, index: i, anchor });
+          this.actors.push({
+            actor,
+            id: job.id,
+            kind: job.kind,
+            index: i,
+            anchor,
+          });
         }
       } catch {
         this.warnings.push(job.id);
       }
     }
+  }
+  placeSmallAnimal(
+    anchor: T.Vector3,
+    kind: AnimalKind,
+    index: number,
+    near: T.Vector3,
+  ) {
+    const random = seeded(
+      index * 721 +
+        Math.floor(near.x / 96) * 937 +
+        Math.floor(near.z / 96) * 113 +
+        kind.length * 709,
+    );
+    if (kind === "amphibian" && this.o.region.kind !== "wetland") {
+      const z = near.z - 14 - index * 18;
+      anchor.set(55 + Math.sin(z * 0.005) * 28 + (index % 2 ? 3 : -3), 0, z);
+      return;
+    }
+    for (let attempt = 0; attempt < 40; attempt++) {
+      const range =
+          attempt === 0
+            ? (kind === "insect" ? 3.5 : kind === "perched" ? 6 : 8) + index * 4
+            : 12 + random() * 65,
+        angle = -Math.PI / 2 + (random() - 0.5) * 2.4;
+      const x = near.x + Math.cos(angle) * range,
+        z = near.z + Math.sin(angle) * range,
+        y = this.ground(x, z);
+      if (Math.max(Math.abs(x), Math.abs(z)) > this.o.region.extent / 2 - 20)
+        continue;
+      if (y < this.seaLevel + 0.1) continue;
+      if (
+        kind === "amphibian" &&
+        this.o.region.kind === "wetland" &&
+        y > this.seaLevel + 3
+      )
+        continue;
+      if (this.streamer?.collides(x, y + 0.2, z, false)) continue;
+      anchor.set(x, y, z);
+      return;
+    }
+    anchor.set(near.x + 4 + index * 1.7, 0, near.z - 12 - index * 2);
   }
   addParticles() {
     const random = seeded(371);
@@ -669,10 +748,67 @@ export class WorldRenderer {
     }
     this.camera.rotation.set(this.pitch, this.yaw, 0);
     this.actors.forEach(({ actor, kind, index, anchor }) => {
+      if (["insect", "ground", "perched", "amphibian"].includes(kind)) {
+        if (
+          Math.hypot(
+            anchor.x - this.camera.position.x,
+            anchor.z - this.camera.position.z,
+          ) > 130
+        ) {
+          this.placeSmallAnimal(anchor, kind, index, this.camera.position);
+          anchor.y =
+            this.ground(anchor.x, anchor.z) +
+            (actor.root.userData.groundOffset || 0.08) +
+            (kind === "perched" ? 0 : kind === "insect" ? 0.9 : 0);
+        }
+        const t = this.elapsed + index * 2.73;
+        const active = kind === "ground" && Math.sin(t * 0.18) > 0.4;
+        actor.mixer &&
+          (actor.mixer.timeScale =
+            kind === "ground" ? (active ? 0.6 : 0) : 0.9 + index * 0.035);
+        actor.mixer?.update(dt);
+        const walkPhase =
+          (actor.root.userData.walkPhase ?? index * 0.7) +
+          (active ? dt * 0.18 : 0);
+        actor.root.userData.walkPhase = walkPhase;
+        const x =
+          anchor.x +
+          (kind === "insect"
+            ? Math.sin(t * 0.35) * 1.7
+            : kind === "ground"
+              ? Math.sin(walkPhase) * 1.1
+              : 0);
+        const z =
+          anchor.z +
+          (kind === "insect"
+            ? Math.cos(t * 0.23) * 1.4
+            : kind === "ground"
+              ? Math.cos(walkPhase) * 0.8
+              : 0);
+        const floor = this.ground(x, z);
+        actor.root.position.set(
+          x,
+          kind === "insect"
+            ? floor + 0.8 + Math.sin(t * 0.8) * 0.2
+            : floor + (actor.root.userData.groundOffset || 0.08),
+          z,
+        );
+        actor.root.rotation.y =
+          kind === "insect"
+            ? Math.atan2(Math.cos(t * 0.35), -Math.sin(t * 0.23))
+            : kind === "ground"
+              ? Math.atan2(
+                  Math.cos(walkPhase) * 1.1,
+                  -Math.sin(walkPhase) * 0.8,
+                )
+              : Math.sin(t * 0.12) * 0.12 + index * 1.8;
+        actor.root.visible = floor >= this.seaLevel + 0.05;
+        return;
+      }
       // Recycle a bounded animal pool only beyond underwater visibility. A long
       // dive keeps meeting reef-associated schools without loading all 4 km.
       if (
-        (kind === "school" || kind === "fish") &&
+        (kind === "school" || kind === "fish" || kind === "turtle") &&
         r.kind === "ocean" &&
         Math.hypot(
           anchor.x - this.camera.position.x,
@@ -711,6 +847,22 @@ export class WorldRenderer {
           anchor.z + Math.cos(phase) * 90,
         );
         actor.root.rotation.y = phase + Math.PI * 0.5;
+      } else if (kind === "turtle") {
+        const phase = time * 0.032 + index * 2.1;
+        const x = anchor.x + Math.sin(phase) * 16,
+          z = anchor.z + Math.cos(phase) * 10;
+        actor.root.position.set(
+          x,
+          Math.min(
+            this.seaLevel - 1.5,
+            this.ground(x, z) + 2.2 + Math.sin(phase * 0.7) * 0.2,
+          ),
+          z,
+        );
+        actor.root.rotation.y = Math.atan2(
+          Math.cos(phase) * 16,
+          -Math.sin(phase) * 10,
+        );
       } else if (kind === "bird") {
         const phase = time * 0.15 + index * 2;
         actor.root.position.set(
@@ -735,19 +887,6 @@ export class WorldRenderer {
         actor.root.rotation.y = phase + Math.PI * 0.5;
       }
     });
-    if (this.water && this.waterOriginal) {
-      const p = this.water.geometry.attributes.position;
-      for (let i = 0; i < p.count; i++) {
-        const x = this.waterOriginal[i * 3],
-          z = this.waterOriginal[i * 3 + 2];
-        p.setY(
-          i,
-          Math.sin(x * 0.013 + this.elapsed * 0.6) * 0.045 +
-            Math.cos(z * 0.017 - this.elapsed * 0.4) * 0.028,
-        );
-      }
-      p.needsUpdate = true;
-    }
     if (this.particles) {
       this.particles.position.copy(this.camera.position);
       this.particles.rotation.y = this.elapsed * 0.002;
@@ -758,7 +897,14 @@ export class WorldRenderer {
       this.rain.position.copy(this.camera.position);
       this.rain.position.y -= (this.elapsed * 8) % 25;
     }
-    this.renderer.render(this.scene, this.camera);
+    this.water?.update(
+      this.elapsed,
+      this.skyTexture,
+      Math.max(0.03, day) * atmosphere,
+      sdir,
+    );
+    if (this.water) this.water.render();
+    else this.renderer.render(this.scene, this.camera);
   };
   move(dt: number, submerged: boolean) {
     const mode = this.o.getMode(),
@@ -865,7 +1011,8 @@ export class WorldRenderer {
       extent: this.o.region.extent,
       chunks: this.streamer?.chunks.size || 0,
       instances: this.streamer?.totalInstances || 0,
-      triangles: this.renderer.info.render.triangles,
+      triangles:
+        this.water?.renderedTriangles ?? this.renderer.info.render.triangles,
       geometries: this.renderer.info.memory.geometries,
       textures: this.renderer.info.memory.textures,
       budget: this.budget,
@@ -876,6 +1023,13 @@ export class WorldRenderer {
       animatedActors: this.actors.filter((a) => a.actor.mixer).length,
       warnings: [...this.warnings],
       composition: this.streamer?.composition() || {},
+      water: this.water?.diagnostics(),
+      animalTypes: Object.fromEntries(
+        [...new Set(this.actors.map((a) => a.id))].map((id) => [
+          id,
+          this.actors.filter((a) => a.id === id).length,
+        ]),
+      ),
     };
   }
   dispose() {
@@ -893,6 +1047,7 @@ export class WorldRenderer {
     if (document.pointerLockElement === this.renderer.domElement)
       document.exitPointerLock();
     this.actors.forEach((a) => a.actor.mixer?.stopAllAction());
+    this.water?.dispose();
     this.streamer?.dispose();
     this.scene.traverse((o) => {
       if (o instanceof T.InstancedMesh) o.dispose();

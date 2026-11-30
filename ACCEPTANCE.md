@@ -88,3 +88,16 @@ Tab 在锁定视角时释放鼠标并保留当前场景，清除当时的移动�
 新增 `tests/ambient-site.test.mjs` 实际验证首个交互解锁、Earth/Life 切换、任意坐标下降、森林与返回、跨场景静音、慢加载连续信号、失败保留、取消过期请求、交叉淡化和最终声源清理。原始声源状态与输出峰值见 [全站声音检查](artifacts/audio/acceptance.json)。首次交互前仍遵守浏览器自动播放限制，不宣称可以无交互强制出声。
 
 本次最终 `npm run build` 通过，完整 `npm test` **14 / 14 通过**，约 244.8 秒；包括新的全站声音检查以及原有 Life、八区域、空间录音、鼠标控制、离线及无 Token 测试。[完整输出](artifacts/audio/test-output.txt)。未新增自然素材，生产副本的 321 个署名素材文件哈希仍全部匹配。
+
+
+## 水体与生境小动物补充
+
+水面替换为独立 WaterSystem：复用主场景颜色及深度，加入深度折射、浅水透底、Beer–Lambert 吸光、Fresnel、分帧平面倒影、多尺度波纹及水下折射窗口。远距波纹做屏幕足迹过滤；低画质关闭平面倒影，保留天空反射和折射，画布大小变化后同步更新深度目标。水体仍为实时光学近似，没有破碎浪、完整潮汐或完整水动力模拟。
+
+新增原作者已授权 CC BY 4.0 的五种现成模型：蝴蝶、小鸟、兔子、青蛙、海龟。保留来源中的蝴蝶、兔子和海龟动画；小鸟、青蛙使用静态原模型。陆地动物按溪岸、草地等生境安排，海龟只加入珊瑚海；角色池和共享源模型限制加载与内存。它们是代表性视觉素材，不是实测个体位置、当地物种鉴定或种群数量；没有添加合成动物声音。五个模型原始来源、作者、许可和优化过程均在素材清单与本地 provenance 中。
+
+专项浏览器检查覆盖海岸、森林、海底、湿地，核验真实 glTF 加载、原始动画、水体渲染、低画质倒影关闭、窗口缩放和离场资源释放。原始诊断：[水体及动物检查](artifacts/water/acceptance.json)。最终截图：[海岸](artifacts/water/coast-final.png)、[森林](artifacts/water/forest-final.png)、[海底](artifacts/water/ocean-final.png)、[湿地](artifacts/water/wetland-final.png)、[水下仰视](artifacts/water/underwater-window.png)。
+
+构建通过。338 个署名素材文件在源目录和 dist 中的 SHA-256 全部匹配。当前测试设备为 RTX 5090，未据此认证 RTX 4060 Laptop 的帧率；诊断帧率只代表短时采样，不是全程基准。
+
+最终完整 `npm test` **16 / 16 通过**，约 278.5 秒，包含八区域、Life View、自然录音、Tab／Esc、离线、无 Token 和新增水体／动物检查。[完整测试输出](artifacts/water/test-output.txt) · [构建输出](artifacts/water/build-output.txt)。开发服务 `http://localhost:5173` 实际响应 200。

@@ -1,3 +1,4 @@
+import { smallAnimals } from "./world/fauna";
 export type BiomeId =
   | "forest"
   | "ocean"
@@ -32,6 +33,12 @@ const region = (
   r: Omit<Region, "extent" | "terrain" | "description">,
 ): Region => ({
   ...r,
+  assets: [
+    ...new Set([
+      ...r.assets,
+      ...smallAnimals(r.kind, "medium").map((a) => a.id),
+    ]),
+  ],
   extent: r.id === "ocean" ? 32768 : 4096,
   terrain: `/assets/v2/terrain/${r.id}.json`,
   description: "真实地理地形 · 生态素材重建，非逐树逐礁实景。",
@@ -96,6 +103,7 @@ export const regions: Region[] = [
       "fish",
       "fish-school",
       "blue-whale",
+      "sea-turtle",
       "rock_face_01",
     ],
     representativeSpecies: [

@@ -2691,6 +2691,146 @@
       ]
     },
     {
+      "name": "Wildlife model · Butterfly - Wael Tsar",
+      "author": "Wael Tsar; web optimization by paprika3D",
+      "source": "https://sketchfab.com/3d-models/butterfly-wael-tsar-97c552b03c3343e783670de61e6d179a",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/97c552b03c3343e783670de61e6d179a.glb Attribution: \"Butterfly - Wael Tsar\" by Wael Tsar (https://sketchfab.com/3d-models/97c552b03c3343e783670de61e6d179a) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/butterfly.glb",
+          "bytes": 56884,
+          "sha256": "c585d14b44b8a79921a5703ded4eaaf8132bb292521f28d962f3194d2bec18e4"
+        },
+        {
+          "path": "v2/provenance/fauna/butterfly-source.json",
+          "bytes": 5677,
+          "sha256": "53b1184fdfd22983fb65ac71e32dc618b13cf40a57b1df3d8d02ee2da1e5663c"
+        },
+        {
+          "path": "v2/provenance/fauna/butterfly-mirror.json",
+          "bytes": 1730,
+          "sha256": "f73a2e0f135cd31d1f0db71792810d481900447015ea2694c27905738fa074b7"
+        }
+      ]
+    },
+    {
+      "name": "Wildlife model · AA Green frog",
+      "author": "TrzaskaKatarzyna; web optimization by paprika3D",
+      "source": "https://sketchfab.com/3d-models/aa-green-frog-9c55de70f3c147d183cc9dbbc2798020",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/9c55de70f3c147d183cc9dbbc2798020.glb Attribution: \"AA Green frog\" by TrzaskaKatarzyna (https://sketchfab.com/3d-models/9c55de70f3c147d183cc9dbbc2798020) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/frog.glb",
+          "bytes": 262748,
+          "sha256": "b4837f0f37d641e21a01b75afbd346cfde448b116e6c443d4e36ea423c1f0c56"
+        },
+        {
+          "path": "v2/provenance/fauna/frog-source.json",
+          "bytes": 3571,
+          "sha256": "55c0eb1326d8751934d1547e3b7da9174eace08b9a2bae2a213a6e56d259ce5d"
+        },
+        {
+          "path": "v2/provenance/fauna/frog-mirror.json",
+          "bytes": 1655,
+          "sha256": "16124bad5edc763f6fc1a4ad898cfa45668d201b25910e79396e1485d5d1a241"
+        }
+      ]
+    },
+    {
+      "name": "Wildlife model · small bird",
+      "author": "Salma.Jahen; web optimization by paprika3D",
+      "source": "https://sketchfab.com/3d-models/small-bird-e500235d62c9433691e0fa7c51c5a161",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/e500235d62c9433691e0fa7c51c5a161.glb Attribution: \"small bird\" by Salma.Jahen (https://sketchfab.com/3d-models/e500235d62c9433691e0fa7c51c5a161) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/songbird.glb",
+          "bytes": 165436,
+          "sha256": "7b87ea5d636352dc6ff6a033618aa668ee31f9d610c3a14a7e848402fa89f692"
+        },
+        {
+          "path": "v2/provenance/fauna/songbird-source.json",
+          "bytes": 4484,
+          "sha256": "978884f7d810067037d373abe308fa0ec117e5cbac2275ce54bc79fb39166000"
+        },
+        {
+          "path": "v2/provenance/fauna/songbird-mirror.json",
+          "bytes": 1671,
+          "sha256": "8154a708561a581fa69a99216a20365da9e0da285234ce9c2dc23a7e43754d17"
+        }
+      ]
+    },
+    {
+      "name": "Wildlife model · 31724rabbit",
+      "author": "a855429; web optimization by paprika3D",
+      "source": "https://sketchfab.com/3d-models/31724rabbit-f8755595ef1b4774b168b5585acbe9c5",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing artist model and original textures, morph/skeletal clips retained when provided. Normalized to approximate natural scale. Static models remain grounded; no synthesized animal sound. Source-verified CC BY, mirrored file: https://pub-da56e9d607b24519a815698ff4e9020f.r2.dev/glb/f8755595ef1b4774b168b5585acbe9c5.glb Attribution: \"31724rabbit\" by a855429 (https://sketchfab.com/3d-models/f8755595ef1b4774b168b5585acbe9c5) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized for the web by paprika3D.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/rabbit.glb",
+          "bytes": 993532,
+          "sha256": "5a02fe79ec402303e08cb10f61fa68cfeea40328ad9becf0bb04baf889cc3632"
+        },
+        {
+          "path": "v2/provenance/fauna/rabbit-source.json",
+          "bytes": 3536,
+          "sha256": "a974731edd6c8307b61d02f37fba2e8ec8c4dc0685c89334273efdb1d138c0bd"
+        },
+        {
+          "path": "v2/provenance/fauna/rabbit-mirror.json",
+          "bytes": 1633,
+          "sha256": "aa0f3813602d27e75800cf9a4d0110fbf740f49aa7332980d6d1687cbfed4ae8"
+        }
+      ]
+    },
+    {
+      "name": "Sea Turtle · original swimming animation",
+      "author": "Eloi",
+      "source": "https://sketchfab.com/3d-models/sea-turtle-23dcb315dea44f5082b020b04710bd31",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadDate": "2026-11-29",
+      "notes": "Existing sculpted, textured and rigged model by Eloi. Original 120-frame swimming cycle retained; original PBR source textures reduced to 1k and geometry packed with Meshopt. Mirror source license preserved. Body and swimming model do not imply a local recorded individual.",
+      "usage": "A Living Earth 2.0",
+      "files": [
+        {
+          "path": "v2/models/sea-turtle.glb",
+          "bytes": 5610532,
+          "sha256": "bf3a2bd5768287f4ccc9bf8d7a6681e1616105388d0ebe16129389f3b55d3043"
+        },
+        {
+          "path": "v2/provenance/fauna/sea-turtle-source.json",
+          "bytes": 7140,
+          "sha256": "471caf41243512b8bf13a1e96d7c6481da97e8fd2f3c3c23375d819aff0aa7e3"
+        },
+        {
+          "path": "v2/provenance/fauna/sea-turtle-license.txt",
+          "bytes": 650,
+          "sha256": "333fbb8544c66e34722ec0a3481b5d3c390e4cea98ddba9a8de982b392b4eb59"
+        },
+        {
+          "path": "v2/provenance/fauna/sea-turtle-import.json",
+          "bytes": 525,
+          "sha256": "c2fec9ffabbad482e11ff05be4da307b817915d597cf2bb61932d45eb9124de0"
+        }
+      ]
+    },
+    {
       "name": "fir_tree_01 original opacity mask",
       "author": "Rob Tuytel, Rico Cilliers",
       "source": "https://polyhaven.com/a/fir_tree_01",
@@ -3788,6 +3928,11 @@
           "path": "v2/terrain/TERRAIN_ATTRIBUTION.md",
           "bytes": 12300,
           "sha256": "2ce4d3414b4592d17ad56a5af57feb480686ddcfb0a3e4ea0b566d28cde13567"
+        },
+        {
+          "path": "v2/provenance/fauna/manifest.json",
+          "bytes": 34261,
+          "sha256": "96e89ab6b7c1c0526f0b25d7b410be29ea3a501b0d26e5ac89d66de0e6e1a83f"
         }
       ]
     }
