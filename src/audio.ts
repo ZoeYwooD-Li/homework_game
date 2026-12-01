@@ -583,6 +583,91 @@ class AmbientEngine {
       l.setOrientation(d.x, d.y, d.z, up.x, up.y, up.z);
     }
   }
+  playFootstep(surface: "soil" | "grass" | "water") {
+    if (!this.ctx || !this.master || this.muted || this.ctx.state !== "running")
+      return;
+    const ctx = this.ctx,
+      now = ctx.currentTime,
+      dur = surface === "water" ? 0.16 : 0.085,
+      buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate),
+      data = buf.getChannelData(0);
+    for (let i = 0; i < data.length; i++) {
+      const env = Math.pow(1 - i / data.length, surface === "water" ? 1.5 : 2.6);
+      data[i] = (Math.random() * 2 - 1) * env;
+    }
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    const filter = ctx.createBiquadFilter();
+    filter.type = surface === "grass" ? "bandpass" : "lowpass";
+    filter.frequency.value =
+      surface === "water"
+        ? 950 + Math.random() * 260
+        : surface === "grass"
+          ? 1450 + Math.random() * 450
+          : 420 + Math.random() * 140;
+    filter.Q.value = surface === "grass" ? 1.6 : 0.9;
+    const gain = ctx.createGain();
+    gain.gain.value = surface === "water" ? 0.11 : surface === "grass" ? 0.075 : 0.095;
+    src.connect(filter).connect(gain).connect(this.master);
+    src.start(now);
+    src.onended = () => {
+      src.disconnect();
+      filter.disconnect();
+      gain.disconnect();
+    };
+  }
+  playSwimStroke() {
+    if (!this.ctx || !this.master || this.muted || this.ctx.state !== "running")
+      return;
+    const ctx = this.ctx,
+      now = ctx.currentTime,
+      dur = 0.24,
+      buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate),
+      data = buf.getChannelData(0);
+    for (let i = 0; i < data.length; i++) {
+      const t = i / data.length;
+      const env = Math.sin(t * Math.PI) * (1 - t * 0.4);
+      data[i] = (Math.random() * 2 - 1) * env;
+    }
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    const filter = ctx.createBiquadFilter();
+    filter.type = "bandpass";
+    filter.frequency.setValueAtTime(340 + Math.random() * 120, now);
+    filter.frequency.exponentialRampToValueAtTime(160, now + dur);
+    filter.Q.value = 1.8;
+    const gain = ctx.createGain();
+    gain.gain.value = 0.08;
+    src.connect(filter).connect(gain).connect(this.master);
+    src.start(now);
+    src.onended = () => {
+      src.disconnect();
+      filter.disconnect();
+      gain.disconnect();
+    };
+  }
+  playDiscoverChime() {
+    if (!this.ctx || !this.master || this.muted || this.ctx.state !== "running")
+      return;
+    const ctx = this.ctx,
+      now = ctx.currentTime;
+    [523.25, 659.25].forEach((freq, idx) => {
+      const osc = ctx.createOscillator(),
+        gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.0001, now + idx * 0.07);
+      gain.gain.exponentialRampToValueAtTime(0.06, now + idx * 0.07 + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.07 + 0.55);
+      osc.connect(gain).connect(this.master!);
+      osc.start(now + idx * 0.07);
+      osc.stop(now + idx * 0.07 + 0.6);
+      osc.onended = () => {
+        osc.disconnect();
+        gain.disconnect();
+      };
+    });
+  }
   stop() {
     this.generation++;
     this.request?.abort();

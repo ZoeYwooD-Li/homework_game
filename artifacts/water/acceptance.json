@@ -32,8 +32,8 @@
       },
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 187,
-        "reflections": 32,
+        "captures": 193,
+        "reflections": 33,
         "resolution": [
           1440,
           900
@@ -54,46 +54,46 @@
       "distance": 0,
       "extent": 4096,
       "chunks": 49,
-      "instances": 40375,
-      "triangles": 44651293,
-      "geometries": 55,
-      "textures": 114,
+      "instances": 48568,
+      "triangles": 56873937,
+      "geometries": 58,
+      "textures": 115,
       "budget": 1,
       "depth": 0,
       "microhabitat": "林间小径",
       "loading": false,
-      "actors": 15,
-      "animatedActors": 8,
+      "actors": 26,
+      "animatedActors": 14,
       "warnings": [],
       "composition": {
-        "fir": 398,
-        "broadleaf": 835,
-        "tree_small_02": 340,
-        "shrub_02": 358,
-        "fern_02": 9800,
-        "fern_young": 6790,
-        "nettle_plant": 1573,
-        "shrub_sorrel_01": 10055,
-        "grass_bermuda_01": 8383,
-        "grass_medium_02": 1476,
-        "rock_moss_set_01": 151,
-        "rock_moss_02": 58,
-        "dead_tree_trunk": 158
+        "fir": 494,
+        "broadleaf": 1047,
+        "tree_small_02": 454,
+        "shrub_02": 694,
+        "fern_02": 12406,
+        "fern_young": 8830,
+        "nettle_plant": 2030,
+        "shrub_sorrel_01": 11769,
+        "grass_bermuda_01": 8388,
+        "grass_medium_02": 2092,
+        "rock_moss_set_01": 159,
+        "rock_moss_02": 45,
+        "dead_tree_trunk": 160
       },
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 197,
-        "reflections": 33,
+        "captures": 205,
+        "reflections": 35,
         "resolution": [
           1440,
           900
         ]
       },
       "animalTypes": {
-        "butterfly": 6,
-        "songbird": 4,
-        "rabbit": 2,
-        "frog": 3
+        "butterfly": 10,
+        "songbird": 7,
+        "rabbit": 4,
+        "frog": 5
       }
     },
     {
@@ -108,8 +108,8 @@
       "extent": 32768,
       "chunks": 49,
       "instances": 3535,
-      "triangles": 6345815,
-      "geometries": 34,
+      "triangles": 6411583,
+      "geometries": 37,
       "textures": 110,
       "budget": 1,
       "depth": 23.79575,
@@ -134,7 +134,7 @@
       },
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 202,
+        "captures": 205,
         "reflections": 0,
         "resolution": [
           1440,
@@ -180,8 +180,8 @@
       },
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 190,
-        "reflections": 32,
+        "captures": 192,
+        "reflections": 33,
         "resolution": [
           1440,
           900
@@ -220,8 +220,8 @@
       "composition": {},
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 221,
-        "reflections": 37,
+        "captures": 233,
+        "reflections": 39,
         "resolution": [
           1440,
           900
@@ -244,31 +244,31 @@
       "extent": 4096,
       "chunks": 0,
       "instances": 0,
-      "triangles": 44651293,
+      "triangles": 56873937,
       "geometries": 0,
       "textures": 1,
       "budget": 1,
       "depth": 0,
       "microhabitat": "林间小径",
       "loading": false,
-      "actors": 15,
-      "animatedActors": 8,
+      "actors": 26,
+      "animatedActors": 14,
       "warnings": [],
       "composition": {},
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 227,
-        "reflections": 38,
+        "captures": 235,
+        "reflections": 40,
         "resolution": [
           1440,
           900
         ]
       },
       "animalTypes": {
-        "butterfly": 6,
-        "songbird": 4,
-        "rabbit": 2,
-        "frog": 3
+        "butterfly": 10,
+        "songbird": 7,
+        "rabbit": 4,
+        "frog": 5
       },
       "disposed": true
     },
@@ -284,7 +284,7 @@
       "extent": 32768,
       "chunks": 0,
       "instances": 0,
-      "triangles": 1509325,
+      "triangles": 1575095,
       "geometries": 0,
       "textures": 0,
       "budget": 1,
@@ -297,7 +297,7 @@
       "composition": {},
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 275,
+        "captures": 276,
         "reflections": 0,
         "resolution": [
           1440,
@@ -316,10 +316,10 @@
       "id": "wetland",
       "position": [
         0,
-        1.9090000000000031,
+        1.9090000000000034,
         -16
       ],
-      "fps": 54,
+      "fps": 53,
       "distance": 0,
       "extent": 4096,
       "chunks": 0,
@@ -337,7 +337,7 @@
       "composition": {},
       "water": {
         "model": "depth-refraction-fresnel",
-        "captures": 202,
+        "captures": 203,
         "reflections": 0,
         "resolution": [
           1024,
@@ -356,10 +356,10 @@
     "id": "wetland",
     "position": [
       0,
-      1.9090000000000031,
+      1.9090000000000034,
       -16
     ],
-    "fps": 54,
+    "fps": 53,
     "distance": 0,
     "extent": 4096,
     "chunks": 25,
@@ -384,7 +384,7 @@
     },
     "water": {
       "model": "depth-refraction-fresnel",
-      "captures": 176,
+      "captures": 177,
       "reflections": 0,
       "resolution": [
         1024,

@@ -17,10 +17,10 @@ export function smallAnimals(biome: BiomeId, quality: Quality): AnimalJob[] {
   const definitions: Partial<Record<BiomeId, [string, AnimalKind, number][]>> =
     {
       forest: [
-        ["butterfly", "insect", 6],
-        ["songbird", "perched", 4],
-        ["rabbit", "ground", 2],
-        ["frog", "amphibian", 3],
+        ["butterfly", "insect", 10],
+        ["songbird", "perched", 7],
+        ["rabbit", "ground", 4],
+        ["frog", "amphibian", 5],
       ],
       rainforest: [
         ["butterfly", "insect", 9],

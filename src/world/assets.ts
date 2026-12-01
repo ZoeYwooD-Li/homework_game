@@ -7,6 +7,8 @@ export type NatureUniforms = {
   time: { value: number };
   wind: { value: number };
   underwater: { value: number };
+  playerPos: { value: T.Vector3 };
+  sunDir: { value: T.Vector3 };
 };
 export type TemplatePart = {
   geometry: T.BufferGeometry;
@@ -31,8 +33,10 @@ export function animateMaterial(
     shader.uniforms.natureTime = uniforms.time;
     shader.uniforms.natureWind = uniforms.wind;
     shader.uniforms.natureUnderwater = uniforms.underwater;
+    shader.uniforms.naturePlayerPos = uniforms.playerPos;
+    shader.uniforms.natureSunDir = uniforms.sunDir;
     shader.vertexShader =
-      "uniform float natureTime;uniform float natureWind;varying vec3 vNatureWorld;\n" +
+      "uniform float natureTime;uniform float natureWind;uniform vec3 naturePlayerPos;varying vec3 vNatureWorld;varying float vNatureLocalY;varying vec3 vNatureWorldNormal;\n" +
       shader.vertexShader;
     shader.vertexShader = shader.vertexShader.replace(
       "#include <begin_vertex>",
@@ -42,19 +46,86 @@ export function animateMaterial(
  naturePosition=instanceMatrix*naturePosition;
  #endif
  vNatureWorld=(modelMatrix*naturePosition).xyz;
- ${wind ? "transformed.x+=sin(natureTime*.8+vNatureWorld.x*.21+vNatureWorld.z*.16)*min(max(position.y,0.),5.)*.022*natureWind;transformed.z+=cos(natureTime*.56+vNatureWorld.z*.23)*min(max(position.y,0.),5.)*.009*natureWind;" : ""}
+ vNatureLocalY=max(position.y,0.0);
+ vec3 natureNrm=objectNormal;
+ #ifdef USE_INSTANCING
+ natureNrm=mat3(instanceMatrix)*natureNrm;
+ #endif
+ vNatureWorldNormal=normalize(mat3(modelMatrix)*natureNrm);
+ ${
+   wind
+     ? `float windWeight=min(max(position.y,0.),5.);
+ float gust=0.65+0.35*sin(natureTime*0.37+vNatureWorld.x*0.045+vNatureWorld.z*0.038);
+ transformed.x+=sin(natureTime*1.05+vNatureWorld.x*0.24+vNatureWorld.z*0.18)*windWeight*0.026*natureWind*gust;
+ transformed.z+=cos(natureTime*0.74+vNatureWorld.z*0.27+vNatureWorld.x*0.11)*windWeight*0.014*natureWind*gust;
+ vec2 toPlant=vNatureWorld.xz-naturePlayerPos.xz;
+ float pDist=length(toPlant);
+ float bendMask=(1.0-smoothstep(0.25,1.85,pDist))*smoothstep(0.05,0.65,vNatureLocalY)*(1.0-smoothstep(1.8,3.6,vNatureLocalY));
+ if(bendMask>0.001){
+   vec2 pushDir=toPlant/max(pDist,0.001);
+   transformed.x+=pushDir.x*bendMask*0.48;
+   transformed.z+=pushDir.y*bendMask*0.48;
+   transformed.y-=bendMask*0.14;
+ }`
+     : ""
+ }
  `,
     );
     shader.fragmentShader =
-      "uniform float natureTime;uniform float natureUnderwater;varying vec3 vNatureWorld;\n" +
-      shader.fragmentShader;
+      `uniform float natureTime;uniform float natureUnderwater;uniform vec3 natureSunDir;varying vec3 vNatureWorld;varying float vNatureLocalY;varying vec3 vNatureWorldNormal;
+${
+  water
+    ? `vec2 natureHash2(vec2 p){
+  p=vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3)));
+  return fract(sin(p)*43758.5453);
+}
+float natureCausticLayer(vec2 uv,float t){
+  vec2 i=floor(uv);
+  vec2 f=fract(uv);
+  float d1=8.0;
+  float d2=8.0;
+  for(int y=-1;y<=1;y++){
+    for(int x=-1;x<=1;x++){
+      vec2 g=vec2(float(x),float(y));
+      vec2 o=natureHash2(i+g);
+      o=0.5+0.42*sin(t+6.2831*o);
+      vec2 r=g+o-f;
+      float d=dot(r,r);
+      if(d<d1){d2=d1;d1=d;}
+      else if(d<d2){d2=d;}
+    }
+  }
+  float edge=sqrt(d2)-sqrt(d1);
+  return pow(1.0-smoothstep(0.0,0.28,edge),1.85);
+}\n`
+    : ""
+}` + shader.fragmentShader;
+    if (wind)
+      shader.fragmentShader = shader.fragmentShader.replace(
+        "#include <opaque_fragment>",
+        `float rootAO=mix(0.62,1.0,smoothstep(0.0,0.85,vNatureLocalY));
+ outgoingLight*=rootAO;
+ vec3 nView=normalize(cameraPosition-vNatureWorld);
+ vec3 nSun=normalize(natureSunDir);
+ float sss=pow(clamp(dot(nView,-nSun),0.0,1.0),3.2)*smoothstep(0.15,2.2,vNatureLocalY);
+ outgoingLight+=diffuseColor.rgb*vec3(0.45,0.52,0.18)*sss*0.36;
+#include <opaque_fragment>`,
+      );
     if (water)
       shader.fragmentShader = shader.fragmentShader.replace(
         "#include <opaque_fragment>",
-        `vec2 cw=vNatureWorld.xz*1.05;cw+=vec2(sin(cw.y*.63+natureTime*.23),cos(cw.x*.57-natureTime*.18))*1.6;float network=sin(cw.x)+sin(cw.y*1.17);float caustic=1.-smoothstep(.025,.17,abs(network));outgoingLight+=vec3(.012,.035,.029)*caustic*natureUnderwater;\n#include <opaque_fragment>`,
+        `vec2 cuv=vNatureWorld.xz*0.38;
+ cuv+=vec2(sin(cuv.y*1.3+natureTime*0.35),cos(cuv.x*1.1-natureTime*0.28))*0.28;
+ float c1=natureCausticLayer(cuv+vec2(natureTime*0.08,-natureTime*0.06),natureTime*0.85);
+ float c2=natureCausticLayer(cuv*1.47+vec2(-natureTime*0.07,natureTime*0.09)+vec2(3.7,1.9),natureTime*1.05);
+ float caustic=clamp((c1*0.58+c2*0.52)*(0.35+0.65*(c1+c2)*0.5),0.0,1.25);
+ float upFace=smoothstep(0.05,0.65,vNatureWorldNormal.y);
+ float distFade=1.0-smoothstep(16.0,72.0,length(cameraPosition-vNatureWorld));
+ vec3 causticCol=vec3(0.055,0.135,0.125)*caustic*upFace*distFade*natureUnderwater;
+ outgoingLight+=causticCol;\n#include <opaque_fragment>`,
       );
   };
-  material.customProgramCacheKey = () => `nature-v2-${wind}-${water}`;
+  material.customProgramCacheKey = () => `nature-v3-${wind}-${water}`;
   return material;
 }
 export class AssetRepository {

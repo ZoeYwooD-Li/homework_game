@@ -13,10 +13,23 @@ import {
 } from "./assets";
 import { HabitatStreamer, seeded } from "./streaming";
 import { biomeLooks, assetSpecs } from "./biomes";
-import { habitatProfile } from "./ecology";
+import { forestTrailDistance, habitatProfile } from "./ecology";
 import { WaterSystem } from "./WaterSystem";
 import { smallAnimals, type AnimalKind, type AnimalJob } from "./fauna";
 import { terrainMaterial, makeTerrain } from "./terrainMesh";
+import {
+  AmbientFlockSystem,
+  LivingGroundCover,
+  UnderwaterGodRays,
+} from "./livingWorld";
+import {
+  behaviorLabel,
+  createWildlifeActor,
+  updateSmallWildlife,
+  wildlifeCatalog,
+  type ObservationTarget,
+  type WildlifeActor,
+} from "./wildlife";
 export type SceneDiagnostics = {
   id: string;
   position: number[];
@@ -57,6 +70,9 @@ type Options = {
   onReady: () => void;
   onDiscover: (s: string) => void;
   onMetrics: (s: string) => void;
+  onTarget?: (target: ObservationTarget | null) => void;
+  onLogSighting?: (target: ObservationTarget) => void;
+  onFocusChange?: (focused: boolean) => void;
 };
 export class WorldRenderer {
   scene = new T.Scene();
@@ -69,17 +85,21 @@ export class WorldRenderer {
     time: { value: 0 },
     wind: { value: 1 },
     underwater: { value: 0 },
+    playerPos: { value: new T.Vector3() },
+    sunDir: { value: new T.Vector3(0.4, 0.8, -0.3) },
   };
   repository: AssetRepository;
   streamer?: HabitatStreamer;
   resources: T.Object3D[] = [];
-  actors: {
-    actor: Actor;
-    kind: AnimalKind;
-    id: string;
-    index: number;
-    anchor: T.Vector3;
-  }[] = [];
+  actors: WildlifeActor[] = [];
+  groundCover?: LivingGroundCover;
+  flock?: AmbientFlockSystem;
+  godRays?: UnderwaterGodRays;
+  focusZoom = false;
+  focusHold = false;
+  currentTarget: ObservationTarget | null = null;
+  scanAccum = 0;
+  strideAccum = 0;
   terrain?: TerrainData;
   horizon?: TerrainData;
   base = 0;
@@ -167,10 +187,20 @@ export class WorldRenderer {
     window.addEventListener("mouseup", this.mouseup);
     window.addEventListener("resize", this.resize);
     this.renderer.domElement.addEventListener("mousedown", this.mousedown);
+    this.renderer.domElement.addEventListener("contextmenu", this.contextmenu);
     window.addEventListener("earth:travel", this.travel as EventListener);
+    window.addEventListener("earth:log-sighting", this.logCurrentSighting);
     this.frame = requestAnimationFrame(this.animate);
     void this.initialize();
   }
+  contextmenu = (e: MouseEvent) => {
+    e.preventDefault();
+  };
+  logCurrentSighting = () => {
+    if (!this.currentTarget) return;
+    ambient.playDiscoverChime();
+    this.o.onLogSighting?.(this.currentTarget);
+  };
   ground = (x: number, z: number) => {
     if (!this.terrain) return 0;
     const edge = this.terrain.size / 2,
@@ -203,6 +233,17 @@ export class WorldRenderer {
       e.target instanceof HTMLSelectElement
     )
       return;
+    if (e.code === "KeyF") {
+      this.focusZoom = !this.focusZoom;
+      this.o.onFocusChange?.(this.focusZoom || this.focusHold);
+      e.preventDefault();
+      return;
+    }
+    if (e.code === "Space" && this.currentTarget) {
+      this.logCurrentSighting();
+      e.preventDefault();
+      return;
+    }
     if (
       [
         "KeyW",
@@ -231,17 +272,23 @@ export class WorldRenderer {
     this.drag = false;
   };
   mousemove = (e: MouseEvent) => {
+    const sens = this.focusZoom || this.focusHold ? 0.5 : 1;
     if (document.pointerLockElement === this.renderer.domElement) {
-      this.yaw -= e.movementX * 0.002;
-      this.pitch -= e.movementY * 0.002;
+      this.yaw -= e.movementX * 0.002 * sens;
+      this.pitch -= e.movementY * 0.002 * sens;
     } else if (this.drag) {
-      this.yaw -= (e.clientX - this.lastMouse[0]) * 0.004;
-      this.pitch -= (e.clientY - this.lastMouse[1]) * 0.004;
+      this.yaw -= (e.clientX - this.lastMouse[0]) * 0.004 * sens;
+      this.pitch -= (e.clientY - this.lastMouse[1]) * 0.004 * sens;
     }
     this.pitch = T.MathUtils.clamp(this.pitch, -1.48, 1.48);
     this.lastMouse = [e.clientX, e.clientY];
   };
   mousedown = (e: MouseEvent) => {
+    if (e.button === 2) {
+      this.focusHold = true;
+      this.o.onFocusChange?.(true);
+      return;
+    }
     this.lastMouse = [e.clientX, e.clientY];
     this.drag = true;
     if (e.button === 0) {
@@ -251,7 +298,11 @@ export class WorldRenderer {
       } catch {}
     }
   };
-  mouseup = () => {
+  mouseup = (e?: MouseEvent) => {
+    if (e?.button === 2) {
+      this.focusHold = false;
+      this.o.onFocusChange?.(this.focusZoom);
+    }
     this.drag = false;
   };
   resize = () => {
@@ -354,6 +405,26 @@ export class WorldRenderer {
       this.warnings = await this.streamer.prepare();
       if (this.disposed) return;
       for (let i = 0; i < 9; i++) this.streamer.update(this.camera);
+      if (r.kind === "forest" || r.kind === "ocean") {
+        this.groundCover = new LivingGroundCover(
+          this.scene,
+          r,
+          quality,
+          this.ground,
+          this.seaLevel,
+        );
+        this.flock = new AmbientFlockSystem(
+          this.scene,
+          r,
+          quality,
+          this.ground,
+          this.seaLevel,
+          this.camera.position,
+        );
+        if (r.kind === "ocean") {
+          this.godRays = new UnderwaterGodRays(this.scene, quality);
+        }
+      }
       this.addParticles();
       await this.addAnimals();
       if (this.disposed) return;
@@ -552,13 +623,9 @@ export class WorldRenderer {
               actor.mixer.timeScale = 0.8 + i * 0.07;
           }
           actor.root.position.copy(anchor);
-          this.actors.push({
-            actor,
-            id: job.id,
-            kind: job.kind,
-            index: i,
-            anchor,
-          });
+          this.actors.push(
+            createWildlifeActor(actor, job.id, job.kind, i, anchor),
+          );
         }
       } catch {
         this.warnings.push(job.id);
@@ -685,6 +752,17 @@ export class WorldRenderer {
     );
     this.sun.position.copy(this.camera.position).add(sdir);
     this.sun.target.position.copy(this.camera.position);
+    this.uniforms.playerPos.value.copy(this.camera.position);
+    this.uniforms.sunDir.value.copy(sdir).normalize();
+    const targetFov = this.focusZoom || this.focusHold ? 34 : 66;
+    if (Math.abs(this.camera.fov - targetFov) > 0.08) {
+      this.camera.fov = T.MathUtils.lerp(
+        this.camera.fov,
+        targetFov,
+        1 - Math.exp(-dt * 11),
+      );
+      this.camera.updateProjectionMatrix();
+    }
     if (this.sky) {
       this.sky.visible = !submerged && !this.skyTexture && day > 0.015;
       this.sky.material.uniforms.sunPosition.value.set(
@@ -747,62 +825,18 @@ export class WorldRenderer {
       }
     }
     this.camera.rotation.set(this.pitch, this.yaw, 0);
-    this.actors.forEach(({ actor, kind, index, anchor }) => {
+    this.actors.forEach((w) => {
+      const { actor, kind, index, anchor } = w;
       if (["insect", "ground", "perched", "amphibian"].includes(kind)) {
-        if (
-          Math.hypot(
-            anchor.x - this.camera.position.x,
-            anchor.z - this.camera.position.z,
-          ) > 130
-        ) {
-          this.placeSmallAnimal(anchor, kind, index, this.camera.position);
-          anchor.y =
-            this.ground(anchor.x, anchor.z) +
-            (actor.root.userData.groundOffset || 0.08) +
-            (kind === "perched" ? 0 : kind === "insect" ? 0.9 : 0);
-        }
-        const t = this.elapsed + index * 2.73;
-        const active = kind === "ground" && Math.sin(t * 0.18) > 0.4;
-        actor.mixer &&
-          (actor.mixer.timeScale =
-            kind === "ground" ? (active ? 0.6 : 0) : 0.9 + index * 0.035);
-        actor.mixer?.update(dt);
-        const walkPhase =
-          (actor.root.userData.walkPhase ?? index * 0.7) +
-          (active ? dt * 0.18 : 0);
-        actor.root.userData.walkPhase = walkPhase;
-        const x =
-          anchor.x +
-          (kind === "insect"
-            ? Math.sin(t * 0.35) * 1.7
-            : kind === "ground"
-              ? Math.sin(walkPhase) * 1.1
-              : 0);
-        const z =
-          anchor.z +
-          (kind === "insect"
-            ? Math.cos(t * 0.23) * 1.4
-            : kind === "ground"
-              ? Math.cos(walkPhase) * 0.8
-              : 0);
-        const floor = this.ground(x, z);
-        actor.root.position.set(
-          x,
-          kind === "insect"
-            ? floor + 0.8 + Math.sin(t * 0.8) * 0.2
-            : floor + (actor.root.userData.groundOffset || 0.08),
-          z,
+        updateSmallWildlife(
+          w,
+          dt,
+          this.elapsed,
+          this.camera.position,
+          this.seaLevel,
+          this.ground,
+          (a, k, idx) => this.placeSmallAnimal(a, k, idx, this.camera.position),
         );
-        actor.root.rotation.y =
-          kind === "insect"
-            ? Math.atan2(Math.cos(t * 0.35), -Math.sin(t * 0.23))
-            : kind === "ground"
-              ? Math.atan2(
-                  Math.cos(walkPhase) * 1.1,
-                  -Math.sin(walkPhase) * 0.8,
-                )
-              : Math.sin(t * 0.12) * 0.12 + index * 1.8;
-        actor.root.visible = floor >= this.seaLevel + 0.05;
         return;
       }
       // Recycle a bounded animal pool only beyond underwater visibility. A long
@@ -838,7 +872,7 @@ export class WorldRenderer {
       const time = this.elapsed;
       if (kind === "whale") {
         const phase = time * 0.012 + index * 2.8;
-        actor.root.position.set(
+        w.pos.set(
           anchor.x + Math.sin(phase) * 160,
           Math.min(
             this.seaLevel - 6,
@@ -846,12 +880,24 @@ export class WorldRenderer {
           ),
           anchor.z + Math.cos(phase) * 90,
         );
+        actor.root.position.copy(w.pos);
         actor.root.rotation.y = phase + Math.PI * 0.5;
       } else if (kind === "turtle") {
         const phase = time * 0.032 + index * 2.1;
-        const x = anchor.x + Math.sin(phase) * 16,
+        let x = anchor.x + Math.sin(phase) * 16,
           z = anchor.z + Math.cos(phase) * 10;
-        actor.root.position.set(
+        const dx = x - this.camera.position.x,
+          dz = z - this.camera.position.z,
+          pd = Math.hypot(dx, dz);
+        if (pd < 5.5 && pd > 0.05) {
+          const push = (1 - pd / 5.5) * 2.8;
+          x += (dx / pd) * push;
+          z += (dz / pd) * push;
+          w.state = "alert";
+        } else {
+          w.state = "cruise";
+        }
+        w.pos.set(
           x,
           Math.min(
             this.seaLevel - 1.5,
@@ -859,38 +905,94 @@ export class WorldRenderer {
           ),
           z,
         );
+        actor.root.position.copy(w.pos);
         actor.root.rotation.y = Math.atan2(
           Math.cos(phase) * 16,
           -Math.sin(phase) * 10,
         );
       } else if (kind === "bird") {
         const phase = time * 0.15 + index * 2;
-        actor.root.position.set(
+        w.pos.set(
           anchor.x + Math.sin(phase) * 35,
           anchor.y + Math.sin(phase) * 4,
           anchor.z + Math.cos(phase) * 35,
         );
+        actor.root.position.copy(w.pos);
         actor.root.rotation.y = phase + Math.PI * 0.5;
       } else {
         const phase = time * (kind === "school" ? 0.05 : 0.12) + index;
-        actor.root.position.set(
-          anchor.x + Math.sin(phase) * 18,
-          Math.max(
-            this.ground(
-              anchor.x + Math.sin(phase) * 18,
-              anchor.z + Math.cos(phase) * 18,
-            ) + 0.8,
-            anchor.y + Math.sin(phase * 1.7) * 0.6,
-          ),
-          anchor.z + Math.cos(phase) * 18,
+        let x = anchor.x + Math.sin(phase) * 18,
+          z = anchor.z + Math.cos(phase) * 18;
+        const dx = x - this.camera.position.x,
+          dz = z - this.camera.position.z,
+          pd = Math.hypot(dx, dz);
+        if (pd < 5.0 && pd > 0.05) {
+          const push = (1 - pd / 5.0) * 3.2;
+          x += (dx / pd) * push;
+          z += (dz / pd) * push;
+        }
+        w.pos.set(
+          x,
+          Math.max(this.ground(x, z) + 0.8, anchor.y + Math.sin(phase * 1.7) * 0.6),
+          z,
         );
+        actor.root.position.copy(w.pos);
         actor.root.rotation.y = phase + Math.PI * 0.5;
       }
     });
+    if (this.groundCover) {
+      this.groundCover.update(
+        this.elapsed,
+        this.uniforms.wind.value,
+        this.camera.position,
+        sdir,
+        fog.color,
+        fog.density,
+        Math.max(0.08, day) * atmosphere,
+      );
+    }
+    if (this.flock) {
+      this.flock.update(
+        dt,
+        this.elapsed,
+        this.camera.position,
+        fog.color,
+        fog.density,
+        Math.max(0.12, day) * atmosphere,
+      );
+    }
+    if (this.godRays) {
+      this.godRays.update(
+        this.elapsed,
+        this.camera.position,
+        this.seaLevel,
+        Math.max(0.05, day) * atmosphere,
+      );
+    }
     if (this.particles) {
       this.particles.position.copy(this.camera.position);
-      this.particles.rotation.y = this.elapsed * 0.002;
-      this.particles.visible = submerged;
+      this.particles.rotation.y = this.elapsed * (submerged ? 0.002 : 0.004);
+      const pm = this.particles.material as T.PointsMaterial;
+      if (submerged) {
+        this.particles.visible = true;
+        pm.color.setHex(0xc3ddd2);
+        pm.opacity = 0.24;
+        pm.size = 0.07;
+      } else if (r.kind === "forest") {
+        this.particles.visible = env.weather !== "rain";
+        pm.color.setHex(day < 0.22 ? 0xd9f282 : 0xffeec2);
+        pm.opacity = day < 0.22 ? 0.42 : 0.22;
+        pm.size = day < 0.22 ? 0.095 : 0.06;
+      } else {
+        this.particles.visible = false;
+      }
+    }
+    if (this.ready) {
+      this.scanAccum += dt;
+      if (this.scanAccum >= 0.12) {
+        this.scanAccum = 0;
+        this.scanObservation();
+      }
     }
     if (this.rain) {
       this.rain.visible = env.weather === "rain" && !submerged;
@@ -967,6 +1069,25 @@ export class WorldRenderer {
       this.camera.position.x = next.x;
       this.camera.position.z = next.z;
       this.distance += horizontal;
+      if (horizontal > 0.004) {
+        this.strideAccum += horizontal;
+        const stepLen = diving ? 2.8 : mode === "cycle" ? 3.2 : 1.55;
+        if (this.strideAccum >= stepLen) {
+          this.strideAccum = 0;
+          if (diving || submerged) {
+            ambient.playSwimStroke();
+          } else if (r.kind === "forest") {
+            const onTrail = forestTrailDistance(next.x, next.z) < 2.2;
+            const nearStream =
+              Math.abs(next.x - (55 + Math.sin(next.z * 0.005) * 28)) < 3.4;
+            ambient.playFootstep(
+              nearStream ? "water" : onTrail ? "soil" : "grass",
+            );
+          } else {
+            ambient.playFootstep("soil");
+          }
+        }
+      }
     } else {
       this.velocity.x *= 0.15;
       this.velocity.z *= 0.15;
@@ -991,6 +1112,64 @@ export class WorldRenderer {
         this.o.onMode?.("dive");
       } else if (h > this.seaLevel - 0.3 && mode === "dive")
         this.o.onMode?.("walk");
+    }
+  }
+  scanObservation() {
+    const origin = this.camera.position;
+    const dir = new T.Vector3();
+    this.camera.getWorldDirection(dir);
+    const zoomed = this.focusZoom || this.focusHold;
+    const maxRange = zoomed ? 75 : 36;
+    const coneCos = zoomed ? 0.985 : 0.955;
+    let best: ObservationTarget | null = null;
+    let bestScore = Infinity;
+
+    for (const w of this.actors) {
+      if (!w.actor.root.visible) continue;
+      const to = w.actor.root.position.clone().sub(origin);
+      const dist = to.length();
+      const range = w.kind === "whale" ? Math.max(maxRange, 140) : maxRange;
+      if (dist < 0.8 || dist > range) continue;
+      const align = to.dot(dir) / dist;
+      if (align < coneCos) continue;
+      const score = (1 - align) * 40 + dist * 0.04;
+      if (score < bestScore) {
+        const meta = wildlifeCatalog[w.id] || { name: w.id, latin: w.id };
+        bestScore = score;
+        best = {
+          key: w.id,
+          name: meta.name,
+          latin: meta.latin,
+          distance: Math.round(dist * 10) / 10,
+          behavior: behaviorLabel(w.state, w.kind),
+          kind: w.kind,
+        };
+      }
+    }
+
+    if (!best && this.flock) {
+      const hit = this.flock.getNearestToRay(origin, dir, maxRange);
+      if (hit) {
+        const key = this.flock.isFish ? "reef-boids" : "forest-flock";
+        const meta = wildlifeCatalog[key];
+        best = {
+          key,
+          name: meta.name,
+          latin: meta.latin,
+          distance: Math.round(hit.distance * 10) / 10,
+          behavior: this.flock.isFish ? "集群穿梭" : "林冠盘旋",
+          kind: this.flock.isFish ? "school" : "bird",
+        };
+      }
+    }
+
+    const changed =
+      best?.key !== this.currentTarget?.key ||
+      best?.behavior !== this.currentTarget?.behavior ||
+      Math.abs((best?.distance ?? -1) - (this.currentTarget?.distance ?? -1)) >= 0.8;
+    if (changed) {
+      this.currentTarget = best;
+      this.o.onTarget?.(best);
     }
   }
   diagnostics(depth = 0): SceneDiagnostics {
@@ -1043,10 +1222,15 @@ export class WorldRenderer {
     window.removeEventListener("mouseup", this.mouseup);
     window.removeEventListener("resize", this.resize);
     window.removeEventListener("earth:travel", this.travel as EventListener);
+    window.removeEventListener("earth:log-sighting", this.logCurrentSighting);
     this.renderer.domElement.removeEventListener("mousedown", this.mousedown);
+    this.renderer.domElement.removeEventListener("contextmenu", this.contextmenu);
     if (document.pointerLockElement === this.renderer.domElement)
       document.exitPointerLock();
     this.actors.forEach((a) => a.actor.mixer?.stopAllAction());
+    this.groundCover?.dispose();
+    this.flock?.dispose();
+    this.godRays?.dispose();
     this.water?.dispose();
     this.streamer?.dispose();
     this.scene.traverse((o) => {

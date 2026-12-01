@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import type { Region, TravelMode } from "./data";
 import { WorldRenderer } from "./world/WorldRenderer";
+import type { ObservationTarget } from "./world/wildlife";
 export type Quality = "low" | "medium" | "high";
 export type Mode = TravelMode;
 export type WorldEnvironment = {
@@ -18,6 +19,9 @@ export default function Explore({
   onReady,
   onDiscover,
   onMetrics,
+  onTarget,
+  onLogSighting,
+  onFocusChange,
 }: {
   region: Region;
   quality: Quality;
@@ -28,6 +32,9 @@ export default function Explore({
   onReady: () => void;
   onDiscover: (s: string) => void;
   onMetrics: (s: string) => void;
+  onTarget?: (target: ObservationTarget | null) => void;
+  onLogSighting?: (target: ObservationTarget) => void;
+  onFocusChange?: (focused: boolean) => void;
 }) {
   const host = useRef<HTMLDivElement>(null),
     modeRef = useRef(mode),
@@ -46,6 +53,9 @@ export default function Explore({
       onReady,
       onDiscover,
       onMetrics,
+      onTarget,
+      onLogSighting,
+      onFocusChange,
     });
     return () => world.dispose();
   }, [region.id, quality]);

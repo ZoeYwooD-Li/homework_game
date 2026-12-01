@@ -57,6 +57,7 @@ import {
 } from "./lifeData";
 import type { LifePick } from "./LifeLayer";
 import { explorationSites } from "./world/ecology";
+import type { ObservationTarget } from "./world/wildlife";
 const Globe = lazy(() => import("./Globe")),
   Explore = lazy(() => import("./Explore"));
 export default function App() {
@@ -112,7 +113,11 @@ export default function App() {
       weather: "clear",
       cycle: false,
     }),
-    [routes, setRoutes] = useState(false);
+    [routes, setRoutes] = useState(false),
+    [obsTarget, setObsTarget] = useState<ObservationTarget | null>(null),
+    [focusMode, setFocusMode] = useState(false),
+    [sightings, setSightings] = useState<Record<string, string[]>>({}),
+    [sightingToast, setSightingToast] = useState("");
   const filteredLife = useMemo(
     () =>
       filterLifeRecords(lifeRecords, lifeFilter.categories, lifeFilter.regions),
@@ -181,6 +186,9 @@ export default function App() {
     setSelectedSpecies(null);
     setTerrain(false);
     setRoutes(false);
+    setObsTarget(null);
+    setFocusMode(false);
+    setSightingToast("");
     releasePointer();
   }, [releasePointer]);
   useEffect(() => {
@@ -303,6 +311,24 @@ export default function App() {
   const onProgress = useCallback((s: string) => setProgress(s), []);
   const onDiscover = useCallback((s: string) => setDiscovered(s), []);
   const onMetrics = useCallback((s: string) => setMetrics(s), []);
+  const onLogSighting = useCallback((target: ObservationTarget) => {
+    const rid = regionRef.current?.id;
+    if (!rid) return;
+    setSightings((prev) => {
+      const list = prev[rid] || [];
+      if (list.includes(target.key)) {
+        setSightingToast(`再次观察到 ${target.name}（${target.behavior}）`);
+        return prev;
+      }
+      setSightingToast(`已收录新发现：${target.name} · ${target.latin}`);
+      return { ...prev, [rid]: [...list, target.key] };
+    });
+  }, []);
+  useEffect(() => {
+    if (!sightingToast) return;
+    const t = window.setTimeout(() => setSightingToast(""), 3200);
+    return () => clearTimeout(t);
+  }, [sightingToast]);
   function observe() {
     releasePointer();
     setJournal(true);
@@ -367,6 +393,9 @@ export default function App() {
             onReady={onReady}
             onDiscover={onDiscover}
             onMetrics={onMetrics}
+            onTarget={setObsTarget}
+            onLogSighting={onLogSighting}
+            onFocusChange={setFocusMode}
           />
         )}
       </Suspense>
@@ -893,8 +922,8 @@ export default function App() {
             </div>
             <div className="control-hint">
               点击或拖动环顾 <span>·</span> <kbd>W A S D</kbd> 移动{" "}
-              <span>·</span> <kbd>SHIFT</kbd> 加速 <span>·</span> <kbd>TAB</kbd>{" "}
-              鼠标
+              <span>·</span> <kbd>SHIFT</kbd> 加速 <span>·</span> <kbd>F</kbd>
+              /右键 聚焦观察 <span>·</span> <kbd>TAB</kbd> 鼠标
               {mode === "dive" && (
                 <>
                   {" "}
@@ -903,6 +932,44 @@ export default function App() {
               )}
             </div>
           </div>
+          {focusMode && <div className="focus-vignette" aria-hidden="true" />}
+          <div
+            className={"focus-reticle " + (obsTarget ? "locked " : "") + (focusMode ? "zoomed" : "")}
+            aria-hidden="true"
+          />
+          {obsTarget && (
+            <div className="observation-pill glass">
+              <div className="obs-head">
+                <strong>{obsTarget.name}</strong>
+                <span>{obsTarget.distance.toFixed(1)} m</span>
+              </div>
+              <em>
+                {obsTarget.latin} · {obsTarget.behavior}
+              </em>
+              <button
+                className="obs-log-btn"
+                onClick={() =>
+                  window.dispatchEvent(new CustomEvent("earth:log-sighting"))
+                }
+              >
+                {(sightings[region.id] || []).includes(obsTarget.key)
+                  ? "已收录至野外笔记 ✓"
+                  : "按 SPACE 记录发现"}
+              </button>
+            </div>
+          )}
+          {sightingToast && (
+            <div className="sighting-toast glass" role="status">
+              {sightingToast}
+            </div>
+          )}
+          {(region.kind === "forest" || region.kind === "ocean") && (
+            <div className="field-counter glass">
+              野外观察已收录{" "}
+              <strong>{(sightings[region.id] || []).length}</strong> /{" "}
+              {region.kind === "forest" ? 5 : 5} 类生灵
+            </div>
+          )}
           <button className="discovery glass" onClick={observe}>
             <span className="discovery-symbol">
               <Leaf size={19} />
